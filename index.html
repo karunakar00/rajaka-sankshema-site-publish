@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#164e45">
+    <meta
+      name="description"
+      content="Learn about Rajaka Sankshema Trust's priorities: education, medical support and student accommodation."
+    >
+    <title>Rajaka Sankshema Trust | Unity, Education, Health</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Rajaka Sankshema Trust home">
+        <span class="brand-name">Rajaka Sankshema Trust</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Toggle navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">About the Trust</a>
+        <a href="#programs">Programs</a>
+        <a href="#future">Future Plans</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Together, we can support brighter futures</p>
+          <h1 id="hero-title">Rajaka Sankshema Trust</h1>
+          <p class="tagline">Unity, Education, Health</p>
+          <p class="hero-intro">
+            Rajaka Sankshema Trust works toward free education from Class 6 through postgraduate study,
+            medical support and residential accommodation for students. Explore the trust's priorities
+            and contact the team to learn more.
+          </p>
+          <a class="button button-primary" href="#programs">Explore our programs</a>
+          <p class="draft-note">
+            Program availability and application links are being confirmed by the trust.
+          </p>
+        </div>
+
+        <div class="gallery" aria-label="Trust photo and video gallery">
+          <div class="gallery-stage" id="gallery-stage" aria-live="polite">
+            <div class="media-empty">
+              <span class="media-icon" aria-hidden="true">✦</span>
+              <h2>Stories from our community</h2>
+              <p>Trust-approved photographs and video will be added here.</p>
+              <p class="media-reminder">Media is not yet available for publication.</p>
+            </div>
+          </div>
+          <div class="gallery-controls" aria-label="Gallery controls">
+            <button type="button" id="previous-slide" aria-label="Previous slide" disabled>‹</button>
+            <span id="slide-count" aria-live="polite">Media pending</span>
+            <button type="button" id="next-slide" aria-label="Next slide" disabled>›</button>
+            <button type="button" id="pause-slideshow" class="pause-button" disabled>Pause</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-wrap" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">Our purpose</p>
+          <h2 id="about-title">Support for learning, health and student life</h2>
+        </div>
+        <p class="about-copy">
+          The trust's purpose is to help students and families access educational opportunities,
+          medical support and a place to stay while studying. The exact eligibility, support available
+          and application periods depend on details confirmed by the trust.
+        </p>
+        <div class="priority-list">
+          <article class="priority">
+            <span class="priority-number">01</span>
+            <h3>Education</h3>
+            <p>Free education, with the stated scope extending from Class 6 through postgraduate study (PG).</p>
+          </article>
+          <article class="priority">
+            <span class="priority-number">02</span>
+            <h3>Medical support</h3>
+            <p>Medical support for eligible applicants, with the type and eligibility to be confirmed.</p>
+          </article>
+          <article class="priority">
+            <span class="priority-number">03</span>
+            <h3>Student accommodation</h3>
+            <p>Residential accommodation for students, subject to confirmed location and availability.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="programs section-wrap" id="programs" aria-labelledby="programs-title">
+        <div class="section-heading">
+          <p class="eyebrow">How we support</p>
+          <h2 id="programs-title">Our programs</h2>
+          <p>Choose a program to see its current status and find out how to enquire or apply.</p>
+        </div>
+        <div class="program-grid">
+          <article class="program-card" data-program="education">
+            <div class="program-card-top">
+              <span class="program-icon" aria-hidden="true">01</span>
+              <span class="status-badge" data-status>Availability to be confirmed</span>
+            </div>
+            <h3>Free education</h3>
+            <p>
+              The trust's stated education scope is from Class 6 through postgraduate study (PG).
+              Which classes or courses are currently eligible, and what costs are covered, must be
+              confirmed before applications open.
+            </p>
+            <dl class="program-details">
+              <div><dt>Location</dt><dd>[Education program location to be confirmed]</dd></div>
+              <div><dt>Next step</dt><dd>Ask the trust to confirm eligibility and dates.</dd></div>
+            </dl>
+            <a class="button button-secondary apply-button" data-apply href="#" aria-disabled="true">
+              Apply for education
+            </a>
+          </article>
+
+          <article class="program-card" data-program="medical">
+            <div class="program-card-top">
+              <span class="program-icon" aria-hidden="true">02</span>
+              <span class="status-badge" data-status>Availability to be confirmed</span>
+            </div>
+            <h3>Medical support</h3>
+            <p>
+              Contact the trust to ask about medical support. The assistance offered and who can apply
+              will be published after the trust confirms the details.
+            </p>
+            <dl class="program-details">
+              <div><dt>Eligibility</dt><dd>[To be confirmed by the trust]</dd></div>
+              <div><dt>Next step</dt><dd>Ask the trust what assistance may be available.</dd></div>
+            </dl>
+            <a class="button button-secondary apply-button" data-apply href="#" aria-disabled="true">
+              Apply for medical support
+            </a>
+          </article>
+
+          <article class="program-card" data-program="accommodation">
+            <div class="program-card-top">
+              <span class="program-icon" aria-hidden="true">03</span>
+              <span class="status-badge" data-status>Availability to be confirmed</span>
+            </div>
+            <h3>Student accommodation</h3>
+            <p>
+              Residential accommodation is one of the trust's priorities. Location, student eligibility,
+              availability and any fees must be confirmed before applications are accepted.
+            </p>
+            <dl class="program-details">
+              <div><dt>Location</dt><dd>[Accommodation location]</dd></div>
+              <div><dt>Enquiries</dt><dd>[Accommodation contact person]</dd></div>
+            </dl>
+            <a class="button button-secondary apply-button" data-apply href="#" aria-disabled="true">
+              Apply for accommodation
+            </a>
+          </article>
+        </div>
+        <p class="application-note">
+          An application or enquiry does not guarantee admission, medical assistance or accommodation.
+        </p>
+      </section>
+
+      <section class="future section-wrap" id="future" aria-labelledby="future-title">
+        <div class="future-intro">
+          <p class="eyebrow">Looking ahead</p>
+          <h2 id="future-title">What we’re planning</h2>
+          <p>
+            The trust will share proposed initiatives here as they develop. These are future plans,
+            not services currently available.
+          </p>
+        </div>
+        <article class="future-card">
+          <span class="future-label">Example — replace with a trustee-approved update</span>
+          <h3>[Proposed initiative]</h3>
+          <dl>
+            <div><dt>Who it would serve</dt><dd>[Intended community or students]</dd></div>
+            <div><dt>Current stage</dt><dd>[Exploring / preparing / approved]</dd></div>
+            <div><dt>Next confirmed step</dt><dd>[Next step confirmed by the trustees]</dd></div>
+          </dl>
+        </article>
+      </section>
+
+      <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <h2 id="contact-title">Contact the trust</h2>
+          <p>For questions about programs or application availability, contact:</p>
+        </div>
+        <address class="contact-card">
+          <strong>Rajaka Sankshema Trust</strong>
+          <span>Phone: [Trust office phone]</span>
+          <span>Email: [Trust contact email]</span>
+          <span>Office: [Trust office address]</span>
+        </address>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-wrap footer-inner">
+        <a class="footer-brand" href="#home">Rajaka Sankshema Trust</a>
+        <p>Unity, Education, Health</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
