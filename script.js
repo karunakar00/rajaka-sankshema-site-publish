@@ -87,7 +87,8 @@ function showSlide(index) {
   caption.textContent = media.caption;
   figure.append(caption);
   galleryStage.append(figure);
-  slideCount.textContent = `${index + 1} of ${trustMedia.length}`;
+  slideCount.textContent =
+    `${index + 1} of ${trustMedia.length} / ${trustMedia.length}లో ${index + 1}`;
   startSlideshow();
 }
 
@@ -103,7 +104,9 @@ previousButton.addEventListener("click", showPreviousSlide);
 nextButton.addEventListener("click", showNextSlide);
 pauseButton.addEventListener("click", () => {
   slideshowPaused = !slideshowPaused;
-  pauseButton.textContent = slideshowPaused ? "Play slideshow" : "Pause";
+  pauseButton.textContent = slideshowPaused
+    ? "Play slideshow / స్లైడ్‌షో ప్రారంభించండి"
+    : "Pause / నిలిపివేయండి";
   startSlideshow();
 });
 
@@ -113,7 +116,7 @@ if (trustMedia.length) {
   pauseButton.disabled = false;
   showSlide(0);
 } else {
-  pauseButton.textContent = "Pause";
+  pauseButton.textContent = "Pause / నిలిపివేయండి";
 }
 
 /*
@@ -124,13 +127,14 @@ const programApplications = {
   education: { status: "unconfirmed", url: "" },
   medical: { status: "unconfirmed", url: "" },
   accommodation: { status: "unconfirmed", url: "" },
+  annadana: { status: "unconfirmed", url: "" },
 };
 
 const statusLabels = {
-  open: "Applications open",
-  closed: "Applications closed",
-  planned: "Planned",
-  unconfirmed: "Availability to be confirmed",
+  open: "Applications open / దరఖాస్తులు ప్రారంభమయ్యాయి",
+  closed: "Applications closed / దరఖాస్తుల స్వీకరణ ముగిసింది",
+  planned: "Planned / ప్రణాళికలో ఉంది",
+  unconfirmed: "Availability to be confirmed / అందుబాటును నిర్ధారించాలి",
 };
 
 document.querySelectorAll("[data-program]").forEach((card) => {
