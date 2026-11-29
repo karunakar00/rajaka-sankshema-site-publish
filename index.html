@@ -12,12 +12,15 @@
   <body>
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Rajaka Sankshema Trust home">
-        <img class="brand-logo brand-logo-left" src="assets/trust-logo-primary.jpeg" alt="Rajaka Sankshema Trust primary logo">
+        <span class="brand-left-group">
+          <img class="brand-logo brand-logo-left" src="assets/header-trust-mark.jpg" width="512" height="512" alt="Official Rajaka Sankshema Trust logo">
+          <img class="brand-community-strip" src="assets/header-community-portraits.jpg" width="866" height="282" alt="Three community portraits supplied for the Trust header">
+        </span>
         <span class="brand-copy">
           <strong>Rajaka Sankshema Trust</strong>
           <span data-i18n="motto">Food <i>·</i> Education <i>·</i> Medical Support</span>
         </span>
-        <img class="brand-logo brand-logo-right" src="assets/trust-logo-secondary.jpeg" alt="Rajaka Sankshema Trust secondary logo">
+        <img class="brand-logo brand-logo-right" src="assets/header-education-mark.jpg" width="512" height="512" alt="Sant Gadge Baba Vidyapeeth official emblem">
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
@@ -244,10 +247,12 @@
         <h3 data-i18n="homepageImages">Homepage images</h3>
         <form id="image-form" class="admin-form compact-form">
           <div id="homepage-image-fields" class="homepage-image-fields"></div>
-          <button class="button button-green" type="submit" data-i18n="saveImages">Save images</button>
         </form>
-        <button class="button button-green" type="submit" form="content-form" data-i18n="saveChanges">Save content</button>
-        <button class="button button-outline" type="submit" form="contact-form" data-i18n="saveContact">Save contact details</button>
+        <div class="admin-save-actions">
+          <button class="button button-green button-compact" type="submit" form="image-form" data-i18n="saveImages">Save images</button>
+          <button class="button button-green button-compact" type="submit" form="content-form" data-i18n="saveChanges">Save content</button>
+          <button class="button button-outline button-compact" type="submit" form="contact-form" data-i18n="saveContact">Save contact details</button>
+        </div>
       </div>
       <div class="admin-panel" data-panel="members">
         <label class="fee-control"><span data-i18n="membershipFee">Membership fee (₹)</span><input id="membership-fee" type="number" min="0" step="1"></label>

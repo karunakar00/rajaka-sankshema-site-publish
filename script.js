@@ -5,6 +5,7 @@ const translations = {
     navTransparency: "Trust & Transparency", transparencyEyebrow: "Open information",
     transparencyTitle: "Trust & Transparency", transparencyNote: "Official documents and reports",
     noPublishedDocuments: "Official Trust documents will be available here when published.",
+    viewDocument: "View Document", downloadDocument: "Download",
     imageLicensing: "Image licensing", imageSource: "Source", licenseTerms: "License terms",
     heroEyebrow: "Together for a stronger community",
     heroTitle: "Serving people.<br>Building better lives.", heroDescription: "A community trust committed to helping people access food, education and medical support.",
@@ -79,6 +80,7 @@ const translations = {
     navTransparency: "ట్రస్ట్ పారదర్శకత", transparencyEyebrow: "బహిరంగ సమాచారం",
     transparencyTitle: "ట్రస్ట్ పారదర్శకత", transparencyNote: "అధికారిక పత్రాలు మరియు నివేదికలు",
     noPublishedDocuments: "ప్రచురించిన అధికారిక ట్రస్ట్ పత్రాలు ఇక్కడ అందుబాటులో ఉంటాయి.",
+    viewDocument: "పత్రాన్ని చూడండి", downloadDocument: "డౌన్‌లోడ్",
     imageLicensing: "చిత్ర లైసెన్స్ సమాచారం", imageSource: "మూలం", licenseTerms: "లైసెన్స్ నిబంధనలు",
     heroEyebrow: "బలమైన సమాజం కోసం కలిసి",
     heroTitle: "ప్రజలకు సేవ.<br>మెరుగైన జీవితాలు.", heroDescription: "ఆహారం, విద్య మరియు వైద్య సహాయం అందించేందుకు కృషి చేసే సమాజ సేవా ట్రస్ట్.",
@@ -618,6 +620,14 @@ function displayDashboard(which) {
   document.querySelector(`#${which}-dashboard`).scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
+function openAdminContentEditor(section) {
+  displayDashboard("admin");
+  document.querySelectorAll(".admin-tab").forEach((tab) => tab.classList.toggle("is-active", tab.dataset.tab === "content"));
+  document.querySelectorAll(".admin-panel").forEach((panel) => panel.classList.toggle("is-active", panel.dataset.panel === "content"));
+  const fieldName = section === "about" ? "aboutTitle" : "heroTitle";
+  document.querySelector(`#content-form [name="${fieldName}"]`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
 function closeDashboard() {
   document.querySelector("main").hidden = false;
   document.querySelector("#member-dashboard").hidden = true;
@@ -940,11 +950,11 @@ function renderTransparency() {
       view.href = entry.dataUrl;
       view.target = "_blank";
       view.rel = "noopener noreferrer";
-      view.textContent = "View Document";
+      view.textContent = translations[currentLanguage].viewDocument || translations.en.viewDocument;
       const download = document.createElement("a");
       download.href = entry.dataUrl;
       download.download = entry.fileName;
-      download.textContent = "Download";
+      download.textContent = translations[currentLanguage].downloadDocument || translations.en.downloadDocument;
       actions.append(view, download);
       item.append(actions);
       list.append(item);
@@ -2376,10 +2386,14 @@ menuToggle.addEventListener("click", () => {
 });
 primaryNav.addEventListener("click", (event) => {
   const link = event.target.closest("a[href^='#']");
-  if (link && document.querySelector("main").hidden) {
+  const target = link?.getAttribute("href");
+  if (link && currentSession?.role === "admin" && (target === "#home" || target === "#about")) {
+    event.preventDefault();
+    openAdminContentEditor(target === "#about" ? "about" : "home");
+  } else if (link && document.querySelector("main").hidden) {
     event.preventDefault();
     closeDashboard();
-    document.querySelector(link.getAttribute("href")).scrollIntoView({ behavior: "smooth", block: "start" });
+    document.querySelector(target).scrollIntoView({ behavior: "smooth", block: "start" });
   }
   if (event.target.closest("a, button")) {
     menuToggle.setAttribute("aria-expanded", "false");
