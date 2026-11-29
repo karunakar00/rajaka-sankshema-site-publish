@@ -3,544 +3,363 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#164e45">
-    <meta
-      name="description"
-      content="Rajaka Sankshema Trust programs and donation schemes | రజక సంక్షేమ ట్రస్ట్ కార్యక్రమాలు మరియు విరాళ పథకాలు"
-    >
-    <title>Rajaka Sankshema Trust | రజక సంక్షేమ ట్రస్ట్</title>
+    <meta name="theme-color" content="#13532f">
+    <meta name="description" content="Rajaka Sankshema Trust supports community wellbeing through food, education and medical assistance.">
+    <title>Rajaka Sankshema Trust | Serving People, Building Better Lives</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">
-      Skip to main content
-      <span class="telugu-text" lang="te">ప్రధాన విషయానికి వెళ్లండి</span>
-    </a>
-
     <header class="site-header">
-      <a class="brand" href="#home" aria-label="Rajaka Sankshema Trust home | రజక సంక్షేమ ట్రస్ట్ హోమ్">
-        <img class="brand-logo" src="assets/trust-logo.jpeg" alt="">
-        <span class="brand-name">
-          Rajaka Sankshema Trust
-          <span class="telugu-text" lang="te">రజక సంక్షేమ ట్రస్ట్</span>
+      <a class="brand" href="#home" aria-label="Rajaka Sankshema Trust home">
+        <img class="brand-logo brand-logo-left" src="assets/trust-logo-primary.jpeg" alt="Rajaka Sankshema Trust primary logo">
+        <span class="brand-copy">
+          <strong>Rajaka Sankshema Trust</strong>
+          <span data-i18n="motto">Food <i>·</i> Education <i>·</i> Medical Support</span>
         </span>
+        <img class="brand-logo brand-logo-right" src="assets/trust-logo-secondary.jpeg" alt="Rajaka Sankshema Trust secondary logo">
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span class="menu-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Toggle navigation / నావిగేషన్ తెరవండి</span>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
       </button>
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation / ప్రధాన నావిగేషన్">
-        <a href="#about">About the Trust<span class="telugu-text" lang="te">ట్రస్ట్ గురించి</span></a>
-        <a href="#programs">Programs<span class="telugu-text" lang="te">కార్యక్రమాలు</span></a>
-        <a href="#donations">Donation schemes<span class="telugu-text" lang="te">విరాళ పథకాలు</span></a>
-        <a href="#gallery">Photos &amp; videos<span class="telugu-text" lang="te">ఫోటోలు మరియు వీడియోలు</span></a>
-        <a href="#future">Future Plans<span class="telugu-text" lang="te">భవిష్యత్ ప్రణాళికలు</span></a>
-        <a href="#contact">Contact<span class="telugu-text" lang="te">సంప్రదించండి</span></a>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#about" data-i18n="navAbout">About us</a>
+        <a href="#services" data-i18n="navServices">Our services</a>
+        <a href="#gallery" data-i18n="navGallery">Gallery</a>
+        <a href="#transparency" data-i18n="navTransparency">Trust &amp; Transparency</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
+
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Choose language">
+          <button type="button" data-language="en" aria-pressed="true">English</button>
+          <button type="button" data-language="te" aria-pressed="false">తెలుగు</button>
+        </div>
+        <a class="button button-gold header-donate" href="#donate"><span data-i18n="navDonate">Donate</span></a>
+        <button class="button button-outline membership-open" type="button" data-open="membership">
+          <span aria-hidden="true">＋</span> <span data-i18n="membership">Membership Form</span>
+        </button>
+        <button class="button button-green login-open" type="button" data-open="login">
+          <span aria-hidden="true">♙</span> <span data-i18n="login">Login</span>
+        </button>
+        <span class="authenticated-user" id="authenticated-user" hidden></span>
+        <button class="button button-outline header-logout" id="header-logout" type="button" data-i18n="logout" hidden>Log out</button>
+      </div>
     </header>
 
-    <main id="main">
-      <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">
-            Together, we can support brighter futures
-            <span class="telugu-text" lang="te">మనమంతా కలిసి మెరుగైన భవిష్యత్తుకు తోడ్పడగలం</span>
-          </p>
-          <h1 id="hero-title">
-            Rajaka Sankshema Trust
-            <span class="telugu-text" lang="te">రజక సంక్షేమ ట్రస్ట్</span>
-          </h1>
-          <p class="tagline">
-            Unity, Education, Health
-            <span class="telugu-text" lang="te">ఐక్యత, విద్య, ఆరోగ్యం</span>
-          </p>
-          <p class="hero-intro">
-            Rajaka Sankshema Trust works toward free education from Class 6 through postgraduate study,
-            medical support, residential accommodation for students and annadanam (food service).
-            Explore the trust's priorities and contact the team to learn more.
-            <span class="telugu-text" lang="te">
-              రజక సంక్షేమ ట్రస్ట్ 6వ తరగతి నుంచి పీజీ వరకు ఉచిత విద్య, వైద్య సహాయం, విద్యార్థుల వసతి
-              మరియు అన్నదాన సేవల కోసం కృషి చేస్తోంది. ట్రస్ట్ ప్రాధాన్యతలను తెలుసుకుని మరిన్ని
-              వివరాల కోసం బృందాన్ని సంప్రదించండి.
-            </span>
-          </p>
-          <a class="button button-primary" href="#programs">
-            Explore our programs
-            <span class="telugu-text" lang="te">మా కార్యక్రమాలను చూడండి</span>
-          </a>
-          <p class="draft-note">
-            Program availability and application links are being confirmed by the trust.
-            <span class="telugu-text" lang="te">
-              కార్యక్రమాల అందుబాటు మరియు దరఖాస్తు లింకులను ట్రస్ట్ నిర్ధారిస్తోంది.
-            </span>
-          </p>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <span class="eyebrow" data-i18n="heroEyebrow">Together for a stronger community</span>
+          <h1 data-i18n="heroTitle">Serving people.<br>Building better lives.</h1>
+          <p data-i18n="heroDescription">A community trust committed to helping people access food, education and medical support.</p>
+          <a class="button button-green hero-button" href="#services"><span data-i18n="explore">Explore our services</span><span aria-hidden="true">→</span></a>
         </div>
-
-      </section>
-
-      <section class="about section-wrap" id="about" aria-labelledby="about-title">
-        <div class="section-heading">
-          <p class="eyebrow">
-            Our purpose
-            <span class="telugu-text" lang="te">మా లక్ష్యం</span>
-          </p>
-          <h2 id="about-title">
-            Support for education, health, student life and food
-            <span class="telugu-text" lang="te">విద్య, ఆరోగ్యం, విద్యార్థి జీవనం మరియు ఆహార సహాయం</span>
-          </h2>
-        </div>
-        <p class="about-copy">
-          The trust's purpose is to help students and families access educational opportunities,
-          medical support, a place to stay while studying and annadanam (food service). The exact
-          eligibility, support available and application periods depend on details confirmed by the trust.
-          <span class="telugu-text" lang="te">
-            విద్యావకాశాలు, వైద్య సహాయం, చదువుకునే సమయంలో వసతి మరియు అన్నదాన సేవలను విద్యార్థులు,
-            కుటుంబాలు పొందేందుకు తోడ్పడటం ట్రస్ట్ లక్ష్యం. అర్హతలు, అందుబాటులో ఉన్న సహాయం మరియు
-            దరఖాస్తు గడువులు ట్రస్ట్ నిర్ధారించిన వివరాలపై ఆధారపడి ఉంటాయి.
-          </span>
-        </p>
-        <div class="priority-list">
-          <article class="priority">
-            <span class="priority-number">01</span>
-            <h3>Sant Gadge Baba Vidyapeeth</h3>
-            <p class="telugu-text" lang="te">సంత్ గాడ్గే బాబా విద్యాపీట్</p>
-            <p>
-              Free education, with the stated scope extending from Class 6 through postgraduate study (PG).
-              <span class="telugu-text" lang="te">
-                6వ తరగతి నుంచి పీజీ వరకు ఉచిత విద్య ఈ పథకం పరిధిగా పేర్కొనబడింది.
-              </span>
-            </p>
-          </article>
-          <article class="priority">
-            <span class="priority-number">02</span>
-            <h3>Sanjeevani Nitya Arogya Seva</h3>
-            <p class="telugu-text" lang="te">సంజీవని నిత్య ఆరోగ్యాసేవ</p>
-            <p>
-              Medical and hospital service details, eligibility and availability are to be confirmed.
-              <span class="telugu-text" lang="te">
-                వైద్య మరియు ఆసుపత్రి సేవల వివరాలు, అర్హత, అందుబాటు ఇంకా నిర్ధారించాల్సి ఉంది.
-              </span>
-            </p>
-          </article>
-          <article class="priority">
-            <span class="priority-number">03</span>
-            <h3>
-              Student accommodation
-              <span class="telugu-text" lang="te">విద్యార్థుల వసతి</span>
-            </h3>
-            <p>
-              Residential accommodation for students, subject to confirmed location and availability.
-              <span class="telugu-text" lang="te">
-                స్థలం మరియు అందుబాటు నిర్ధారణకు లోబడి విద్యార్థులకు వసతి కల్పించబడుతుంది.
-              </span>
-            </p>
-          </article>
-          <article class="priority">
-            <span class="priority-number">04</span>
-            <h3>
-              Annadanam
-              <span class="telugu-text" lang="te">అన్నదానం</span>
-            </h3>
-            <p class="telugu-text" lang="te">అన్న దాన పథకం</p>
-            <p>
-              Akshaya Nitya Annadana Scheme; schedule and service details are to be confirmed.
-              <span class="telugu-text" lang="te">
-                అక్షయ నిత్య అన్నదాన పథకం; షెడ్యూల్ మరియు సేవా వివరాలు నిర్ధారించాల్సి ఉన్నాయి.
-              </span>
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="programs section-wrap" id="programs" aria-labelledby="programs-title">
-        <div class="section-heading">
-          <p class="eyebrow">
-            How we support
-            <span class="telugu-text" lang="te">మేము ఎలా తోడ్పడతాము</span>
-          </p>
-          <h2 id="programs-title">
-            Our programs
-            <span class="telugu-text" lang="te">మా కార్యక్రమాలు</span>
-          </h2>
-          <p>
-            Choose a program to see its current status and find out how to enquire or apply.
-            <span class="telugu-text" lang="te">
-              కార్యక్రమం ప్రస్తుత స్థితిని తెలుసుకుని, విచారించడానికి లేదా దరఖాస్తు చేయడానికి ఒక
-              కార్యక్రమాన్ని ఎంచుకోండి.
-            </span>
-          </p>
-        </div>
-        <div class="program-grid">
-          <article class="program-card" data-program="education">
-            <div class="program-card-top">
-              <span class="program-icon" aria-hidden="true">01</span>
-              <span class="status-badge" data-status>Availability to be confirmed</span>
-            </div>
-            <h3>Sant Gadge Baba Vidyapeeth</h3>
-            <p class="telugu-text" lang="te">సంత్ గాడ్గే బాబా విద్యాపీట్</p>
-            <p>
-              Free education is listed as a trust priority. Its scope is stated to extend from
-              Class 6 through postgraduate study (PG); current eligibility and covered costs must
-              be confirmed before applications open.
-              <span class="telugu-text" lang="te">
-                ఉచిత విద్య ట్రస్ట్ ప్రాధాన్యతగా పేర్కొనబడింది. దీని పరిధి 6వ తరగతి నుంచి పీజీ వరకు
-                అని తెలియజేయబడింది; దరఖాస్తులు ప్రారంభమయ్యే ముందు ప్రస్తుత అర్హతలు మరియు ఖర్చుల
-                వివరాలు నిర్ధారించాలి.
-              </span>
-            </p>
-            <dl class="program-details">
-              <div>
-                <dt>Location<span class="telugu-text" lang="te">స్థలం</span></dt>
-                <dd>
-                  [Education program location to be confirmed]
-                  <span class="telugu-text" lang="te">[విద్యా కార్యక్రమ స్థలం నిర్ధారించాల్సి ఉంది]</span>
-                </dd>
-              </div>
-              <div>
-                <dt>Next step<span class="telugu-text" lang="te">తదుపరి చర్య</span></dt>
-                <dd>
-                  Ask the trust to confirm eligibility and dates.
-                  <span class="telugu-text" lang="te">అర్హతలు మరియు తేదీలను ట్రస్ట్‌తో నిర్ధారించండి.</span>
-                </dd>
-              </div>
-            </dl>
-            <a class="button button-secondary apply-button" data-apply href="#" aria-disabled="true">
-              Apply for education
-              <span class="telugu-text" lang="te">విద్య కోసం దరఖాస్తు చేయండి</span>
-            </a>
-          </article>
-
-          <article class="program-card" data-program="medical">
-            <div class="program-card-top">
-              <span class="program-icon" aria-hidden="true">02</span>
-              <span class="status-badge" data-status>Availability to be confirmed</span>
-            </div>
-            <h3>Sanjeevani Nitya Arogya Seva</h3>
-            <p class="telugu-text" lang="te">సంజీవని నిత్య ఆరోగ్యాసేవ</p>
-            <p>
-              Medical and hospital services under this scheme are subject to confirmation. Contact
-              the trust to ask about services, location, eligibility and current availability.
-              <span class="telugu-text" lang="te">
-                ఈ పథకం కింద వైద్య మరియు ఆసుపత్రి సేవలు ట్రస్ట్ నిర్ధారణకు లోబడి ఉంటాయి. సేవలు,
-                స్థలం, అర్హత మరియు ప్రస్తుత అందుబాటు గురించి ట్రస్ట్‌ను సంప్రదించండి.
-              </span>
-            </p>
-            <dl class="program-details">
-              <div>
-                <dt>Eligibility<span class="telugu-text" lang="te">అర్హత</span></dt>
-                <dd>
-                  [To be confirmed by the trust]
-                  <span class="telugu-text" lang="te">[ట్రస్ట్ నిర్ధారించాల్సి ఉంది]</span>
-                </dd>
-              </div>
-              <div>
-                <dt>Next step<span class="telugu-text" lang="te">తదుపరి చర్య</span></dt>
-                <dd>
-                  Ask the trust to confirm hospital and medical-service details.
-                  <span class="telugu-text" lang="te">ఆసుపత్రి మరియు వైద్య సేవల వివరాలను ట్రస్ట్‌తో నిర్ధారించండి.</span>
-                </dd>
-              </div>
-            </dl>
-            <a class="button button-secondary apply-button" data-apply href="#" aria-disabled="true">
-              Enquire about the medical scheme
-              <span class="telugu-text" lang="te">వైద్య పథకం గురించి విచారించండి</span>
-            </a>
-          </article>
-
-          <article class="program-card" data-program="accommodation">
-            <div class="program-card-top">
-              <span class="program-icon" aria-hidden="true">03</span>
-              <span class="status-badge" data-status>Availability to be confirmed</span>
-            </div>
-            <h3>Student accommodation</h3>
-            <p>
-              Residential accommodation is one of the trust's priorities. Location, student eligibility,
-              availability and any fees must be confirmed before applications are accepted.
-              <span class="telugu-text" lang="te">
-                విద్యార్థుల వసతి ట్రస్ట్ ప్రాధాన్యతల్లో ఒకటి. దరఖాస్తులు స్వీకరించే ముందు స్థలం,
-                విద్యార్థుల అర్హత, అందుబాటు మరియు రుసుములు నిర్ధారించాలి.
-              </span>
-            </p>
-            <dl class="program-details">
-              <div>
-                <dt>Location<span class="telugu-text" lang="te">స్థలం</span></dt>
-                <dd>[Accommodation location]<span class="telugu-text" lang="te">[వసతి స్థలం]</span></dd>
-              </div>
-              <div>
-                <dt>Enquiries<span class="telugu-text" lang="te">విచారణలు</span></dt>
-                <dd>
-                  [Accommodation contact person]
-                  <span class="telugu-text" lang="te">[వసతి వివరాల కోసం సంప్రదించాల్సిన వ్యక్తి]</span>
-                </dd>
-              </div>
-            </dl>
-            <a class="button button-secondary apply-button" data-apply href="#" aria-disabled="true">
-              Apply for accommodation
-              <span class="telugu-text" lang="te">వసతి కోసం దరఖాస్తు చేయండి</span>
-            </a>
-          </article>
-
-          <article class="program-card" data-program="annadana">
-            <div class="program-card-top">
-              <span class="program-icon" aria-hidden="true">04</span>
-              <span class="status-badge" data-status>Availability to be confirmed</span>
-            </div>
-            <h3>Rajaka Sankshema Akshaya Nitya Annadana Scheme</h3>
-            <p class="telugu-text" lang="te">అక్షయ నిత్య అన్నదాన పథకం</p>
-            <p>
-              Annadanam (food service) is listed as a trust scheme. Its location, schedule,
-              participation details and current availability must be confirmed by the trust.
-              <span class="telugu-text" lang="te">
-                అన్నదానం ట్రస్ట్ పథకంగా పేర్కొనబడింది. స్థలం, షెడ్యూల్, పాల్గొనే వివరాలు మరియు
-                ప్రస్తుత అందుబాటును ట్రస్ట్ నిర్ధారించాలి.
-              </span>
-            </p>
-            <dl class="program-details">
-              <div>
-                <dt>Location<span class="telugu-text" lang="te">స్థలం</span></dt>
-                <dd>[To be confirmed by the trust]<span class="telugu-text" lang="te">[ట్రస్ట్ నిర్ధారించాల్సి ఉంది]</span></dd>
-              </div>
-              <div>
-                <dt>Schedule<span class="telugu-text" lang="te">షెడ్యూల్</span></dt>
-                <dd>[To be confirmed by the trust]<span class="telugu-text" lang="te">[ట్రస్ట్ నిర్ధారించాల్సి ఉంది]</span></dd>
-              </div>
-              <div>
-                <dt>Next step<span class="telugu-text" lang="te">తదుపరి చర్య</span></dt>
-                <dd>
-                  Contact the trust to ask about the scheme.
-                  <span class="telugu-text" lang="te">ఈ పథకం గురించి తెలుసుకోవడానికి ట్రస్ట్‌ను సంప్రదించండి.</span>
-                </dd>
-              </div>
-            </dl>
-            <a class="button button-secondary apply-button" data-apply href="#" aria-disabled="true">
-              Enquire about the scheme
-              <span class="telugu-text" lang="te">పథకం గురించి విచారించండి</span>
-            </a>
-          </article>
-        </div>
-        <p class="application-note">
-          An application or enquiry does not guarantee admission, medical assistance, accommodation
-          or food service.
-          <span class="telugu-text" lang="te">
-            దరఖాస్తు లేదా విచారణ చేసినంత మాత్రాన ప్రవేశం, వైద్య సహాయం, వసతి లేదా ఆహార సేవ
-            లభిస్తాయని హామీ లేదు.
-          </span>
-        </p>
-      </section>
-
-      <section class="donations section-wrap" id="donations" aria-labelledby="donations-title">
-        <div class="section-heading">
-          <p class="eyebrow">
-            Support the trust
-            <span class="telugu-text" lang="te">ట్రస్ట్‌కు తోడ్పడండి</span>
-          </p>
-          <h2 id="donations-title">
-            Donation schemes
-            <span class="telugu-text" lang="te">విరాళ పథకాలు</span>
-          </h2>
-          <p>
-            These are the scheme names provided by the trust. Donation methods, fund allocation
-            details and receipt information will be published after trustee confirmation.
-            <span class="telugu-text" lang="te">
-              ఇవి ట్రస్ట్ అందించిన పథకాల పేర్లు. విరాళం చెల్లించే విధానం, నిధుల వినియోగ వివరాలు
-              మరియు రసీదు సమాచారం ట్రస్టీలు నిర్ధారించిన తర్వాత ప్రచురించబడతాయి.
-            </span>
-          </p>
-        </div>
-        <div class="program-grid">
-          <article class="program-card">
-            <h3>
-              Food donations
-              <span class="telugu-text" lang="te">ఆహార విరాళాలు</span>
-            </h3>
-            <p>Rajaka Sankshema Akshaya Nitya Annadana Scheme</p>
-            <p class="telugu-text" lang="te">రజక సంక్షేమ అక్షయ నిత్య అన్నదాన పథకం</p>
-            <p>
-              For contributions to the Akshaya Nitya Annadana Scheme.
-              <span class="telugu-text" lang="te">అక్షయ నిత్య అన్నదాన పథకానికి విరాళాలు ఇవ్వడానికి.</span>
-            </p>
-            <dl class="program-details">
-              <div>
-                <dt>How to contribute<span class="telugu-text" lang="te">విరాళం ఎలా ఇవ్వాలి</span></dt>
-                <dd>
-                  [Trust-approved donation details to be added]
-                  <span class="telugu-text" lang="te">[ట్రస్ట్ ఆమోదించిన విరాళ వివరాలు జోడించాలి]</span>
-                </dd>
-              </div>
-              <div>
-                <dt>Receipt information<span class="telugu-text" lang="te">రసీదు సమాచారం</span></dt>
-                <dd>[To be confirmed by the trust]<span class="telugu-text" lang="te">[ట్రస్ట్ నిర్ధారించాల్సి ఉంది]</span></dd>
-              </div>
-            </dl>
-          </article>
-          <article class="program-card">
-            <h3>
-              Medical and hospital donations
-              <span class="telugu-text" lang="te">వైద్య మరియు ఆసుపత్రి విరాళాలు</span>
-            </h3>
-            <p>Rajaka Sankshema Sanjeevani Nitya Arogya Nidhi</p>
-            <p class="telugu-text" lang="te">రజక సంక్షేమ సంజీవని నిత్య ఆరోగ్య నిది</p>
-            <p>
-              For contributions to the Sanjeevani Nitya Arogya Seva scheme.
-              <span class="telugu-text" lang="te">సంజీవని నిత్య ఆరోగ్యసేవ పథకానికి విరాళాలు ఇవ్వడానికి.</span>
-            </p>
-            <dl class="program-details">
-              <div>
-                <dt>How to contribute<span class="telugu-text" lang="te">విరాళం ఎలా ఇవ్వాలి</span></dt>
-                <dd>
-                  [Trust-approved donation details to be added]
-                  <span class="telugu-text" lang="te">[ట్రస్ట్ ఆమోదించిన విరాళ వివరాలు జోడించాలి]</span>
-                </dd>
-              </div>
-              <div>
-                <dt>Receipt information<span class="telugu-text" lang="te">రసీదు సమాచారం</span></dt>
-                <dd>[To be confirmed by the trust]<span class="telugu-text" lang="te">[ట్రస్ట్ నిర్ధారించాల్సి ఉంది]</span></dd>
-              </div>
-            </dl>
-          </article>
-        </div>
-        <p class="application-note">
-          No payment links are provided until official donation and receipt details are confirmed.
-          <span class="telugu-text" lang="te">
-            అధికారిక విరాళ చెల్లింపు మరియు రసీదు వివరాలు నిర్ధారించే వరకు చెల్లింపు లింకులు ఇవ్వబడవు.
-          </span>
-        </p>
-      </section>
-
-      <section class="scheme-gallery section-wrap" id="gallery" aria-labelledby="gallery-title">
-        <div class="section-heading">
-          <p class="eyebrow">
-            Program stories
-            <span class="telugu-text" lang="te">కార్యక్రమాల విశేషాలు</span>
-          </p>
-          <h2 id="gallery-title">
-            Photos and videos
-            <span class="telugu-text" lang="te">ఫోటోలు మరియు వీడియోలు</span>
-          </h2>
-          <p>
-            Trust-approved media for the education, medical, accommodation and annadana schemes
-            will be shown here. AI-generated media will be labelled as illustrative.
-            <span class="telugu-text" lang="te">
-              విద్య, వైద్యం, వసతి మరియు అన్నదాన పథకాలకు సంబంధించిన ట్రస్ట్ ఆమోదించిన మీడియా ఇక్కడ
-              చూపబడుతుంది. కృత్రిమ మేధతో రూపొందించిన మీడియాను ఉదాహరణాత్మకంగా స్పష్టంగా గుర్తిస్తాము.
-            </span>
-          </p>
-        </div>
-        <div class="gallery" aria-label="Trust scheme photo and video gallery / ట్రస్ట్ పథకాల ఫోటో మరియు వీడియో గ్యాలరీ">
-          <div class="gallery-stage" id="gallery-stage" aria-live="polite">
-            <div class="media-empty">
-              <span class="media-icon" aria-hidden="true">✦</span>
-              <h2>
-                Scheme photos and videos
-                <span class="telugu-text" lang="te">పథకాల ఫోటోలు మరియు వీడియోలు</span>
-              </h2>
-              <p>
-                Trust-approved photos and videos will appear here.
-                <span class="telugu-text" lang="te">ట్రస్ట్ ఆమోదించిన ఫోటోలు మరియు వీడియోలు ఇక్కడ కనిపిస్తాయి.</span>
-              </p>
-              <p class="media-reminder">
-                No media has been approved for publication yet.
-                <span class="telugu-text" lang="te">ప్రచురణ కోసం ఇంకా ఏ మీడియాకూ ఆమోదం లభించలేదు.</span>
-              </p>
-            </div>
+        <div class="hero-art">
+          <div class="sun"></div>
+          <div class="art-circle art-circle-one"></div>
+          <div class="art-circle art-circle-two"></div>
+          <div class="art-card" id="hero-slideshow" role="img" aria-label="Photographs of the Trust's community services">
+            <img class="hero-slide is-active" data-slide-layer="0" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Students_receiving_mid_day_meals_at_Vaithi_Kuppam_Tsunami_hit_village_in_Pondicherry.jpg" alt="">
+            <img class="hero-slide" data-slide-layer="1" src="" alt="" aria-hidden="true">
           </div>
-          <div class="gallery-controls" aria-label="Gallery controls / గ్యాలరీ నియంత్రణలు">
-            <button type="button" id="previous-slide" aria-label="Previous slide / మునుపటి స్లైడ్" disabled>‹</button>
-            <span id="slide-count" aria-live="polite">Media pending / మీడియా త్వరలో</span>
-            <button type="button" id="next-slide" aria-label="Next slide / తదుపరి స్లైడ్" disabled>›</button>
-            <button type="button" id="pause-slideshow" class="pause-button" disabled>
-              Pause
-              <span class="telugu-text" lang="te">నిలిపివేయండి</span>
-            </button>
+          <span class="art-leaf leaf-one">✦</span>
+          <span class="art-leaf leaf-two">✦</span>
+        </div>
+        <div class="hero-ribbon"><span data-i18n="heroRibbon">Care that brings us together</span><span aria-hidden="true">✦</span></div>
+      </section>
+
+      <section class="services section-wrap" id="services" aria-labelledby="services-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow" data-i18n="servicesEyebrow">Here for every step</span>
+            <h2 id="services-title" data-i18n="servicesTitle">Support for a brighter future</h2>
           </div>
+          <span class="section-note" data-i18n="servicesNote">Our community programs</span>
+        </div>
+        <div class="service-grid" id="service-grid">
+          <article class="service-card food-card">
+            <div class="service-image-wrap">
+              <img class="service-image" data-i18n-alt="foodImageAlt" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Students_receiving_mid_day_meals_at_Vaithi_Kuppam_Tsunami_hit_village_in_Pondicherry.jpg" alt="Students receiving mid-day meals in Vaithi Kuppam, Pondicherry">
+            </div>
+            <h3 data-i18n="foodTitle">Food assistance</h3>
+            <p data-i18n="foodDescription">Nutritious food support for individuals and families in need.</p>
+            <div class="scheme-disclosure">
+              <div class="scheme-list">
+                <div><span class="scheme-label" data-i18n="serviceScheme">Service scheme</span><strong data-i18n="foodServiceScheme">Annadana Scheme</strong></div>
+                <div><span class="scheme-label" data-i18n="donationScheme">Donation scheme</span><strong data-i18n="foodDonationScheme">Rajaka Sankshema Akshaya Nitya Annadana Scheme</strong></div>
+              </div>
+            </div>
+          </article>
+          <article class="service-card education-card">
+            <div class="service-image-wrap">
+              <img class="service-image" data-i18n-alt="educationImageAlt" src="https://upload.wikimedia.org/wikipedia/commons/4/4d/A_children_village_school_in_Kovalam_Kerala_India.jpg" alt="Students at a village school in Kovalam, Kerala">
+            </div>
+            <h3 data-i18n="educationTitle">Education support</h3>
+            <p data-i18n="educationDescription">Encouraging students through education assistance and guidance.</p>
+            <div class="scheme-disclosure">
+              <div class="scheme-list">
+                <div><span class="scheme-label" data-i18n="serviceScheme">Service scheme</span><strong data-i18n="educationServiceScheme">Free Education — Sant Gadge Baba Vidyapeeth</strong></div>
+              </div>
+            </div>
+          </article>
+          <article class="service-card medical-card">
+            <div class="service-image-wrap">
+              <img class="service-image" data-i18n-alt="medicalImageAlt" src="https://upload.wikimedia.org/wikipedia/commons/9/95/Doctor_examining_a_patient_at_an_ayurvedic_medical_camp_conducted_as_part_of_the_Bharat_Nirman_Public_Information_Campaign%2C_organised_by_Press_Information_Bureau%2C_Thiruvananthapuram%2C_at_Thrikkunnapuzha%2C_Alappuhza_district.jpg" alt="A doctor examining a patient at a medical camp in Alappuzha district, Kerala">
+            </div>
+            <h3 data-i18n="medicalTitle">Medical assistance</h3>
+            <p data-i18n="medicalDescription">Helping people find support for medical needs and care.</p>
+            <div class="scheme-disclosure">
+              <div class="scheme-list">
+                <div><span class="scheme-label" data-i18n="serviceScheme">Service scheme</span><strong data-i18n="medicalServiceScheme">Sanjeevani Nitya Arogya Seva (Hospital)</strong></div>
+                <div><span class="scheme-label" data-i18n="donationScheme">Donation scheme</span><strong data-i18n="medicalDonationScheme">Rajaka Sankshema Sanjeevani Nitya Arogya Nidhi</strong></div>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section class="future section-wrap" id="future" aria-labelledby="future-title">
-        <div class="future-intro">
-          <p class="eyebrow">
-            Looking ahead
-            <span class="telugu-text" lang="te">భవిష్యత్తు దిశగా</span>
-          </p>
-          <h2 id="future-title">
-            What we’re planning
-            <span class="telugu-text" lang="te">మా ప్రణాళికలు</span>
-          </h2>
-          <p>
-            The trust will share proposed initiatives here as they develop. These are future plans,
-            not services currently available.
-            <span class="telugu-text" lang="te">
-              ప్రతిపాదిత కార్యక్రమాలు అభివృద్ధి చెందుతున్న కొద్దీ ట్రస్ట్ ఇక్కడ వివరాలు పంచుకుంటుంది.
-              ఇవి భవిష్యత్ ప్రణాళికలు మాత్రమే; ప్రస్తుతం అందుబాటులో ఉన్న సేవలు కావు.
-            </span>
-          </p>
+      <section class="about section-wrap" id="about">
+        <div class="about-photo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Meena_Bhokare%2C_President_NWWA%2C_Ezhimala_and_volunteers_from_NWWA%2C_Ezhimala_spent_a_day_with_the_inmates_of_HOPE%2C_Pilathara%2C_Kerala_as_part_of_its_community_outreach_activities.jpg" alt="Indian Navy volunteers visiting residents at a care home in Pilathara, Kerala">
         </div>
-        <article class="future-card">
-          <span class="future-label">
-            Example — replace with a trustee-approved update
-            <span class="telugu-text" lang="te">ఉదాహరణ — ట్రస్టీలు ఆమోదించిన సమాచారంతో మార్చండి</span>
-          </span>
-          <h3>[Proposed initiative]<span class="telugu-text" lang="te">[ప్రతిపాదిత కార్యక్రమం]</span></h3>
-          <dl>
-            <div>
-              <dt>Who it would serve<span class="telugu-text" lang="te">ఎవరికి ఉపయోగపడుతుంది</span></dt>
-              <dd>[Intended community or students]<span class="telugu-text" lang="te">[లక్ష్య సమూహం లేదా విద్యార్థులు]</span></dd>
-            </div>
-            <div>
-              <dt>Current stage<span class="telugu-text" lang="te">ప్రస్తుత దశ</span></dt>
-              <dd>[Exploring / preparing / approved]<span class="telugu-text" lang="te">[పరిశీలన / సిద్ధం / ఆమోదం]</span></dd>
-            </div>
-            <div>
-              <dt>Next confirmed step<span class="telugu-text" lang="te">తదుపరి నిర్ధారిత చర్య</span></dt>
-              <dd>[Next step confirmed by the trustees]<span class="telugu-text" lang="te">[ట్రస్టీలు నిర్ధారించిన తదుపరి చర్య]</span></dd>
-            </div>
-          </dl>
-        </article>
+        <div class="about-copy">
+          <span class="eyebrow" data-i18n="aboutEyebrow">A trust with a purpose</span>
+          <h2 data-i18n="aboutTitle">Small acts. Stronger communities.</h2>
+          <p data-i18n="aboutDescription">Rajaka Sankshema Trust is a community-focused organisation working to uplift people through food assistance, education and healthcare. We believe everyone deserves the chance to learn, thrive and live with dignity.</p>
+          <a class="text-link about-link" href="#contact"><span data-i18n="contactUs">Get in touch</span><span aria-hidden="true">→</span></a>
+        </div>
+        <div class="impact">
+          <span class="impact-icon" aria-hidden="true">✳</span>
+          <strong data-i18n="impactTitle">Care for our community</strong>
+          <span data-i18n="impactDescription">Food · Education · Health</span>
+        </div>
       </section>
 
-      <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
+      <section class="transparency-section section-wrap" id="transparency" aria-labelledby="transparency-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow" data-i18n="transparencyEyebrow">Open information</span>
+            <h2 id="transparency-title" data-i18n="transparencyTitle">Trust &amp; Transparency</h2>
+          </div>
+          <span class="section-note" data-i18n="transparencyNote">Official documents and reports</span>
+        </div>
+        <div class="transparency-documents" id="transparency-documents" aria-live="polite"></div>
+      </section>
+
+      <section class="donation-section section-wrap" id="donate" aria-labelledby="donation-title">
+        <div class="donation-copy">
+          <span class="eyebrow" data-i18n="donateEyebrow">Make a difference</span>
+          <h2 id="donation-title" data-i18n="donateTitle">Your kindness supports brighter futures.</h2>
+          <p data-i18n="donateDescription">Choose an amount to support the Trust's community programs. This demo records donations in this browser only.</p>
+        </div>
+        <form class="donation-form" id="donation-form">
+          <div id="donation-fields">
+            <label><span data-i18n="donationAmount">Donation amount (₹)</span><input type="number" name="amount" min="1" step="1" required placeholder="500"></label>
+            <label><span data-i18n="donorName">Your name</span><input type="text" name="name" autocomplete="name" required></label>
+            <button class="button button-gold" type="submit" data-i18n="donateNow">Proceed to demo payment</button>
+          </div>
+          <div id="donation-payment-step" hidden><p data-i18n="paymentDemoWarning">Demo payment only. No money will be charged.</p><button class="button button-gold" id="confirm-donation-payment" type="button" data-i18n="confirmDemoPayment">Confirm successful demo payment</button></div>
+          <p class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="gallery-section section-wrap" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <div><span class="eyebrow" data-i18n="galleryEyebrow">Service in action</span><h2 id="gallery-title" data-i18n="galleryTitle">Community gallery</h2></div>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </section>
+
+      <section class="join-banner section-wrap" id="contact">
         <div>
-          <p class="eyebrow">
-            Get in touch
-            <span class="telugu-text" lang="te">సంప్రదించండి</span>
-          </p>
-          <h2 id="contact-title">
-            Contact the trust
-            <span class="telugu-text" lang="te">ట్రస్ట్‌ను సంప్రదించండి</span>
-          </h2>
-          <p>
-            For questions about programs or application availability, contact:
-            <span class="telugu-text" lang="te">కార్యక్రమాలు లేదా దరఖాస్తుల అందుబాటు గురించి తెలుసుకోవడానికి సంప్రదించండి:</span>
-          </p>
+          <span class="eyebrow" data-i18n="joinEyebrow">Be part of the change</span>
+          <h2 data-i18n="joinTitle">Together, we can do more.</h2>
+          <p data-i18n="joinDescription">Join our community and support local programs.</p>
         </div>
-        <address class="contact-card">
-          <strong>Rajaka Sankshema Trust<span class="telugu-text" lang="te">రజక సంక్షేమ ట్రస్ట్</span></strong>
-          <span>Phone: [Trust office phone]<span class="telugu-text" lang="te">ఫోన్: [ట్రస్ట్ కార్యాలయ ఫోన్]</span></span>
-          <span>Email: [Trust contact email]<span class="telugu-text" lang="te">ఈమెయిల్: [ట్రస్ట్ సంప్రదింపు ఈమెయిల్]</span></span>
-          <span>Office: [Trust office address]<span class="telugu-text" lang="te">కార్యాలయం: [ట్రస్ట్ కార్యాలయ చిరునామా]</span></span>
-        </address>
+        <div class="contact-details" id="contact-details"></div>
       </section>
     </main>
 
+    <section class="dashboard section-wrap" id="member-dashboard" hidden aria-labelledby="member-dashboard-title">
+      <div class="dashboard-heading"><div class="dashboard-brand"><span class="dashboard-brand-logos"><img src="assets/trust-logo-primary.jpeg" alt="Rajaka Sankshema Trust primary official logo"><img src="assets/trust-logo-secondary.jpeg" alt="Rajaka Sankshema Trust secondary official logo"></span><div><span class="eyebrow" data-i18n="memberArea">Member area</span><h2 id="member-dashboard-title" data-i18n="memberDashboard">Member dashboard</h2></div></div><button class="button button-outline dashboard-close" type="button" data-i18n="backToSite">Back to website</button></div>
+      <p class="payment-confirmation" id="member-payment-confirmation" hidden></p>
+      <div id="member-profile" class="dashboard-card"></div>
+      <div class="dashboard-columns">
+        <section class="dashboard-card"><h3 data-i18n="servicesAvailed">Your Availed Services</h3><div id="member-services"></div></section>
+        <section class="dashboard-card"><h3 data-i18n="myDonations">My Donations</h3><div id="member-donations"></div></section>
+      </div>
+      <section class="dashboard-card"><h3 data-i18n="membershipDetails">Membership details</h3><div id="member-membership"></div></section>
+      <button class="button button-outline logout-button" type="button" data-i18n="logout">Log out</button>
+    </section>
+
+    <section class="dashboard section-wrap admin-dashboard" id="admin-dashboard" hidden aria-labelledby="admin-dashboard-title">
+      <div class="dashboard-heading"><div class="dashboard-brand"><span class="dashboard-brand-logos"><img src="assets/trust-logo-primary.jpeg" alt="Rajaka Sankshema Trust primary official logo"><img src="assets/trust-logo-secondary.jpeg" alt="Rajaka Sankshema Trust secondary official logo"></span><div><span class="eyebrow" data-i18n="adminArea">Demo administration</span><h2 id="admin-dashboard-title" data-i18n="adminDashboard">Admin dashboard</h2></div></div><button class="button button-outline dashboard-close" type="button" data-i18n="backToSite">Back to website</button></div>
+      <p class="demo-warning" data-i18n="browserOnlyWarning">Demo only: data is stored in this browser, and login is not secure. Do not enter real personal or payment information.</p>
+      <div class="admin-tabs" role="tablist">
+        <button type="button" class="admin-tab is-active" data-tab="content" data-i18n="contentManagement">Content</button>
+        <button type="button" class="admin-tab" data-tab="members" data-i18n="memberManagement">Members &amp; payments</button>
+        <button type="button" class="admin-tab" data-tab="gallery-admin" data-i18n="galleryManagement">Gallery</button>
+        <button type="button" class="admin-tab" data-tab="documents-admin" data-i18n="documentManagement">Trust documents</button>
+        <button type="button" class="admin-tab" data-tab="services-admin" data-i18n="serviceManagement">Member services</button>
+      </div>
+      <div class="admin-panel is-active" data-panel="content">
+        <h3 data-i18n="editHomepage">Edit homepage content</h3>
+        <form id="content-form" class="admin-form"></form>
+        <h3 data-i18n="sectionVisibility">Homepage sections</h3>
+        <div id="section-visibility" class="section-visibility"></div>
+        <form id="custom-section-form" class="admin-form custom-section-form">
+          <input type="hidden" name="id">
+          <label><span data-i18n="newSectionTitle">New section title</span><input type="text" name="title" required></label>
+          <label><span data-i18n="newSectionDescription">New section description</span><input type="text" name="description" required></label>
+          <button class="button button-outline" type="submit" data-i18n="addSection">Add section</button>
+        </form>
+        <div id="custom-section-list" class="admin-list"></div>
+        <form id="contact-form" class="admin-form compact-form"></form>
+        <h3 data-i18n="heroSlideshowTitle">Homepage photo slideshow</h3>
+        <p class="admin-help" data-i18n="heroSlideshowHelp">Images are saved in this browser in this demo. Add original, licensed community photographs and keep each file under 1920 pixels on its longest side.</p>
+        <form id="hero-slideshow-settings" class="admin-form compact-form">
+          <label><span data-i18n="slideshowInterval">Rotation interval (milliseconds)</span><input type="number" name="interval" min="100" max="10000" step="100" required></label>
+          <label class="checkbox-label"><input type="checkbox" name="enabled" checked><span data-i18n="enableSlideshow">Enable automatic slideshow</span></label>
+          <button class="button button-outline" type="submit" data-i18n="saveSlideshowTiming">Save slideshow timing</button>
+        </form>
+        <form id="hero-slide-form" class="admin-form gallery-form">
+          <input type="hidden" name="id">
+          <label><span data-i18n="slideshowPhotoTitle">Photograph title</span><input type="text" name="title" required></label>
+          <label><span data-i18n="description">Description</span><input type="text" name="description" required></label>
+          <label><span data-i18n="slideshowPhotoUrl">Image URL (optional when uploading)</span><input type="text" name="image" placeholder="https://…"></label>
+          <label><span data-i18n="uploadPhoto">Upload photograph</span><input type="file" name="upload" accept="image/*"></label>
+          <label><span data-i18n="mobileImageUrl">Mobile image URL (optional)</span><input type="text" name="mobileImage" placeholder="https://…"></label>
+          <label><span data-i18n="uploadMobilePhoto">Upload mobile version (optional)</span><input type="file" name="mobileUpload" accept="image/*"></label>
+          <div class="image-preview" id="hero-slide-mobile-image-preview" hidden></div>
+          <label><span data-i18n="photoCredit">Photo credit</span><input type="text" name="credit"></label>
+          <label><span data-i18n="photoCreditUrl">Credit/source URL</span><input type="url" name="creditUrl" placeholder="https://…"></label>
+          <label class="checkbox-label"><input type="checkbox" name="enabled" checked><span data-i18n="showSlideshowPhoto">Show in homepage slideshow</span></label>
+          <div class="image-preview" id="hero-slide-image-preview" hidden></div>
+          <button class="button button-green" type="submit" data-i18n="saveSlideshowPhoto">Save slideshow photograph</button>
+        </form>
+        <div id="admin-hero-slides" class="admin-list"></div>
+        <h3 data-i18n="homepageImages">Homepage images</h3>
+        <form id="image-form" class="admin-form compact-form">
+          <div id="homepage-image-fields" class="homepage-image-fields"></div>
+          <button class="button button-green" type="submit" data-i18n="saveImages">Save images</button>
+        </form>
+        <button class="button button-green" type="submit" form="content-form" data-i18n="saveChanges">Save content</button>
+        <button class="button button-outline" type="submit" form="contact-form" data-i18n="saveContact">Save contact details</button>
+      </div>
+      <div class="admin-panel" data-panel="members">
+        <label class="fee-control"><span data-i18n="membershipFee">Membership fee (₹)</span><input id="membership-fee" type="number" min="0" step="1"></label>
+        <button class="button button-green" id="save-fee" type="button" data-i18n="saveFee">Save fee</button>
+        <div id="admin-members"></div>
+        <h3 data-i18n="donationRecords">Donation records</h3>
+        <div id="admin-donations" class="admin-list"></div>
+      </div>
+      <div class="admin-panel" data-panel="gallery-admin">
+        <h3 data-i18n="manageGallery">Manage gallery photos</h3>
+        <form id="gallery-form" class="admin-form gallery-form">
+          <input type="hidden" name="id">
+          <label><span data-i18n="photoTitle">Photo title</span><input type="text" name="title" required></label>
+          <label><span data-i18n="photoDescription">Description</span><input type="text" name="description" required></label>
+          <label><span data-i18n="category">Category</span><select name="category"><option>Food distribution</option><option>Education support</option><option>Hospitality and shelter</option><option>Clothing distribution</option><option>Community welfare</option></select></label>
+          <label><span data-i18n="photoUrl">Image URL or upload</span><input type="url" name="image" placeholder="https://…"></label>
+          <label><span data-i18n="mobileImageUrl">Mobile image URL (optional)</span><input type="url" name="mobileImage" placeholder="https://…"></label>
+          <label><span data-i18n="photoCredit">Photo credit</span><input type="text" name="credit"></label>
+          <label><span data-i18n="photoCreditUrl">Credit/source URL</span><input type="url" name="creditUrl" placeholder="https://…"></label>
+          <label><span data-i18n="uploadPhoto">Upload photograph</span><input type="file" name="upload" accept="image/*"></label>
+          <label><span data-i18n="uploadMobilePhoto">Upload mobile version (optional)</span><input type="file" name="mobileUpload" accept="image/*"></label>
+          <div class="image-preview" id="gallery-mobile-image-preview" hidden></div>
+          <label class="checkbox-label"><input type="checkbox" name="enabled" checked><span data-i18n="showGalleryPhoto">Show this photo on the website</span></label>
+          <div class="image-preview" id="gallery-image-preview" hidden></div>
+          <button class="button button-green" type="submit" data-i18n="savePhoto">Save photo</button>
+        </form>
+        <div id="admin-gallery" class="admin-list"></div>
+      </div>
+      <div class="admin-panel" data-panel="documents-admin">
+        <h3 data-i18n="manageTrustDocuments">Manage Trust documents</h3>
+        <p class="admin-help" data-i18n="documentStorageHelp">Demo storage is limited to this browser. Supported: PDF, JPG, JPEG, PNG; maximum 1.5 MB per file. Do not upload confidential documents.</p>
+        <form id="document-category-form" class="admin-form compact-form">
+          <label><span data-i18n="newDocumentCategory">New document category</span><input type="text" name="category" maxlength="80" required></label>
+          <button class="button button-outline" type="submit" data-i18n="addDocumentCategory">Add category</button>
+        </form>
+        <div id="admin-document-categories" class="admin-list document-category-list"></div>
+        <form id="document-form" class="admin-form document-form">
+          <input type="hidden" name="id">
+          <label><span data-i18n="documentTitle">Document title</span><input type="text" name="title" maxlength="120" required></label>
+          <label><span data-i18n="documentCategory">Category</span><select name="category" required></select></label>
+          <label class="document-description"><span data-i18n="documentDescription">Short description (optional)</span><textarea name="description" rows="2" maxlength="300"></textarea></label>
+          <label><span data-i18n="documentFile">PDF or image document</span><input type="file" name="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"></label>
+          <p class="document-current-file" id="document-current-file" hidden></p>
+          <label class="checkbox-label"><input type="checkbox" name="enabled" checked><span data-i18n="publishDocument">Publish on website</span></label>
+          <label class="checkbox-label"><input type="checkbox" name="private"><span data-i18n="privateDocument">Hide from public listing (demo only)</span></label>
+          <button class="button button-green" type="submit" data-i18n="saveDocument">Save document</button>
+          <p class="form-feedback" id="document-form-feedback" role="status" aria-live="polite"></p>
+        </form>
+        <div id="admin-documents" class="admin-list"></div>
+      </div>
+      <div class="admin-panel" data-panel="services-admin">
+        <h3 data-i18n="recordAssistance">Record member assistance</h3>
+        <form id="service-form" class="admin-form service-form">
+          <input type="hidden" name="id">
+          <label><span data-i18n="member">Member</span><select name="memberId" required></select></label>
+          <label><span data-i18n="serviceCategory">Service category</span><select name="category"><option>Food Assistance</option><option>Education Support</option><option>Hospitality and Shelter</option><option>Clothing Assistance</option></select></label>
+          <label><span data-i18n="serviceDate">Date of service</span><input type="date" name="date" required></label>
+          <label><span data-i18n="description">Description</span><input type="text" name="description" required></label>
+          <label><span data-i18n="assistanceDetails">Assistance details</span><textarea name="details" required></textarea></label>
+          <label><span data-i18n="adminRemarks">Admin remarks</span><textarea name="remarks"></textarea></label>
+          <button class="button button-green" type="submit" data-i18n="saveRecord">Save service record</button>
+        </form>
+        <div id="admin-services" class="admin-list"></div>
+      </div>
+      <button class="button button-outline logout-button" type="button" data-i18n="logout">Log out</button>
+    </section>
+
     <footer class="site-footer">
-      <div class="section-wrap footer-inner">
-        <a class="footer-brand" href="#home">
-          <img class="brand-logo footer-logo" src="assets/trust-logo.jpeg" alt="">
-          <span>
-            Rajaka Sankshema Trust
-            <span class="telugu-text" lang="te">రజక సంక్షేమ ట్రస్ట్</span>
-          </span>
-        </a>
-        <p>
-          Unity, Education, Health
-          <span class="telugu-text" lang="te">ఐక్యత, విద్య, ఆరోగ్యం</span>
-        </p>
-        <a href="#home">
-          Back to top ↑
-          <span class="telugu-text" lang="te">పైకి వెళ్లండి ↑</span>
-        </a>
+      <div class="footer-branding">
+        <a class="footer-logo footer-logo-left" href="#home" aria-label="Rajaka Sankshema Trust home"><img src="assets/trust-logo-primary.jpeg" alt="Rajaka Sankshema Trust primary logo"></a>
+        <strong class="footer-name">Rajaka Sankshema Trust</strong>
+        <a class="footer-logo footer-logo-right" href="#home" aria-label="Rajaka Sankshema Trust home"><img src="assets/trust-logo-secondary.jpeg" alt="Rajaka Sankshema Trust secondary logo"></a>
+      </div>
+      <span data-i18n="footerLine">Serving people with care and dignity.</span>
+      <details class="image-licensing">
+        <summary data-i18n="imageLicensing">Image licensing</summary>
+        <ul class="image-license-list" id="image-license-list"></ul>
+      </details>
+      <div class="footer-bottom">
+        <a href="#home" data-i18n="backTop">Back to top ↑</a>
+        <span class="copyright-line">© <time id="copyright-year"></time> Rajaka Sankshema Trust. All Rights Reserved. | Powered by 7Street</span>
       </div>
     </footer>
+
+    <dialog class="form-dialog" id="form-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-heading">
+        <div><span class="eyebrow" data-i18n="welcome">Welcome</span><h2 id="dialog-title"></h2></div>
+        <button class="dialog-close" type="button" aria-label="Close dialog">×</button>
+      </div>
+      <form class="dialog-form" id="login-form" hidden>
+        <p data-i18n="loginIntro">Sign in to your trust account.</p>
+        <label><span data-i18n="usernameLabel">Username</span><input type="text" name="username" autocomplete="username" required data-placeholder="usernamePlaceholder"></label>
+        <label><span data-i18n="passwordLabel">Password</span><input type="password" name="password" autocomplete="current-password" required data-placeholder="passwordPlaceholder"></label>
+        <button class="button button-green form-submit" type="submit" data-i18n="login">Login</button>
+      </form>
+      <form class="dialog-form" id="membership-form" hidden>
+        <p data-i18n="membershipIntro">Enter your details, then complete the demo payment to activate membership.</p>
+        <label><span data-i18n="nameLabel">Full name</span><input type="text" name="name" autocomplete="name" required data-placeholder="namePlaceholder"></label>
+        <label><span data-i18n="phoneLabel">Phone number</span><input type="tel" name="phone" autocomplete="tel" required data-placeholder="phonePlaceholder"></label>
+        <label><span data-i18n="emailOptional">Email address (optional)</span><input type="email" name="email" autocomplete="email" data-placeholder="emailPlaceholder"></label>
+        <label><span data-i18n="locationLabel">Village / town</span><input type="text" name="location" required data-placeholder="locationPlaceholder"></label>
+        <label><span data-i18n="memberPhoto">Member photograph (optional)</span><input type="file" name="photo" accept="image/*"></label>
+        <p class="membership-amount"><span data-i18n="membershipFee">Membership fee</span>: <strong id="membership-amount"></strong></p>
+        <button class="button button-green form-submit" type="submit" data-i18n="proceedDemoPayment">Proceed to demo payment</button>
+      </form>
+      <div id="membership-payment-step" class="payment-step" hidden>
+        <p data-i18n="paymentDemoWarning">Demo payment only. No money will be charged.</p>
+        <p><span data-i18n="amountDue">Amount due</span>: <strong id="membership-payment-amount"></strong></p>
+        <button class="button button-green form-submit" id="confirm-membership-payment" type="button" data-i18n="confirmDemoPayment">Confirm successful demo payment</button>
+      </div>
+      <p class="form-notice" data-i18n="demoNotice">Demo only — no real payment is processed. Records stay in this browser.</p>
+      <p class="form-feedback" role="status" aria-live="polite"></p>
+    </dialog>
   </body>
 </html>
