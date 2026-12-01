@@ -11,7 +11,7 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#home" aria-label="Rajaka Sankshema Trust home">
+      <a class="brand" href="#top" aria-label="Rajaka Sankshema Trust home">
         <span class="brand-left-group">
           <img class="brand-logo brand-logo-left" src="assets/header-trust-mark.jpg" width="512" height="512" alt="Official Rajaka Sankshema Trust logo">
           <img class="brand-community-strip" src="assets/header-community-portraits.jpg" width="866" height="282" alt="Three community portraits supplied for the Trust header">
@@ -23,57 +23,38 @@
         <img class="brand-logo brand-logo-right" src="assets/header-education-mark.jpg" width="512" height="512" alt="Sant Gadge Baba Vidyapeeth official emblem">
       </a>
 
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#home" data-i18n="navHome">Home</a>
-        <a href="#about" data-i18n="navAbout">About us</a>
-        <a href="#services" data-i18n="navServices">Our services</a>
-        <a href="#gallery" data-i18n="navGallery">Gallery</a>
-        <a href="#transparency" data-i18n="navTransparency">Trust &amp; Transparency</a>
-        <a href="#contact" data-i18n="navContact">Contact</a>
-      </nav>
-
-      <div class="header-actions">
+      <div class="nav-bar">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-label" data-i18n="menu">Menu</span>
+        </button>
         <div class="language-switch" role="group" aria-label="Choose language">
           <button type="button" data-language="en" aria-pressed="true">English</button>
           <button type="button" data-language="te" aria-pressed="false">తెలుగు</button>
         </div>
-        <a class="button button-gold header-donate" href="#donate"><span data-i18n="navDonate">Donate</span></a>
-        <button class="button button-outline membership-open" type="button" data-open="membership">
-          <span aria-hidden="true">＋</span> <span data-i18n="membership">Membership Form</span>
-        </button>
-        <button class="button button-green login-open" type="button" data-open="login">
-          <span aria-hidden="true">♙</span> <span data-i18n="login">Login</span>
-        </button>
-        <span class="authenticated-user" id="authenticated-user" hidden></span>
-        <button class="button button-outline header-logout" id="header-logout" type="button" data-i18n="logout" hidden>Log out</button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#top" data-i18n="navHome">Home</a>
+          <a href="#services" data-i18n="navServices">Our services</a>
+          <a href="#about" data-i18n="navAbout">About us</a>
+          <a href="#transparency" data-i18n="navTransparency">Trust &amp; Transparency</a>
+          <a href="#gallery" data-i18n="navGallery">Gallery</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+          <a class="nav-cta nav-donate" href="#donate"><span aria-hidden="true">♥</span> <span data-i18n="navDonate">Donate</span></a>
+          <button class="nav-cta nav-membership membership-open" type="button" data-open="membership">
+            <span aria-hidden="true">＋</span> <span data-i18n="membership">Membership Form</span>
+          </button>
+        </nav>
+        <div class="header-actions">
+          <span class="authenticated-user" id="authenticated-user" hidden></span>
+          <button class="button button-outline header-logout" id="header-logout" type="button" data-i18n="logout" hidden>Log out</button>
+          <button class="button button-green login-open" type="button" data-open="login">
+            <span aria-hidden="true">♙</span> <span data-i18n="login">Login</span>
+          </button>
+        </div>
       </div>
     </header>
 
     <main>
-      <section class="hero" id="home">
-        <div class="hero-content">
-          <span class="eyebrow" data-i18n="heroEyebrow">Together for a stronger community</span>
-          <h1 data-i18n="heroTitle">Serving people.<br>Building better lives.</h1>
-          <p data-i18n="heroDescription">A community trust committed to helping people access food, education and medical support.</p>
-          <a class="button button-green hero-button" href="#services"><span data-i18n="explore">Explore our services</span><span aria-hidden="true">→</span></a>
-        </div>
-        <div class="hero-art">
-          <div class="sun"></div>
-          <div class="art-circle art-circle-one"></div>
-          <div class="art-circle art-circle-two"></div>
-          <div class="art-card" id="hero-slideshow" role="img" aria-label="Photographs of the Trust's community services">
-            <img class="hero-slide is-active" data-slide-layer="0" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Students_receiving_mid_day_meals_at_Vaithi_Kuppam_Tsunami_hit_village_in_Pondicherry.jpg" alt="">
-            <img class="hero-slide" data-slide-layer="1" src="" alt="" aria-hidden="true">
-          </div>
-          <span class="art-leaf leaf-one">✦</span>
-          <span class="art-leaf leaf-two">✦</span>
-        </div>
-        <div class="hero-ribbon"><span data-i18n="heroRibbon">Care that brings us together</span><span aria-hidden="true">✦</span></div>
-      </section>
-
       <section class="services section-wrap" id="services" aria-labelledby="services-title">
         <div class="section-heading">
           <div>
@@ -83,45 +64,82 @@
           <span class="section-note" data-i18n="servicesNote">Our community programs</span>
         </div>
         <div class="service-grid" id="service-grid">
-          <article class="service-card food-card">
+          <article class="service-card food-card" aria-labelledby="food-title">
             <div class="service-image-wrap">
               <img class="service-image" data-i18n-alt="foodImageAlt" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Students_receiving_mid_day_meals_at_Vaithi_Kuppam_Tsunami_hit_village_in_Pondicherry.jpg" alt="Students receiving mid-day meals in Vaithi Kuppam, Pondicherry">
             </div>
-            <h3 data-i18n="foodTitle">Food assistance</h3>
-            <p data-i18n="foodDescription">Nutritious food support for individuals and families in need.</p>
-            <div class="scheme-disclosure">
-              <div class="scheme-list">
-                <div><span class="scheme-label" data-i18n="serviceScheme">Service scheme</span><strong data-i18n="foodServiceScheme">Annadana Scheme</strong></div>
-                <div><span class="scheme-label" data-i18n="donationScheme">Donation scheme</span><strong data-i18n="foodDonationScheme">Rajaka Sankshema Akshaya Nitya Annadana Scheme</strong></div>
+            <div class="service-body">
+              <h3 id="food-title" data-i18n="foodTitle">Food assistance</h3>
+              <p data-i18n="foodDescription">Nutritious food support for individuals and families in need.</p>
+              <div class="scheme-disclosure">
+                <div class="scheme-list">
+                  <div><span class="scheme-label" data-i18n="serviceScheme">Service scheme</span><strong data-i18n="foodServiceScheme">Annadana Scheme</strong></div>
+                  <div><span class="scheme-label" data-i18n="donationScheme">Donation scheme</span><strong data-i18n="foodDonationScheme">Rajaka Sankshema Akshaya Nitya Annadana Nidhi</strong></div>
+                </div>
+              </div>
+              <div class="service-actions">
+                <button class="button button-gold" type="button" data-donate="food" aria-describedby="food-title"><span aria-hidden="true">♥</span> <span data-i18n="donate">Donate</span></button>
               </div>
             </div>
           </article>
-          <article class="service-card education-card">
+          <article class="service-card education-card" aria-labelledby="education-title">
             <div class="service-image-wrap">
               <img class="service-image" data-i18n-alt="educationImageAlt" src="https://upload.wikimedia.org/wikipedia/commons/4/4d/A_children_village_school_in_Kovalam_Kerala_India.jpg" alt="Students at a village school in Kovalam, Kerala">
             </div>
-            <h3 data-i18n="educationTitle">Education support</h3>
-            <p data-i18n="educationDescription">Encouraging students through education assistance and guidance.</p>
-            <div class="scheme-disclosure">
-              <div class="scheme-list">
-                <div><span class="scheme-label" data-i18n="serviceScheme">Service scheme</span><strong data-i18n="educationServiceScheme">Free Education — Sant Gadge Baba Vidyapeeth</strong></div>
+            <div class="service-body">
+              <h3 id="education-title" data-i18n="educationTitle">Education support</h3>
+              <p data-i18n="educationDescription">Encouraging students through education assistance and guidance.</p>
+              <div class="scheme-disclosure">
+                <div class="scheme-list">
+                  <div><span class="scheme-label" data-i18n="serviceScheme">Service scheme</span><strong data-i18n="educationServiceScheme">Free Education — Sant Gadge Baba Vidyapeeth</strong></div>
+                </div>
+              </div>
+              <div class="service-actions">
+                <button class="button button-gold" type="button" data-donate="education" aria-describedby="education-title"><span aria-hidden="true">♥</span> <span data-i18n="donate">Donate</span></button>
               </div>
             </div>
           </article>
-          <article class="service-card medical-card">
+          <article class="service-card medical-card" aria-labelledby="medical-title">
             <div class="service-image-wrap">
               <img class="service-image" data-i18n-alt="medicalImageAlt" src="https://upload.wikimedia.org/wikipedia/commons/9/95/Doctor_examining_a_patient_at_an_ayurvedic_medical_camp_conducted_as_part_of_the_Bharat_Nirman_Public_Information_Campaign%2C_organised_by_Press_Information_Bureau%2C_Thiruvananthapuram%2C_at_Thrikkunnapuzha%2C_Alappuhza_district.jpg" alt="A doctor examining a patient at a medical camp in Alappuzha district, Kerala">
             </div>
-            <h3 data-i18n="medicalTitle">Medical assistance</h3>
-            <p data-i18n="medicalDescription">Helping people find support for medical needs and care.</p>
-            <div class="scheme-disclosure">
-              <div class="scheme-list">
-                <div><span class="scheme-label" data-i18n="serviceScheme">Service scheme</span><strong data-i18n="medicalServiceScheme">Sanjeevani Nitya Arogya Seva (Hospital)</strong></div>
-                <div><span class="scheme-label" data-i18n="donationScheme">Donation scheme</span><strong data-i18n="medicalDonationScheme">Rajaka Sankshema Sanjeevani Nitya Arogya Nidhi</strong></div>
+            <div class="service-body">
+              <h3 id="medical-title" data-i18n="medicalTitle">Medical assistance</h3>
+              <p data-i18n="medicalDescription">Helping people find support for medical needs and care.</p>
+              <div class="scheme-disclosure">
+                <div class="scheme-list">
+                  <div><span class="scheme-label" data-i18n="serviceScheme">Service scheme</span><strong data-i18n="medicalServiceScheme">Sanjeevani Nitya Arogya Seva (Hospital)</strong></div>
+                  <div><span class="scheme-label" data-i18n="donationScheme">Donation scheme</span><strong data-i18n="medicalDonationScheme">Rajaka Sankshema Sanjeevani Nitya Arogya Nidhi</strong></div>
+                </div>
+              </div>
+              <div class="service-actions">
+                <button class="button button-gold" type="button" data-donate="medical" aria-describedby="medical-title"><span aria-hidden="true">♥</span> <span data-i18n="donate">Donate</span></button>
+                <button class="button button-outline" type="button" data-open="medicalMembership" aria-describedby="medical-title"><span aria-hidden="true">＋</span> <span data-i18n="membershipShort">Membership</span></button>
               </div>
             </div>
           </article>
         </div>
+      </section>
+
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <span class="eyebrow" data-i18n="heroEyebrow">Together for a stronger community</span>
+          <h1 data-i18n="heroTitle">Serving people.<br>Building better lives.</h1>
+          <p data-i18n="heroDescription">A community trust committed to helping people access food, education and medical support.</p>
+          <a class="button button-green hero-button" href="#donate"><span data-i18n="heroCta">Support our work</span><span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-art">
+          <div class="sun"></div>
+          <div class="art-circle art-circle-one"></div>
+          <div class="art-circle art-circle-two"></div>
+          <div class="art-card" id="hero-slideshow" role="img" aria-label="Photographs of the Trust's community services">
+            <img class="hero-slide is-active" data-slide-layer="0" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Students_receiving_mid_day_meals_at_Vaithi_Kuppam_Tsunami_hit_village_in_Pondicherry.jpg" alt="">
+            <img class="hero-slide" data-slide-layer="1" alt="" aria-hidden="true">
+          </div>
+          <span class="art-leaf leaf-one">✦</span>
+          <span class="art-leaf leaf-two">✦</span>
+        </div>
+        <div class="hero-ribbon"><span data-i18n="heroRibbon">Care that brings us together</span><span aria-hidden="true">✦</span></div>
       </section>
 
       <section class="about section-wrap" id="about">
@@ -157,6 +175,12 @@
           <span class="eyebrow" data-i18n="donateEyebrow">Make a difference</span>
           <h2 id="donation-title" data-i18n="donateTitle">Your kindness supports brighter futures.</h2>
           <p data-i18n="donateDescription">Choose an amount to support the Trust's community programs. This demo records donations in this browser only.</p>
+          <div class="program-donate" role="group" aria-labelledby="program-donate-label">
+            <span id="program-donate-label" data-i18n="donateByProgram">Or donate to a specific program:</span>
+            <button class="chip-button" type="button" data-donate="food"><span data-i18n="foodTitle">Food assistance</span></button>
+            <button class="chip-button" type="button" data-donate="education"><span data-i18n="educationTitle">Education support</span></button>
+            <button class="chip-button" type="button" data-donate="medical"><span data-i18n="medicalTitle">Medical assistance</span></button>
+          </div>
         </div>
         <form class="donation-form" id="donation-form">
           <div id="donation-fields">
@@ -204,6 +228,7 @@
       <div class="admin-tabs" role="tablist">
         <button type="button" class="admin-tab is-active" data-tab="content" data-i18n="contentManagement">Content</button>
         <button type="button" class="admin-tab" data-tab="members" data-i18n="memberManagement">Members &amp; payments</button>
+        <button type="button" class="admin-tab" data-tab="applications-admin" data-i18n="applicationsManagement">Medical applications</button>
         <button type="button" class="admin-tab" data-tab="gallery-admin" data-i18n="galleryManagement">Gallery</button>
         <button type="button" class="admin-tab" data-tab="documents-admin" data-i18n="documentManagement">Trust documents</button>
         <button type="button" class="admin-tab" data-tab="services-admin" data-i18n="serviceManagement">Member services</button>
@@ -260,6 +285,11 @@
         <div id="admin-members"></div>
         <h3 data-i18n="donationRecords">Donation records</h3>
         <div id="admin-donations" class="admin-list"></div>
+      </div>
+      <div class="admin-panel" data-panel="applications-admin">
+        <h3 data-i18n="applicationsManagement">Medical applications</h3>
+        <p class="admin-help" data-i18n="applicationsHelp">Medical membership applications and their uploaded documents. Documents are shown only in this admin view. Demo: only applications submitted from this browser appear here.</p>
+        <div id="admin-applications" class="admin-list application-list" aria-live="polite"></div>
       </div>
       <div class="admin-panel" data-panel="gallery-admin">
         <h3 data-i18n="manageGallery">Manage gallery photos</h3>
@@ -321,25 +351,28 @@
     </section>
 
     <footer class="site-footer">
-      <div class="footer-branding">
-        <a class="footer-logo footer-logo-left" href="#home" aria-label="Rajaka Sankshema Trust home"><img src="assets/trust-logo-primary.jpeg" alt="Rajaka Sankshema Trust primary logo"></a>
-        <strong class="footer-name">Rajaka Sankshema Trust</strong>
-        <a class="footer-logo footer-logo-right" href="#home" aria-label="Rajaka Sankshema Trust home"><img src="assets/trust-logo-secondary.jpeg" alt="Rajaka Sankshema Trust secondary logo"></a>
+      <div class="footer-inner">
+        <div class="footer-about">
+          <strong class="footer-name">Rajaka Sankshema Trust</strong>
+          <span data-i18n="footerLine">Serving people with care and dignity.</span>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="#services" data-i18n="navServices">Our services</a>
+          <a href="#donate" data-i18n="navDonate">Donate</a>
+          <a href="#transparency" data-i18n="navTransparency">Trust &amp; Transparency</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
+        <div class="footer-contact" id="footer-contact" hidden></div>
       </div>
-      <span data-i18n="footerLine">Serving people with care and dignity.</span>
-      <details class="image-licensing">
-        <summary data-i18n="imageLicensing">Image licensing</summary>
-        <ul class="image-license-list" id="image-license-list"></ul>
-      </details>
       <div class="footer-bottom">
-        <a href="#home" data-i18n="backTop">Back to top ↑</a>
         <span class="copyright-line">© <time id="copyright-year"></time> Rajaka Sankshema Trust. All Rights Reserved. | Powered by 7Street</span>
+        <a href="#top" data-i18n="backTop">Back to top ↑</a>
       </div>
     </footer>
 
     <dialog class="form-dialog" id="form-dialog" aria-labelledby="dialog-title">
       <div class="dialog-heading">
-        <div><span class="eyebrow" data-i18n="welcome">Welcome</span><h2 id="dialog-title"></h2></div>
+        <div><span class="eyebrow" id="dialog-eyebrow" data-i18n="welcome">Welcome</span><h2 id="dialog-title"></h2></div>
         <button class="dialog-close" type="button" aria-label="Close dialog">×</button>
       </div>
       <form class="dialog-form" id="login-form" hidden>
@@ -362,6 +395,78 @@
         <p data-i18n="paymentDemoWarning">Demo payment only. No money will be charged.</p>
         <p><span data-i18n="amountDue">Amount due</span>: <strong id="membership-payment-amount"></strong></p>
         <button class="button button-green form-submit" id="confirm-membership-payment" type="button" data-i18n="confirmDemoPayment">Confirm successful demo payment</button>
+      </div>
+
+      <form class="dialog-form" id="service-donation-form" novalidate hidden>
+        <div class="dialog-scheme">
+          <span class="scheme-label" data-role="scheme-label" data-i18n="donationScheme">Donation scheme</span>
+          <strong data-role="scheme-name" data-i18n="foodDonationScheme">Rajaka Sankshema Akshaya Nitya Annadana Nidhi</strong>
+        </div>
+        <label><span><span data-i18n="donorNameLabel">Donor name</span> <span class="required-mark" aria-hidden="true">*</span></span><input type="text" name="name" autocomplete="name" maxlength="100" required></label>
+        <label><span><span data-i18n="mobileLabel">Mobile number</span> <span class="required-mark" aria-hidden="true">*</span></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="16" required data-validate="mobile" placeholder="98765 43210"></label>
+        <label><span data-i18n="emailOptional">Email address (optional)</span><input type="email" name="email" autocomplete="email" maxlength="120" data-placeholder="emailPlaceholder"></label>
+        <label><span><span data-i18n="donationAmount">Donation amount (₹)</span> <span class="required-mark" aria-hidden="true">*</span></span><input type="number" name="amount" min="1" step="1" inputmode="numeric" required placeholder="500"></label>
+        <div class="amount-chips" role="group" aria-label="Suggested amounts">
+          <button type="button" class="chip-button" data-amount="500">₹500</button>
+          <button type="button" class="chip-button" data-amount="1000">₹1,000</button>
+          <button type="button" class="chip-button" data-amount="2500">₹2,500</button>
+          <button type="button" class="chip-button" data-amount="5000">₹5,000</button>
+        </div>
+        <label><span><span data-role="note-label" data-i18n="purposeLabel">Purpose of donation</span> <span class="required-mark note-required-mark" aria-hidden="true">*</span></span><textarea name="note" rows="3" maxlength="300" data-placeholder="purposePlaceholder"></textarea></label>
+        <button class="button button-gold form-submit" type="submit" data-i18n="proceedDemoPayment">Proceed to demo payment</button>
+      </form>
+      <div id="service-donation-payment-step" class="payment-step" hidden>
+        <p data-i18n="paymentDemoWarning">Demo payment only. No money will be charged.</p>
+        <dl class="donation-summary" id="service-donation-summary"></dl>
+        <div class="payment-actions">
+          <button class="button button-outline" id="edit-service-donation" type="button" data-i18n="editDetails">Edit details</button>
+          <button class="button button-gold" id="confirm-service-donation" type="button" data-i18n="confirmDemoPayment">Confirm successful demo payment</button>
+        </div>
+      </div>
+
+      <form class="dialog-form" id="medical-membership-form" novalidate hidden>
+        <p data-i18n="medicalMembershipIntro">Apply for medical assistance membership under Sanjeevani Nitya Arogya Seva. Fields marked * are required.</p>
+        <p class="upload-warning" data-i18n="uploadDemoWarning">Demo form: documents stay in this browser and are not sent to the Trust. Please do not upload real identity documents yet.</p>
+        <label><span><span data-i18n="applicantName">Applicant name</span> <span class="required-mark" aria-hidden="true">*</span></span><input type="text" name="name" autocomplete="name" maxlength="100" required></label>
+        <label><span><span data-i18n="mobileLabel">Mobile number</span> <span class="required-mark" aria-hidden="true">*</span></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="16" required data-validate="mobile" placeholder="98765 43210"></label>
+        <label><span data-i18n="emailOptional">Email address (optional)</span><input type="email" name="email" autocomplete="email" maxlength="120" data-placeholder="emailPlaceholder"></label>
+        <label><span><span data-i18n="addressLabel">Address</span> <span class="required-mark" aria-hidden="true">*</span></span><textarea name="address" rows="3" maxlength="400" autocomplete="street-address" required></textarea></label>
+        <fieldset class="upload-group">
+          <legend data-i18n="documentsHeading">Required documents</legend>
+          <p class="upload-hint" data-i18n="documentsHint">PDF, JPG or PNG · maximum 5 MB each</p>
+          <label class="upload-field">
+            <span class="upload-title"><span data-i18n="aadhaarUpload">Aadhaar card</span> <span class="required-mark" aria-hidden="true">*</span></span>
+            <small class="upload-help" data-i18n="aadhaarHint">A masked Aadhaar (only the last 4 digits visible) is recommended.</small>
+            <input type="file" name="aadhaar" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" required data-upload="document">
+            <small class="upload-status" aria-live="polite"></small>
+          </label>
+          <label class="upload-field">
+            <span class="upload-title"><span data-i18n="rationUpload">Ration card</span> <span class="required-mark" aria-hidden="true">*</span></span>
+            <input type="file" name="ration" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" required data-upload="document">
+            <small class="upload-status" aria-live="polite"></small>
+          </label>
+          <label class="upload-field">
+            <span class="upload-title"><span data-i18n="casteUpload">Caste certificate</span> <span class="required-mark" aria-hidden="true">*</span></span>
+            <input type="file" name="caste" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" required data-upload="document">
+            <small class="upload-status" aria-live="polite"></small>
+          </label>
+          <label class="upload-field">
+            <span class="upload-title"><span data-i18n="photoUpload">Photograph</span> <span class="required-mark" aria-hidden="true">*</span></span>
+            <small class="upload-help" data-i18n="photoHint">JPG or PNG · maximum 5 MB</small>
+            <input type="file" name="photo" accept=".jpg,.jpeg,.png,image/jpeg,image/png" required data-upload="photo">
+            <small class="upload-status" aria-live="polite"></small>
+          </label>
+        </fieldset>
+        <label class="consent-label"><input type="checkbox" name="consent" required><span data-i18n="consentLabel">I confirm these details are correct and allow the Trust to verify my documents.</span></label>
+        <button class="button button-green form-submit" type="submit"><span data-role="submit-label" data-i18n="submitApplication">Submit application</span></button>
+      </form>
+
+      <div class="form-success" id="dialog-success" tabindex="-1" hidden>
+        <span class="success-icon" aria-hidden="true">✓</span>
+        <h3 id="dialog-success-title"></h3>
+        <p id="dialog-success-message"></p>
+        <p class="success-note" id="dialog-success-note" hidden></p>
+        <div class="success-actions" id="dialog-success-actions"></div>
       </div>
       <p class="form-notice" data-i18n="demoNotice">Demo only — no real payment is processed. Records stay in this browser.</p>
       <p class="form-feedback" role="status" aria-live="polite"></p>

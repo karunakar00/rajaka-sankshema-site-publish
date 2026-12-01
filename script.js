@@ -6,10 +6,9 @@ const translations = {
     transparencyTitle: "Trust & Transparency", transparencyNote: "Official documents and reports",
     noPublishedDocuments: "Official Trust documents will be available here when published.",
     viewDocument: "View Document", downloadDocument: "Download",
-    imageLicensing: "Image licensing", imageSource: "Source", licenseTerms: "License terms",
     heroEyebrow: "Together for a stronger community",
     heroTitle: "Serving people.<br>Building better lives.", heroDescription: "A community trust committed to helping people access food, education and medical support.",
-    explore: "Explore our services", heroRibbon: "Care that brings us together", servicesEyebrow: "Here for every step",
+    heroCta: "Support our work", heroRibbon: "Care that brings us together", servicesEyebrow: "Here for every step",
     servicesTitle: "Support for a brighter future", servicesNote: "Our community programs",
     foodTitle: "Food assistance", foodDescription: "Nutritious food support for individuals and families in need.",
     educationTitle: "Education support", educationDescription: "Education support from KG to PG, including hostel facilities.",
@@ -18,7 +17,7 @@ const translations = {
     educationImageAlt: "Students at a village school in Kovalam, Kerala",
     medicalImageAlt: "A doctor examining a patient at a medical camp in Alappuzha district, Kerala",
     serviceScheme: "Service scheme", donationScheme: "Donation scheme",
-    foodServiceScheme: "Annadana Scheme", foodDonationScheme: "Rajaka Sankshema Akshaya Nitya Annadana Scheme",
+    foodServiceScheme: "Annadana Scheme", foodDonationScheme: "Rajaka Sankshema Akshaya Nitya Annadana Nidhi",
     educationServiceScheme: "Free Education — Sant Gadge Baba Vidyapeeth",
     medicalServiceScheme: "Sanjeevani Nitya Arogya Seva (Hospital)",
     medicalDonationScheme: "Rajaka Sankshema Sanjeevani Nitya Arogya Nidhi",
@@ -70,9 +69,42 @@ const translations = {
     emailPlaceholder: "you@example.com", usernamePlaceholder: "Demo or Admin", passwordPlaceholder: "Enter your password", namePlaceholder: "Your full name",
     phonePlaceholder: "Your phone number", locationPlaceholder: "Your village or town",
     sendInterest: "Send membership interest",
-    demoNotice: "Demo form only — details are not sent or stored.",
+    demoNotice: "Demo only — no real payment is processed and details are not sent to the Trust. Records stay in this browser.",
     demoLoginFeedback: "Login is a preview only. Account access is not connected.",
-    demoFormFeedback: "Thank you. This preview does not send or store your details."
+    demoFormFeedback: "Thank you. This preview does not send or store your details.",
+    menu: "Menu", donate: "Donate", membershipShort: "Membership",
+    donateByProgram: "Or donate to a specific program:",
+    donateFoodTitle: "Food assistance donation", donateEducationTitle: "Education assistance donation",
+    donateMedicalTitle: "Medical assistance donation",
+    donorNameLabel: "Donor name", mobileLabel: "Mobile number",
+    purposeLabel: "Purpose of donation", purposePlaceholder: "Tell us why you are donating",
+    messageOptional: "Message (optional)", messagePlaceholder: "A note for the students or the Trust",
+    editDetails: "Edit details", programLabel: "Program", donorLabel: "Donor",
+    donationRecordedTitle: "Thank you for your donation",
+    donationRecorded: "Your demo donation of {amount} to {program} was recorded. Reference: {ref}.",
+    downloadReceipt: "Download receipt", close: "Close",
+    medicalMembership: "Medical membership application",
+    medicalMembershipIntro: "Apply for medical assistance membership under Sanjeevani Nitya Arogya Seva. Fields marked * are required.",
+    uploadDemoWarning: "Demo form: documents stay in this browser and are not sent to the Trust. Please do not upload real identity documents yet.",
+    applicantName: "Applicant name", addressLabel: "Address",
+    documentsHeading: "Required documents", documentsHint: "PDF, JPG or PNG · maximum 5 MB each",
+    aadhaarUpload: "Aadhaar card", aadhaarHint: "A masked Aadhaar (only the last 4 digits visible) is recommended.",
+    rationUpload: "Ration card", casteUpload: "Caste certificate",
+    photoUpload: "Photograph", photoHint: "JPG or PNG · maximum 5 MB",
+    consentLabel: "I confirm these details are correct and allow the Trust to verify my documents.",
+    submitApplication: "Submit application", submitting: "Submitting…",
+    applicationReceivedTitle: "Application received",
+    applicationReceived: "Thank you, {name}. Your application reference number is {ref}. Please keep it for future communication.",
+    applicationDemoNote: "Demo: this application and its documents are stored only in this browser. They have not been sent to the Trust.",
+    errorRequired: "This field is required.", errorMobile: "Enter a valid 10-digit mobile number.",
+    errorEmail: "Enter a valid email address.", errorAmount: "Enter a whole-rupee amount of at least ₹1.",
+    errorFileRequired: "Please upload this document.", errorFileType: "Only PDF, JPG or PNG files are allowed.",
+    errorPhotoType: "Only JPG or PNG images are allowed.", errorFileSize: "This file is larger than 5 MB.",
+    errorFileRead: "This file could not be read. Please choose another file.",
+    errorConsent: "Please confirm to continue.", errorFormSummary: "Please correct the highlighted fields.",
+    errorSaveFailed: "Your details could not be saved in this browser. Nothing was submitted. Please try again.",
+    applicationsManagement: "Medical applications",
+    applicationsHelp: "Medical membership applications and their uploaded documents. Documents are shown only in this admin view. Demo: only applications submitted from this browser appear here."
   },
   te: {
     motto: "ఆహారం · విద్య · వైద్య సహాయం", navHome: "హోమ్", navAbout: "మా గురించి",
@@ -81,10 +113,9 @@ const translations = {
     transparencyTitle: "ట్రస్ట్ పారదర్శకత", transparencyNote: "అధికారిక పత్రాలు మరియు నివేదికలు",
     noPublishedDocuments: "ప్రచురించిన అధికారిక ట్రస్ట్ పత్రాలు ఇక్కడ అందుబాటులో ఉంటాయి.",
     viewDocument: "పత్రాన్ని చూడండి", downloadDocument: "డౌన్‌లోడ్",
-    imageLicensing: "చిత్ర లైసెన్స్ సమాచారం", imageSource: "మూలం", licenseTerms: "లైసెన్స్ నిబంధనలు",
     heroEyebrow: "బలమైన సమాజం కోసం కలిసి",
     heroTitle: "ప్రజలకు సేవ.<br>మెరుగైన జీవితాలు.", heroDescription: "ఆహారం, విద్య మరియు వైద్య సహాయం అందించేందుకు కృషి చేసే సమాజ సేవా ట్రస్ట్.",
-    explore: "మా సేవలను చూడండి", heroRibbon: "మనల్ని కలిపే సేవాభావం", servicesEyebrow: "ప్రతి అడుగులో తోడుగా",
+    heroCta: "మా సేవకు తోడ్పడండి", heroRibbon: "మనల్ని కలిపే సేవాభావం", servicesEyebrow: "ప్రతి అడుగులో తోడుగా",
     servicesTitle: "మెరుగైన భవిష్యత్తుకు సహాయం", servicesNote: "మన సమాజ సేవా కార్యక్రమాలు",
     foodTitle: "ఆహార సహాయం", foodDescription: "అవసరమైన వ్యక్తులు మరియు కుటుంబాలకు పోషకాహార సహాయం.",
     educationTitle: "విద్యా సహాయం", educationDescription: "కేజీ నుంచి పీజీ వరకు విద్యా సహాయం, హాస్టల్ వసతితో సహా.",
@@ -93,7 +124,7 @@ const translations = {
     educationImageAlt: "కేరళలోని కోవళంలోని గ్రామ పాఠశాల విద్యార్థులు",
     medicalImageAlt: "కేరళలోని అలప్పుజ జిల్లాలో వైద్య శిబిరంలో రోగిని పరీక్షిస్తున్న వైద్యుడు",
     serviceScheme: "సేవా పథకం", donationScheme: "విరాళ పథకం",
-    foodServiceScheme: "అన్న దాన పథకం", foodDonationScheme: "రజక సంక్షేమ అక్షయ నిత్య అన్నదాన పథకం",
+    foodServiceScheme: "అన్న దాన పథకం", foodDonationScheme: "రజక సంక్షేమ అక్షయ నిత్య అన్నదాన నిధి",
     educationServiceScheme: "ఉచిత విద్య — సంత్ గాడ్గే బాబా విద్యాపీట్",
     medicalServiceScheme: "సంజీవని నిత్య ఆరోగ్యాసేవ (ఆసుపత్రి)",
     medicalDonationScheme: "రజక సంక్షేమ సంజీవని నిత్య ఆరోగ్య నిధి",
@@ -145,9 +176,41 @@ const translations = {
     emailPlaceholder: "మీ ఈమెయిల్ చిరునామా", usernamePlaceholder: "Demo లేదా Admin", passwordPlaceholder: "మీ పాస్‌వర్డ్ నమోదు చేయండి", namePlaceholder: "మీ పూర్తి పేరు",
     phonePlaceholder: "మీ ఫోన్ నంబర్", locationPlaceholder: "మీ గ్రామం లేదా పట్టణం",
     sendInterest: "సభ్యత్వ ఆసక్తిని పంపండి",
-    demoNotice: "ఇది నమూనా ఫారం మాత్రమే — వివరాలు పంపబడవు లేదా భద్రపరచబడవు.",
+    demoNotice: "నమూనా మాత్రమే — నిజమైన చెల్లింపు జరగదు, వివరాలు ట్రస్ట్‌కు పంపబడవు. రికార్డులు ఈ బ్రౌజర్‌లోనే ఉంటాయి.",
     demoLoginFeedback: "లాగిన్ నమూనా మాత్రమే. ఖాతా సేవ ఇంకా అనుసంధానించలేదు.",
-    demoFormFeedback: "ధన్యవాదాలు. ఈ నమూనా మీ వివరాలను పంపదు లేదా భద్రపరచదు."
+    demoFormFeedback: "ధన్యవాదాలు. ఈ నమూనా మీ వివరాలను పంపదు లేదా భద్రపరచదు.",
+    menu: "మెనూ", donate: "విరాళం ఇవ్వండి", membershipShort: "సభ్యత్వం",
+    donateByProgram: "లేదా ఒక కార్యక్రమానికి నేరుగా విరాళం ఇవ్వండి:",
+    donateFoodTitle: "ఆహార సహాయానికి విరాళం", donateEducationTitle: "విద్యా సహాయానికి విరాళం",
+    donateMedicalTitle: "వైద్య సహాయానికి విరాళం",
+    donorNameLabel: "దాత పేరు", mobileLabel: "మొబైల్ నంబర్",
+    purposeLabel: "విరాళం ఉద్దేశ్యం", purposePlaceholder: "మీరు ఈ విరాళం ఎందుకు ఇస్తున్నారో తెలపండి",
+    messageOptional: "సందేశం (ఐచ్ఛికం)", messagePlaceholder: "విద్యార్థులకు లేదా ట్రస్ట్‌కు మీ సందేశం",
+    editDetails: "వివరాలు మార్చండి", programLabel: "కార్యక్రమం", donorLabel: "దాత",
+    donationRecordedTitle: "మీ విరాళానికి ధన్యవాదాలు",
+    donationRecorded: "{program} కోసం మీ {amount} నమూనా విరాళం నమోదైంది. రిఫరెన్స్: {ref}.",
+    downloadReceipt: "రసీదు డౌన్‌లోడ్ చేయండి", close: "మూసివేయండి",
+    medicalMembership: "వైద్య సభ్యత్వ దరఖాస్తు",
+    medicalMembershipIntro: "సంజీవని నిత్య ఆరోగ్యసేవ కింద వైద్య సహాయ సభ్యత్వానికి దరఖాస్తు చేయండి. * గుర్తు ఉన్న వివరాలు తప్పనిసరి.",
+    uploadDemoWarning: "నమూనా ఫారం: పత్రాలు ఈ బ్రౌజర్‌లోనే ఉంటాయి, ట్రస్ట్‌కు పంపబడవు. దయచేసి ఇప్పుడే నిజమైన గుర్తింపు పత్రాలను అప్‌లోడ్ చేయవద్దు.",
+    applicantName: "దరఖాస్తుదారుని పేరు", addressLabel: "చిరునామా",
+    documentsHeading: "అవసరమైన పత్రాలు", documentsHint: "PDF, JPG లేదా PNG · ఒక్కో ఫైల్ గరిష్టంగా 5 MB",
+    aadhaarUpload: "ఆధార్ కార్డు", aadhaarHint: "చివరి 4 అంకెలు మాత్రమే కనిపించే మాస్క్‌డ్ ఆధార్ సిఫార్సు చేయబడింది.",
+    rationUpload: "రేషన్ కార్డు", casteUpload: "కుల ధృవీకరణ పత్రం",
+    photoUpload: "ఫోటో", photoHint: "JPG లేదా PNG · గరిష్టంగా 5 MB",
+    consentLabel: "ఈ వివరాలు సరైనవని నిర్ధారిస్తున్నాను. నా పత్రాలను పరిశీలించడానికి ట్రస్ట్‌కు అనుమతి ఇస్తున్నాను.",
+    submitApplication: "దరఖాస్తు సమర్పించండి", submitting: "సమర్పిస్తోంది…",
+    applicationReceivedTitle: "దరఖాస్తు నమోదైంది",
+    applicationReceived: "ధన్యవాదాలు, {name}. మీ దరఖాస్తు రిఫరెన్స్ నంబర్ {ref}. భవిష్యత్ సంప్రదింపుల కోసం దీన్ని భద్రపరచుకోండి.",
+    applicationDemoNote: "నమూనా: ఈ దరఖాస్తు మరియు పత్రాలు ఈ బ్రౌజర్‌లో మాత్రమే భద్రపరచబడ్డాయి. అవి ట్రస్ట్‌కు పంపబడలేదు.",
+    errorRequired: "ఈ వివరం తప్పనిసరి.", errorMobile: "సరైన 10 అంకెల మొబైల్ నంబర్ నమోదు చేయండి.",
+    errorEmail: "సరైన ఈమెయిల్ చిరునామా నమోదు చేయండి.", errorAmount: "కనీసం ₹1 పూర్తి రూపాయల మొత్తాన్ని నమోదు చేయండి.",
+    errorFileRequired: "దయచేసి ఈ పత్రాన్ని అప్‌లోడ్ చేయండి.", errorFileType: "PDF, JPG లేదా PNG ఫైళ్లు మాత్రమే అనుమతించబడతాయి.",
+    errorPhotoType: "JPG లేదా PNG చిత్రాలు మాత్రమే అనుమతించబడతాయి.", errorFileSize: "ఈ ఫైల్ పరిమాణం 5 MB కంటే ఎక్కువగా ఉంది.",
+    errorFileRead: "ఈ ఫైల్‌ను చదవలేకపోయాం. దయచేసి మరో ఫైల్ ఎంచుకోండి.",
+    errorConsent: "కొనసాగడానికి దయచేసి నిర్ధారించండి.", errorFormSummary: "గుర్తించిన వివరాలను సరిచేయండి.",
+    errorSaveFailed: "మీ వివరాలను ఈ బ్రౌజర్‌లో భద్రపరచలేకపోయాం. ఏదీ సమర్పించబడలేదు. దయచేసి మళ్లీ ప్రయత్నించండి.",
+    applicationsManagement: "వైద్య దరఖాస్తులు"
   }
 };
 const englishDefaults = { ...translations.en };
@@ -157,7 +220,35 @@ const dialog = document.querySelector("#form-dialog");
 const dialogTitle = document.querySelector("#dialog-title");
 const forms = {
   login: document.querySelector("#login-form"),
-  membership: document.querySelector("#membership-form")
+  membership: document.querySelector("#membership-form"),
+  donate: document.querySelector("#service-donation-form"),
+  medicalMembership: document.querySelector("#medical-membership-form")
+};
+const dialogEyebrowKeys = { donate: "donateEyebrow", medicalMembership: "medicalTitle" };
+const donationPrograms = {
+  food: {
+    titleKey: "donateFoodTitle", nameKey: "foodTitle", schemeLabelKey: "donationScheme", schemeKey: "foodDonationScheme",
+    noteLabelKey: "purposeLabel", notePlaceholderKey: "purposePlaceholder", noteRequired: true
+  },
+  education: {
+    titleKey: "donateEducationTitle", nameKey: "educationTitle", schemeLabelKey: "serviceScheme", schemeKey: "educationServiceScheme",
+    noteLabelKey: "messageOptional", notePlaceholderKey: "messagePlaceholder", noteRequired: false
+  },
+  medical: {
+    titleKey: "donateMedicalTitle", nameKey: "medicalTitle", schemeLabelKey: "donationScheme", schemeKey: "medicalDonationScheme",
+    noteLabelKey: "purposeLabel", notePlaceholderKey: "purposePlaceholder", noteRequired: true
+  }
+};
+const MAX_UPLOAD_BYTES = 5 * 1024 * 1024;
+const uploadTypes = {
+  document: ["application/pdf", "image/jpeg", "image/png"],
+  photo: ["image/jpeg", "image/png"]
+};
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+const APPLICATION_DB_NAME = "rajaka-sankshema-applications";
+const APPLICATION_STORE = "medicalApplications";
+const applicationDocumentLabels = {
+  aadhaar: "Aadhaar card", ration: "Ration card", caste: "Caste certificate", photo: "Photograph"
 };
 const STORE_KEY = "rajaka-sankshema-demo-v1";
 const regionalPhotos = {
@@ -185,20 +276,20 @@ const regionalPhotos = {
 const defaultGallery = [
   {
     category: "Food distribution",
-    title: "Mid-day meals in Pondicherry",
-    description: "Students receiving mid-day meals in Vaithi Kuppam, Pondicherry.",
+    title: "Mid-day meals",
+    description: "Students receiving nutritious mid-day meals.",
     ...regionalPhotos.food
   },
   {
     category: "Education support",
-    title: "Village school in Kerala",
-    description: "Students learning together at a village school in Kovalam, Kerala.",
+    title: "Learning together",
+    description: "Students learning together at a village school.",
     ...regionalPhotos.education
   },
   {
     category: "Hospitality and shelter",
-    title: "Community care in Kerala",
-    description: "Community outreach and medical support for residents in Pilathara, Kerala.",
+    title: "Community care",
+    description: "Community outreach and medical support for residents.",
     ...regionalPhotos.community
   },
   {
@@ -218,6 +309,15 @@ const defaultGallery = [
     creditUrl: ""
   }
 ].map((photo, index) => ({ ...photo, id: `gallery-${index + 1}`, enabled: true, mobileImage: "" }));
+// Earlier default gallery captions named places; browsers that saved them get the place-free wording.
+const previousGalleryCaptions = {
+  "Mid-day meals in Pondicherry": "Mid-day meals",
+  "Students receiving mid-day meals in Vaithi Kuppam, Pondicherry.": "Students receiving nutritious mid-day meals.",
+  "Village school in Kerala": "Learning together",
+  "Students learning together at a village school in Kovalam, Kerala.": "Students learning together at a village school.",
+  "Community care in Kerala": "Community care",
+  "Community outreach and medical support for residents in Pilathara, Kerala.": "Community outreach and medical support for residents."
+};
 const defaultDocumentCategories = [
   "Trust Registration Certificate",
   "Trust Deed",
@@ -354,6 +454,9 @@ let currentLanguage = "en";
 let currentSession = null;
 let pendingMembership = null;
 let pendingDonation = null;
+let pendingServiceDonation = null;
+let applicationRenderVersion = 0;
+let applicationObjectUrls = [];
 let heroSlideshowTimer = null;
 let heroSlideshowVersion = 0;
 
@@ -424,6 +527,7 @@ function loadState() {
     const effectiveInterval = storedInterval === 500 ? 2500 : slideshowIntervalMs;
     const content = parsed.content && typeof parsed.content === "object" ? { ...parsed.content } : {};
     if (["Our community, together", "మన సమాజం — మనమంతా"].includes(content.galleryTitle)) delete content.galleryTitle;
+    if (content.foodDonationScheme === "Rajaka Sankshema Akshaya Nitya Annadana Scheme") delete content.foodDonationScheme;
     const gallery = Array.isArray(parsed.gallery) ? parsed.gallery.map((storedPhoto) => {
       const photo = {
         ...storedPhoto,
@@ -453,7 +557,11 @@ function loadState() {
         };
       }
       return photo;
-    }) : defaultGallery;
+    }).map((photo) => ({
+      ...photo,
+      title: previousGalleryCaptions[photo.title] ?? photo.title,
+      description: previousGalleryCaptions[photo.description] ?? photo.description
+    })) : defaultGallery;
     const documentCategories = Array.isArray(parsed.documentCategories)
       ? [...new Set(parsed.documentCategories.filter((category) => typeof category === "string" && category.trim()).map((category) => category.trim()))]
       : [...defaultDocumentCategories];
@@ -521,11 +629,29 @@ function createId(prefix) {
   return `${prefix}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
 }
 
+function t(key) {
+  const value = translations[currentLanguage]?.[key] ?? translations.en[key] ?? englishDefaults[key];
+  return value === undefined ? key : String(value);
+}
+
+function formatMessage(template, values) {
+  return template.replace(/\{(\w+)\}/g, (match, name) => (name in values ? String(values[name]) : match));
+}
+
 function translate(language) {
   currentLanguage = translations[language] ? language : "en";
-  const words = translations[currentLanguage];
   document.documentElement.lang = currentLanguage;
-  document.querySelectorAll("[data-i18n]").forEach((element) => {
+  applyTranslations(document);
+  languageButtons.forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.language === currentLanguage));
+  });
+  renderTransparency();
+  if (dialog.open) updateDialogTitle();
+}
+
+function applyTranslations(root) {
+  const words = translations[currentLanguage];
+  root.querySelectorAll("[data-i18n]").forEach((element) => {
     const key = element.dataset.i18n;
     const edited = currentLanguage === "en" ? state.content[key] : undefined;
     const value = edited !== undefined ? edited : (words[key] || englishDefaults[key]);
@@ -536,42 +662,234 @@ function translate(language) {
       else element.innerHTML = value;
     }
   });
-  document.querySelectorAll("[data-placeholder]").forEach((element) => {
+  root.querySelectorAll("[data-placeholder]").forEach((element) => {
     element.placeholder = words[element.dataset.placeholder] || translations.en[element.dataset.placeholder] || "";
   });
-  document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+  root.querySelectorAll("[data-i18n-alt]").forEach((element) => {
     element.alt = words[element.dataset.i18nAlt] || translations.en[element.dataset.i18nAlt] || "";
   });
-  languageButtons.forEach((button) => {
-    button.setAttribute("aria-pressed", String(button.dataset.language === currentLanguage));
-  });
-  renderTransparency();
-  renderImageLicensing();
-  if (dialog.open) updateDialogTitle();
 }
 
 function updateDialogTitle() {
-  const mode = dialog.dataset.mode;
-  dialogTitle.textContent = translations[currentLanguage][mode] || translations.en[mode] || "";
+  dialogTitle.textContent = t(dialog.dataset.titleKey || dialog.dataset.mode);
 }
 
-function openDialog(mode) {
+function openDialog(mode, { titleKey = "" } = {}) {
   if (mode === "membership" && currentSession) {
     displayDashboard(currentSession.role);
     return;
   }
   dialog.dataset.mode = mode;
+  dialog.dataset.titleKey = titleKey;
+  document.querySelector("#dialog-eyebrow").dataset.i18n = dialogEyebrowKeys[mode] || "welcome";
   pendingMembership = null;
+  pendingServiceDonation = null;
   document.querySelector("#membership-payment-step").hidden = true;
+  document.querySelector("#service-donation-payment-step").hidden = true;
+  document.querySelector("#dialog-success").hidden = true;
   Object.entries(forms).forEach(([name, form]) => {
     form.hidden = name !== mode;
     form.reset();
+    clearFormErrors(form);
   });
+  resetApplicationSubmitButton();
   document.querySelectorAll(".form-feedback").forEach((element) => { element.textContent = ""; });
   document.querySelector("#membership-amount").textContent = formatMoney(state.membershipFee);
+  applyTranslations(dialog);
   updateDialogTitle();
-  dialog.showModal();
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
 }
+
+function openServiceDonation(program) {
+  const config = donationPrograms[program];
+  if (!config) return;
+  const form = forms.donate;
+  form.dataset.program = program;
+  form.querySelector("[data-role='scheme-label']").dataset.i18n = config.schemeLabelKey;
+  form.querySelector("[data-role='scheme-name']").dataset.i18n = config.schemeKey;
+  form.querySelector("[data-role='note-label']").dataset.i18n = config.noteLabelKey;
+  form.elements.note.required = config.noteRequired;
+  form.elements.note.dataset.placeholder = config.notePlaceholderKey;
+  form.querySelector(".note-required-mark").hidden = !config.noteRequired;
+  openDialog("donate", { titleKey: config.titleKey });
+  updateAmountChips(form);
+  const member = getCurrentMember();
+  if (member) {
+    form.elements.name.value = member.name || "";
+    form.elements.phone.value = normalizeMobile(member.phone) || "";
+    form.elements.email.value = EMAIL_PATTERN.test(member.email || "") ? member.email : "";
+  }
+}
+
+function showDialogSuccess({ title, message, note = "", actions = [] }) {
+  Object.values(forms).forEach((form) => { form.hidden = true; });
+  document.querySelector("#membership-payment-step").hidden = true;
+  document.querySelector("#service-donation-payment-step").hidden = true;
+  dialog.querySelector(".form-feedback").textContent = "";
+  const panel = document.querySelector("#dialog-success");
+  document.querySelector("#dialog-success-title").textContent = title;
+  document.querySelector("#dialog-success-message").textContent = message;
+  const noteElement = document.querySelector("#dialog-success-note");
+  noteElement.textContent = note;
+  noteElement.hidden = !note;
+  const closeButton = document.createElement("button");
+  closeButton.type = "button";
+  closeButton.className = "button button-green";
+  closeButton.textContent = t("close");
+  closeButton.addEventListener("click", () => dialog.close());
+  document.querySelector("#dialog-success-actions").replaceChildren(...actions, closeButton);
+  panel.hidden = false;
+  panel.focus();
+}
+
+function normalizeMobile(value) {
+  const digits = String(value || "").replace(/[\s()-]/g, "").replace(/^(?:\+?91|0)(?=\d{10}$)/, "");
+  return /^[6-9]\d{9}$/.test(digits) ? digits : "";
+}
+
+function validateField(input) {
+  if (input.disabled || input.type === "hidden" || input.type === "file") return "";
+  if (input.type === "checkbox") return input.required && !input.checked ? t("errorConsent") : "";
+  const value = input.value.trim();
+  if (!value) return input.required ? t("errorRequired") : "";
+  if (input.type === "email" && !EMAIL_PATTERN.test(value)) return t("errorEmail");
+  if (input.dataset.validate === "mobile" && !normalizeMobile(value)) return t("errorMobile");
+  if (input.type === "number") {
+    const amount = Number(value);
+    if (!Number.isInteger(amount) || amount < Number(input.min || 1)) return t("errorAmount");
+  }
+  return "";
+}
+
+function setFieldError(input, message) {
+  const container = input.closest("label") || input.parentElement;
+  let error = container.querySelector(input.type === "file" ? ".upload-status" : ".field-error");
+  if (!error) {
+    error = document.createElement("small");
+    error.className = "field-error";
+    container.append(error);
+  }
+  if (!error.id) error.id = `${input.form?.id || "form"}-${input.name}-message`;
+  error.textContent = message;
+  error.classList.toggle("is-error", Boolean(message));
+  error.classList.remove("is-valid");
+  if (message) {
+    input.setAttribute("aria-invalid", "true");
+    input.setAttribute("aria-describedby", error.id);
+  } else {
+    input.removeAttribute("aria-invalid");
+  }
+}
+
+function setUploadStatus(input, file) {
+  const status = input.closest("label").querySelector(".upload-status");
+  setFieldError(input, "");
+  status.textContent = file ? `✓ ${file.name} · ${formatFileSize(file.size)}` : "";
+  status.classList.toggle("is-valid", Boolean(file));
+}
+
+function clearFormErrors(form) {
+  form.querySelectorAll(".field-error").forEach((element) => { element.textContent = ""; });
+  form.querySelectorAll(".upload-status").forEach((element) => {
+    element.textContent = "";
+    element.classList.remove("is-error", "is-valid");
+  });
+  form.querySelectorAll("[aria-invalid]").forEach((element) => element.removeAttribute("aria-invalid"));
+}
+
+// Shows an inline message on every invalid text field and returns the first one, or null when all are valid.
+function findInvalidField(form) {
+  let firstInvalid = null;
+  form.querySelectorAll("input, textarea, select").forEach((input) => {
+    if (input.type === "file") return;
+    const message = validateField(input);
+    setFieldError(input, message);
+    if (message && !firstInvalid) firstInvalid = input;
+  });
+  return firstInvalid;
+}
+
+function formatFileSize(bytes) {
+  return bytes >= 1024 * 1024 ? `${(bytes / (1024 * 1024)).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1024))} KB`;
+}
+
+async function detectFileType(file) {
+  const header = new Uint8Array(await file.slice(0, 8).arrayBuffer());
+  if (String.fromCharCode(...header.slice(0, 5)) === "%PDF-") return "application/pdf";
+  if (header[0] === 0xff && header[1] === 0xd8 && header[2] === 0xff) return "image/jpeg";
+  if ([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a].every((byte, index) => header[index] === byte)) return "image/png";
+  return "";
+}
+
+// Checks one upload field. The file's real type comes from its first bytes, not its name or reported type.
+async function checkUpload(input) {
+  const file = input.files[0];
+  if (!file) return { error: input.required ? t("errorFileRequired") : "" };
+  if (file.size > MAX_UPLOAD_BYTES) return { error: t("errorFileSize") };
+  const allowedTypes = uploadTypes[input.dataset.upload] || uploadTypes.document;
+  let type = "";
+  try {
+    type = file.size > 0 ? await detectFileType(file) : "";
+  } catch (error) {
+    console.error("Could not read an uploaded file.", error);
+    return { error: t("errorFileRead") };
+  }
+  if (!allowedTypes.includes(type)) return { error: t(input.dataset.upload === "photo" ? "errorPhotoType" : "errorFileType") };
+  return { file, type };
+}
+
+function updateAmountChips(form) {
+  const amount = form.elements.amount.value;
+  form.querySelectorAll("[data-amount]").forEach((chip) => {
+    chip.setAttribute("aria-pressed", String(chip.dataset.amount === amount));
+  });
+}
+
+function resetApplicationSubmitButton() {
+  const button = forms.medicalMembership.querySelector("[type='submit']");
+  const label = button.querySelector("[data-role='submit-label']");
+  button.disabled = false;
+  label.dataset.i18n = "submitApplication";
+  label.textContent = t("submitApplication");
+}
+
+function openApplicationDatabase() {
+  return new Promise((resolve, reject) => {
+    if (!window.indexedDB) {
+      reject(new Error("IndexedDB is not available in this browser."));
+      return;
+    }
+    const request = indexedDB.open(APPLICATION_DB_NAME, 1);
+    request.onupgradeneeded = () => {
+      if (!request.result.objectStoreNames.contains(APPLICATION_STORE)) {
+        request.result.createObjectStore(APPLICATION_STORE, { keyPath: "id" });
+      }
+    };
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error || new Error("Application storage could not be opened."));
+  });
+}
+
+// Resolves only after the browser confirms the transaction completed, so callers never report a save that did not happen.
+async function runApplicationTransaction(mode, operation) {
+  const database = await openApplicationDatabase();
+  try {
+    return await new Promise((resolve, reject) => {
+      const transaction = database.transaction(APPLICATION_STORE, mode);
+      const request = operation(transaction.objectStore(APPLICATION_STORE));
+      transaction.oncomplete = () => resolve(request.result);
+      transaction.onerror = () => reject(transaction.error || request.error);
+      transaction.onabort = () => reject(transaction.error || new Error("The storage transaction was aborted."));
+    });
+  } finally {
+    database.close();
+  }
+}
+
+const saveMedicalApplication = (application) => runApplicationTransaction("readwrite", (store) => store.add(application));
+const readMedicalApplications = () => runApplicationTransaction("readonly", (store) => store.getAll());
+const deleteMedicalApplication = (id) => runApplicationTransaction("readwrite", (store) => store.delete(id));
 
 function formatMoney(amount) {
   return `₹${Number(amount || 0).toLocaleString("en-IN")}`;
@@ -707,12 +1025,10 @@ function renderMemberDashboard() {
     const item = document.createElement("article");
     item.className = "record-card";
     item.append(createDetail(formatDate(donation.date), formatMoney(donation.amount)),
+      createDetail("Program", donation.programName || "General donation"),
       createDetail("Payment reference", donation.reference),
       createDetail("Payment status", donation.status));
-    item.append(makeReceiptButton("Donation receipt", [
-      ["Donor", donation.name], ["Amount", formatMoney(donation.amount)], ["Date", formatDate(donation.date)],
-      ["Reference", donation.reference], ["Payment status", donation.status]
-    ], donation.reference));
+    item.append(makeReceiptButton("Donation receipt", donationReceiptRows(donation), donation.reference));
     donationList.append(item);
   });
 
@@ -725,6 +1041,19 @@ function renderMemberDashboard() {
   ];
   paymentRows.forEach(([label, value]) => membershipDetails.append(createDetail(label, value)));
   membershipDetails.append(makeReceiptButton("Membership receipt", paymentRows, member.membershipId));
+}
+
+function donationReceiptRows(donation) {
+  return [
+    ["Donor", donation.name],
+    ...(donation.phone ? [["Mobile", donation.phone]] : []),
+    ...(donation.email ? [["Email", donation.email]] : []),
+    ["Program", donation.programName || "General donation"],
+    ...(donation.scheme ? [["Scheme", donation.scheme]] : []),
+    ...(donation.purpose ? [[donation.program === "education" ? "Message" : "Purpose", donation.purpose]] : []),
+    ["Amount", formatMoney(donation.amount)], ["Date", formatDate(donation.date)],
+    ["Reference", donation.reference], ["Payment status", donation.status]
+  ];
 }
 
 function createDetail(label, value) {
@@ -769,86 +1098,59 @@ function renderContact() {
     container.append(link);
   });
   if (!container.childElementCount) container.textContent = "Trust contact details can be added by the demo administrator.";
+  renderFooterContact();
 }
 
-function renderImageLicensing() {
-  const list = document.querySelector("#image-license-list");
-  if (!list) return;
-  list.replaceChildren();
-  const imageTitles = {
-    hero: "Homepage slideshow",
-    mission: "About section",
-    food: "Food assistance",
-    education: "Education support",
-    medical: "Medical assistance"
-  };
-  const photos = [
-    ...Object.entries(state.imageCredits).map(([name, credit]) => ({ title: imageTitles[name] || `${name} homepage image`, ...credit })),
-    ...state.heroSlides.filter((slide) => slide.enabled).map((slide) => ({ title: slide.title, ...slide })),
-    ...state.gallery.filter((photo) => photo.enabled !== false)
-  ];
-  const entries = new Map();
-  photos.forEach((photo) => {
-    const credit = String(photo.credit || "").trim();
-    if (!credit) return;
-    const creditUrl = validWebUrl(photo.creditUrl);
-    const key = `${credit}\n${creditUrl}`;
-    if (!entries.has(key)) entries.set(key, { credit, creditUrl, titles: new Set() });
-    const title = String(photo.title || "Homepage image").trim();
-    if (title) entries.get(key).titles.add(title);
-  });
-  list.closest(".image-licensing").hidden = entries.size === 0;
-  entries.forEach(({ credit, creditUrl, titles }) => {
-    const item = document.createElement("li");
-    item.append(document.createTextNode(`${[...titles].join("; ")} — ${credit}.`));
-    if (creditUrl) {
-      const sourceLink = document.createElement("a");
-      sourceLink.href = creditUrl;
-      sourceLink.target = "_blank";
-      sourceLink.rel = "noopener noreferrer";
-      sourceLink.textContent = translations[currentLanguage].imageSource || translations.en.imageSource;
-      item.append(document.createTextNode(" "), sourceLink);
-    }
-    let licenseUrl = "";
-    if (/CC BY-SA 2\.0/i.test(credit)) {
-      licenseUrl = "https://creativecommons.org/licenses/by-sa/2.0/";
-    } else if (/GODL-India/i.test(credit)) {
-      licenseUrl = "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf";
-    }
-    if (licenseUrl) {
-      const licenseLink = document.createElement("a");
-      licenseLink.href = licenseUrl;
-      licenseLink.target = "_blank";
-      licenseLink.rel = "noopener noreferrer";
-      licenseLink.textContent = translations[currentLanguage].licenseTerms || translations.en.licenseTerms;
-      item.append(document.createTextNode(" "), licenseLink);
-    }
-    list.append(item);
-  });
+function renderFooterContact() {
+  const container = document.querySelector("#footer-contact");
+  container.replaceChildren();
+  const phone = String(state.contacts.phone || "").trim();
+  const email = String(state.contacts.email || "").trim();
+  const dialable = phone.replace(/[^\d+]/g, "");
+  if (dialable) {
+    const link = document.createElement("a");
+    link.href = `tel:${dialable}`;
+    link.textContent = `☎ ${phone}`;
+    container.append(link);
+  }
+  if (EMAIL_PATTERN.test(email)) {
+    const link = document.createElement("a");
+    link.href = `mailto:${email}`;
+    link.textContent = `✉ ${email}`;
+    container.append(link);
+  }
+  container.hidden = !container.childElementCount;
 }
 
 function renderGallery() {
   const gallery = document.querySelector("#gallery-grid");
   gallery.replaceChildren();
   state.gallery.filter((photo) => photo.enabled !== false).forEach((photo) => {
-    const card = document.createElement("article");
+    const card = document.createElement("figure");
     card.className = "gallery-card";
     const image = document.createElement("img");
     const imageSource = safeImageSource(getResponsiveImageSource(photo));
-    if (imageSource) setResponsiveImageSource(image, imageSource, "(max-width: 720px) 90vw, (max-width: 900px) 45vw, (min-width: 1600px) 340px, 20vw");
+    if (imageSource) setResponsiveImageSource(image, imageSource, "(max-width: 560px) 92vw, (max-width: 900px) 45vw, (min-width: 1600px) 420px, 25vw");
     image.alt = photo.description || photo.title;
+    // Photo credits now live on the image itself (shown on hover) instead of the footer.
+    if (photo.credit) image.title = photo.credit;
     image.loading = "lazy";
+    image.decoding = "async";
+    const caption = document.createElement("figcaption");
     const category = document.createElement("span");
     category.className = "gallery-category";
     category.textContent = photo.category;
     const title = document.createElement("h3");
     title.textContent = photo.title;
-    const description = document.createElement("p");
-    description.textContent = photo.description;
-    card.append(image, category, title, description);
+    caption.append(category, title);
+    if (photo.description) {
+      const description = document.createElement("p");
+      description.textContent = photo.description;
+      caption.append(description);
+    }
+    card.append(image, caption);
     gallery.append(card);
   });
-  renderImageLicensing();
 }
 
 function safeImageSource(value) {
@@ -1002,7 +1304,6 @@ async function applyHeroSlide(image, slide) {
 async function renderHeroSlideshow() {
   if (heroSlideshowTimer) clearInterval(heroSlideshowTimer);
   const version = ++heroSlideshowVersion;
-  renderImageLicensing();
   const configuredSlides = state.heroSlides.filter((slide) => slide.enabled && safeImageSource(slide.image));
   const slides = configuredSlides.length
     ? configuredSlides
@@ -1056,12 +1357,12 @@ function renderHomepageImages() {
     if (safeImageSource(source)) {
       image.hidden = false;
       setResponsiveImageSource(image, source, sizes);
+      image.title = state.imageCredits[name]?.credit || "";
     } else {
       image.removeAttribute("src");
       image.hidden = true;
     }
   });
-  renderImageLicensing();
 }
 
 function applySectionVisibility() {
@@ -1250,6 +1551,7 @@ function renderAdminDashboard() {
   renderAdminDocuments();
   renderAdminServices();
   renderCustomSectionsAdmin();
+  renderAdminApplications();
 }
 
 function renderAdminDonations() {
@@ -1263,8 +1565,100 @@ function renderAdminDonations() {
     const card = document.createElement("article");
     card.className = "record-card";
     card.append(createDetail(donation.name, `${formatMoney(donation.amount)} · ${formatDate(donation.date)}`),
-      createDetail("Payment reference", donation.reference),
+      createDetail("Program", donation.programName || "General donation"));
+    if (donation.scheme) card.append(createDetail("Scheme", donation.scheme));
+    if (donation.purpose) card.append(createDetail(donation.program === "education" ? "Message" : "Purpose", donation.purpose));
+    if (donation.phone || donation.email) card.append(createDetail("Contact", [donation.phone, donation.email].filter(Boolean).join(" · ")));
+    card.append(createDetail("Payment reference", donation.reference),
       createDetail("Payment status", donation.status));
+    list.append(card);
+  });
+}
+
+async function renderAdminApplications() {
+  const list = document.querySelector("#admin-applications");
+  const version = ++applicationRenderVersion;
+  applicationObjectUrls.forEach((url) => URL.revokeObjectURL(url));
+  applicationObjectUrls = [];
+  if (currentSession?.role !== "admin") {
+    list.replaceChildren();
+    return;
+  }
+  let applications;
+  try {
+    applications = await readMedicalApplications();
+  } catch (error) {
+    console.error("Could not read medical applications from browser storage.", error);
+    if (version === applicationRenderVersion) list.textContent = "Medical applications could not be loaded from this browser's storage.";
+    return;
+  }
+  if (version !== applicationRenderVersion) return;
+  list.replaceChildren();
+  if (!applications.length) {
+    list.textContent = "No medical membership applications yet.";
+    return;
+  }
+  applications.sort((first, second) => String(second.submittedAt).localeCompare(String(first.submittedAt)));
+  applications.forEach((application) => {
+    const card = document.createElement("article");
+    card.className = "record-card application-card";
+    const header = document.createElement("div");
+    header.className = "application-header";
+    const photo = application.documents?.photo?.blob;
+    if (photo) {
+      const thumbnail = document.createElement("img");
+      const url = URL.createObjectURL(photo);
+      applicationObjectUrls.push(url);
+      thumbnail.src = url;
+      thumbnail.alt = `${application.name} photograph`;
+      thumbnail.className = "application-photo";
+      header.append(thumbnail);
+    }
+    const title = document.createElement("h4");
+    title.textContent = `${application.name} · ${application.reference}`;
+    header.append(title);
+    card.append(header,
+      createDetail("Submitted", new Date(application.submittedAt).toLocaleString()),
+      createDetail("Status", application.status),
+      createDetail("Mobile", application.phone),
+      createDetail("Email", application.email || "—"),
+      createDetail("Address", application.address));
+    const documentLinks = document.createElement("div");
+    documentLinks.className = "document-actions";
+    Object.entries(applicationDocumentLabels).forEach(([key, label]) => {
+      const entry = application.documents?.[key];
+      if (!entry?.blob) return;
+      const url = URL.createObjectURL(entry.blob);
+      applicationObjectUrls.push(url);
+      const view = document.createElement("a");
+      view.href = url;
+      view.target = "_blank";
+      view.rel = "noopener noreferrer";
+      view.textContent = `View ${label}`;
+      view.title = `${entry.name} · ${formatFileSize(entry.size)}`;
+      const download = document.createElement("a");
+      download.href = url;
+      download.download = entry.name;
+      download.textContent = "Download";
+      download.setAttribute("aria-label", `Download ${label}`);
+      documentLinks.append(view, download);
+    });
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.className = "button button-outline button-compact";
+    remove.textContent = "Delete application";
+    remove.addEventListener("click", async () => {
+      if (!window.confirm(`Delete the application from ${application.name} and all of its documents? This cannot be undone.`)) return;
+      try {
+        await deleteMedicalApplication(application.id);
+      } catch (error) {
+        console.error("Could not delete a medical application.", error);
+        showStorageWarning("The application could not be deleted from this browser's storage.");
+        return;
+      }
+      renderAdminApplications();
+    });
+    card.append(documentLinks, remove);
     list.append(card);
   });
 }
@@ -1778,8 +2172,192 @@ document.querySelectorAll("[data-open]").forEach((button) => {
 });
 
 dialog.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
+// Close only on a click on the backdrop itself, not on the dialog's own padding, so long forms are not lost by a stray tap.
 dialog.addEventListener("click", (event) => {
-  if (event.target === dialog) dialog.close();
+  if (event.target !== dialog) return;
+  const bounds = dialog.getBoundingClientRect();
+  const insideDialog = event.clientX >= bounds.left && event.clientX <= bounds.right &&
+    event.clientY >= bounds.top && event.clientY <= bounds.bottom;
+  if (!insideDialog) dialog.close();
+});
+
+document.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-donate]");
+  if (button) openServiceDonation(button.dataset.donate);
+});
+
+Object.values(forms).forEach((form) => {
+  const revalidate = (event) => {
+    const input = event.target;
+    if (input.type === "file" || !input.hasAttribute("aria-invalid")) return;
+    setFieldError(input, validateField(input));
+  };
+  form.addEventListener("input", revalidate);
+  form.addEventListener("change", revalidate);
+});
+
+forms.donate.addEventListener("click", (event) => {
+  const chip = event.target.closest("[data-amount]");
+  if (!chip) return;
+  const amountInput = forms.donate.elements.amount;
+  amountInput.value = chip.dataset.amount;
+  setFieldError(amountInput, "");
+  updateAmountChips(forms.donate);
+});
+forms.donate.elements.amount.addEventListener("input", () => updateAmountChips(forms.donate));
+
+forms.donate.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const form = forms.donate;
+  const feedback = dialog.querySelector(".form-feedback");
+  const invalidField = findInvalidField(form);
+  if (invalidField) {
+    feedback.textContent = t("errorFormSummary");
+    invalidField.focus();
+    return;
+  }
+  const program = form.dataset.program;
+  const config = donationPrograms[program];
+  if (!config) return;
+  const data = new FormData(form);
+  pendingServiceDonation = {
+    memberId: getCurrentMember()?.id || null,
+    program,
+    programName: translations.en[config.nameKey] || englishDefaults[config.nameKey],
+    scheme: translations.en[config.schemeKey] || englishDefaults[config.schemeKey],
+    name: String(data.get("name")).trim(),
+    phone: normalizeMobile(data.get("phone")),
+    email: String(data.get("email") || "").trim(),
+    amount: Number(data.get("amount")),
+    purpose: String(data.get("note") || "").trim()
+  };
+  const summary = document.querySelector("#service-donation-summary");
+  summary.replaceChildren();
+  [
+    [t("programLabel"), t(config.nameKey)],
+    [t(config.schemeLabelKey), t(config.schemeKey)],
+    [t("donorLabel"), pendingServiceDonation.name],
+    [t("amountDue"), formatMoney(pendingServiceDonation.amount)]
+  ].forEach(([label, value]) => {
+    const term = document.createElement("dt");
+    term.textContent = label;
+    const description = document.createElement("dd");
+    description.textContent = value;
+    summary.append(term, description);
+  });
+  feedback.textContent = "";
+  form.hidden = true;
+  document.querySelector("#service-donation-payment-step").hidden = false;
+  document.querySelector("#confirm-service-donation").focus();
+});
+
+document.querySelector("#edit-service-donation").addEventListener("click", () => {
+  pendingServiceDonation = null;
+  document.querySelector("#service-donation-payment-step").hidden = true;
+  forms.donate.hidden = false;
+  forms.donate.elements.amount.focus();
+});
+
+document.querySelector("#confirm-service-donation").addEventListener("click", () => {
+  if (!pendingServiceDonation) return;
+  const feedback = dialog.querySelector(".form-feedback");
+  const config = donationPrograms[pendingServiceDonation.program];
+  const donation = {
+    id: createId("donation"),
+    ...pendingServiceDonation,
+    date: new Date().toISOString().slice(0, 10),
+    reference: makePaymentReference("DEMO-DON"),
+    status: "Succeeded (demo)"
+  };
+  state.donations.push(donation);
+  if (!saveState()) {
+    state.donations.pop();
+    feedback.textContent = t("errorSaveFailed");
+    return;
+  }
+  pendingServiceDonation = null;
+  if (currentSession?.role === "member") renderMemberDashboard();
+  if (currentSession?.role === "admin") renderAdminDonations();
+  showDialogSuccess({
+    title: t("donationRecordedTitle"),
+    message: formatMessage(t("donationRecorded"), {
+      amount: formatMoney(donation.amount), program: t(config.nameKey), ref: donation.reference
+    }),
+    actions: [makeReceiptButton("Donation receipt", donationReceiptRows(donation), donation.reference, t("downloadReceipt"))]
+  });
+});
+
+forms.medicalMembership.addEventListener("change", async (event) => {
+  const input = event.target;
+  if (input.type !== "file") return;
+  if (!input.files[0]) {
+    setUploadStatus(input, null);
+    return;
+  }
+  const result = await checkUpload(input);
+  if (result.error) {
+    input.value = "";
+    setFieldError(input, result.error);
+  } else {
+    setUploadStatus(input, result.file);
+  }
+});
+
+forms.medicalMembership.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const form = forms.medicalMembership;
+  const submitButton = form.querySelector("[type='submit']");
+  if (submitButton.disabled) return;
+  const feedback = dialog.querySelector(".form-feedback");
+  findInvalidField(form);
+  const fileInputs = [...form.querySelectorAll("input[type='file']")];
+  const uploads = await Promise.all(fileInputs.map(checkUpload));
+  uploads.forEach((result, index) => {
+    if (result.error) setFieldError(fileInputs[index], result.error);
+    else if (result.file) setUploadStatus(fileInputs[index], result.file);
+  });
+  const firstProblem = form.querySelector("[aria-invalid='true']");
+  if (firstProblem) {
+    feedback.textContent = t("errorFormSummary");
+    firstProblem.focus();
+    return;
+  }
+  const data = new FormData(form);
+  const documents = {};
+  uploads.forEach((result, index) => {
+    documents[fileInputs[index].name] = { name: result.file.name, type: result.type, size: result.file.size, blob: result.file };
+  });
+  const application = {
+    id: createId("medical-application"),
+    reference: makePaymentReference("RST-MED"),
+    submittedAt: new Date().toISOString(),
+    status: "Pending review",
+    name: String(data.get("name")).trim(),
+    phone: normalizeMobile(data.get("phone")),
+    email: String(data.get("email") || "").trim(),
+    address: String(data.get("address")).trim(),
+    documents
+  };
+  const submitLabel = submitButton.querySelector("[data-role='submit-label']");
+  submitButton.disabled = true;
+  submitLabel.dataset.i18n = "submitting";
+  submitLabel.textContent = t("submitting");
+  feedback.textContent = "";
+  try {
+    await saveMedicalApplication(application);
+  } catch (error) {
+    console.error("Could not save the medical membership application.", error);
+    feedback.textContent = t("errorSaveFailed");
+    resetApplicationSubmitButton();
+    return;
+  }
+  resetApplicationSubmitButton();
+  if (currentSession?.role === "admin") renderAdminApplications();
+  showDialogSuccess({
+    title: t("applicationReceivedTitle"),
+    message: formatMessage(t("applicationReceived"), { name: application.name, ref: application.reference }),
+    note: t("applicationDemoNote")
+  });
 });
 
 forms.login.addEventListener("submit", (event) => {
@@ -1871,14 +2449,12 @@ document.querySelector("#confirm-donation-payment").addEventListener("click", ()
     return;
   }
   status.textContent = `Demo payment successful. Reference: ${donation.reference}.`;
-  status.append(makeReceiptButton("Donation receipt", [
-    ["Donor", donation.name], ["Amount", formatMoney(donation.amount)], ["Date", formatDate(donation.date)],
-    ["Reference", donation.reference], ["Payment status", donation.status]
-  ], donation.reference));
+  status.append(makeReceiptButton("Donation receipt", donationReceiptRows(donation), donation.reference));
   form.reset();
   document.querySelector("#donation-fields").hidden = false;
   document.querySelector("#donation-payment-step").hidden = true;
   if (currentSession?.role === "member") renderMemberDashboard();
+  if (currentSession?.role === "admin") renderAdminDonations();
 });
 
 document.querySelector("#content-form").addEventListener("submit", (event) => {
@@ -2255,11 +2831,7 @@ async function readVerifiedDocument(file) {
     ".png": "image/png"
   }[extension];
   if (!expectedType) throw new Error("Only PDF, JPG, JPEG, and PNG documents are allowed.");
-  const header = new Uint8Array(await file.slice(0, 8).arrayBuffer());
-  const isPdf = String.fromCharCode(...header.slice(0, 5)) === "%PDF-";
-  const isJpeg = header[0] === 0xff && header[1] === 0xd8 && header[2] === 0xff;
-  const isPng = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a].every((byte, index) => header[index] === byte);
-  const actualType = isPdf ? "application/pdf" : isJpeg ? "image/jpeg" : isPng ? "image/png" : "";
+  const actualType = await detectFileType(file);
   if (actualType !== expectedType) throw new Error("The file contents do not match a supported PDF, JPG, or PNG format.");
   if (file.type && file.type !== actualType && file.type !== "application/octet-stream") {
     throw new Error("The selected file's reported type does not match its contents.");
@@ -2359,6 +2931,7 @@ document.querySelectorAll(".admin-tab").forEach((tab) => {
   tab.addEventListener("click", () => {
     document.querySelectorAll(".admin-tab").forEach((button) => button.classList.toggle("is-active", button === tab));
     document.querySelectorAll(".admin-panel").forEach((panel) => panel.classList.toggle("is-active", panel.dataset.panel === tab.dataset.tab));
+    if (tab.dataset.tab === "applications-admin") renderAdminApplications();
   });
 });
 
@@ -2367,39 +2940,90 @@ function logout() {
   currentSession = null;
   closeDashboard();
   renderHeaderAuth();
+  renderAdminApplications();
 }
 document.querySelectorAll(".logout-button").forEach((button) => button.addEventListener("click", logout));
 document.querySelector("#header-logout").addEventListener("click", logout);
-document.querySelector(".header-donate").addEventListener("click", (event) => {
-  if (!document.querySelector("main").hidden) return;
-  event.preventDefault();
-  closeDashboard();
-  document.querySelector("#donate").scrollIntoView({ behavior: "smooth", block: "start" });
-});
 
+const siteHeader = document.querySelector(".site-header");
 const menuToggle = document.querySelector(".menu-toggle");
 const primaryNav = document.querySelector("#primary-nav");
-menuToggle.addEventListener("click", () => {
-  const expanded = menuToggle.getAttribute("aria-expanded") === "true";
-  menuToggle.setAttribute("aria-expanded", String(!expanded));
-  primaryNav.classList.toggle("is-open", !expanded);
+const navLinks = [...primaryNav.querySelectorAll("a[href^='#']")];
+
+// Anchored sections use this height as their scroll offset so the sticky header never covers a heading.
+function syncHeaderHeight() {
+  document.documentElement.style.setProperty("--header-height", `${siteHeader.offsetHeight}px`);
+}
+
+function setMenuOpen(open) {
+  menuToggle.setAttribute("aria-expanded", String(open));
+  primaryNav.classList.toggle("is-open", open);
+  syncHeaderHeight();
+}
+
+menuToggle.addEventListener("click", () => setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true"));
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && primaryNav.classList.contains("is-open")) {
+    setMenuOpen(false);
+    menuToggle.focus();
+  }
 });
 primaryNav.addEventListener("click", (event) => {
   const link = event.target.closest("a[href^='#']");
   const target = link?.getAttribute("href");
-  if (link && currentSession?.role === "admin" && (target === "#home" || target === "#about")) {
+  if (link && currentSession?.role === "admin" && ["#top", "#home", "#about"].includes(target)) {
     event.preventDefault();
+    event.stopPropagation();
     openAdminContentEditor(target === "#about" ? "about" : "home");
-  } else if (link && document.querySelector("main").hidden) {
-    event.preventDefault();
-    closeDashboard();
-    document.querySelector(target).scrollIntoView({ behavior: "smooth", block: "start" });
   }
-  if (event.target.closest("a, button")) {
-    menuToggle.setAttribute("aria-expanded", "false");
-    primaryNav.classList.remove("is-open");
-  }
+  if (event.target.closest("a, button")) setMenuOpen(false);
 });
+
+// In-page links (header, footer, hero) must also work while a dashboard has replaced the main page.
+document.addEventListener("click", (event) => {
+  const link = event.target.closest("a[href^='#']");
+  if (!link || !document.querySelector("main").hidden) return;
+  event.preventDefault();
+  const target = link.getAttribute("href");
+  closeDashboard();
+  const section = target.length > 1 && target !== "#top" ? document.querySelector(target) : null;
+  section?.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+function updateActiveNavLink() {
+  if (document.querySelector("main").hidden) return;
+  let activeTarget = "#top";
+  if (window.scrollY > 10) {
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    const threshold = atBottom ? window.innerHeight : siteHeader.offsetHeight + 32;
+    let closestTop = -Infinity;
+    navLinks.forEach((link) => {
+      const target = link.getAttribute("href");
+      const section = target === "#top" ? null : document.querySelector(target);
+      if (!section || section.hidden) return;
+      const top = section.getBoundingClientRect().top;
+      if (top <= threshold && top > closestTop) {
+        closestTop = top;
+        activeTarget = target;
+      }
+    });
+  }
+  navLinks.forEach((link) => {
+    if (link.getAttribute("href") === activeTarget) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  });
+}
+
+let activeNavFrame = 0;
+window.addEventListener("scroll", () => {
+  if (activeNavFrame) return;
+  activeNavFrame = requestAnimationFrame(() => {
+    activeNavFrame = 0;
+    updateActiveNavLink();
+  });
+}, { passive: true });
+if ("ResizeObserver" in window) new ResizeObserver(syncHeaderHeight).observe(siteHeader);
+window.addEventListener("resize", syncHeaderHeight);
 
 const reducedMotionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
 const refreshHeroSlideshow = () => { renderHeroSlideshow(); };
@@ -2430,3 +3054,5 @@ document.querySelector("#copyright-year").textContent = String(new Date().getFul
 applySectionVisibility();
 translate("en");
 renderHeaderAuth();
+syncHeaderHeight();
+updateActiveNavLink();
