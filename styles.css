@@ -30,7 +30,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .brand-copy > span { color: #536058; font-size: 0.83rem; }
 .brand-copy i { padding: 0 0.3rem; color: #d3a000; font-style: normal; }
 /* Navigation bar: language (left), bubble-style links (centre), login (top-right). */
-.nav-bar { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "lang nav actions"; align-items: start; gap: 0.6rem 1rem; padding-top: 0.6rem; border-top: 1px solid #edf0e8; }
+.nav-bar { --header-edge: 24px; position: relative; z-index: 3; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "lang nav actions"; align-items: start; gap: 0.6rem 1rem; padding: 0.6rem var(--header-edge) 0.55rem; background: #fff; border-bottom: 1px solid #edf0e8; }
 .language-switch { grid-area: lang; display: flex; align-items: center; gap: 0.1rem; padding: 0.2rem; border: 1px solid #e6eadf; border-radius: 999px; background: #f7f8f2; }
 .language-switch button { min-height: 34px; padding: 0.25rem 0.65rem; border: 0; border-radius: 999px; background: transparent; color: #4a5b4e; font-size: 0.78rem; cursor: pointer; transition: background 160ms ease, color 160ms ease; }
 .language-switch button[aria-pressed="true"] { background: var(--green); color: white; }
@@ -136,12 +136,14 @@ h1, h2, h3 { line-height: 1.17; }
 [hidden] { display: none !important; }
 @media (max-width: 1020px) {
   .site-header { --header-edge: 20px; grid-template-columns: minmax(0, 1fr); padding-inline: var(--header-edge); }
+  .nav-bar { --header-edge: 20px; }
   .brand { grid-column: 1; grid-row: 1; }
   .brand-copy strong { font-size: clamp(1.3rem, 2.3vw, 1.45rem); }
   .primary-nav a, .primary-nav button { padding-inline: 0.85rem; font-size: 0.86rem; }
 }
 @media (max-width: 720px) {
   .site-header { --header-edge: 12px; min-height: 74px; gap: 0.5rem; padding-inline: var(--header-edge); }
+  .nav-bar { --header-edge: 12px; }
   .brand { grid-column: 1 / -1; width: 100%; height: 47px; }
   .brand-logo { width: 47px; height: 47px; }
   .brand-copy strong { font-size: clamp(0.78rem, 4vw, 0.96rem); }
@@ -262,7 +264,7 @@ section[id] { scroll-margin-top: calc(var(--header-height, 150px) + 12px); }
 
 .site-header { row-gap: 0.45rem; }
 .authenticated-user { max-width: 180px; overflow: hidden; color: var(--green-dark); font-size: 0.88rem; font-weight: 750; text-overflow: ellipsis; white-space: nowrap; }
-.site-header .button { white-space: nowrap; }
+.site-header .button, .nav-bar .button { white-space: nowrap; }
 .art-card { width: min(390px, 92%); height: 220px; border-width: 6px; border-radius: 1.15rem; transform: translate(-50%,-50%) rotate(-2deg); }
 .art-card img { border-radius: 0.75rem; }
 .scheme-disclosure { margin-top: auto; padding-top: 0.55rem; }
@@ -466,4 +468,21 @@ section[id] { scroll-margin-top: calc(var(--header-height, 150px) + 12px); }
   .hero-slide { transition-duration: 0.01ms; }
   .service-card:hover, .button:hover, .primary-nav a:hover, .primary-nav button:hover { transform: none; }
   .service-card:hover .service-image, .gallery-card:hover img { transform: none; }
+}
+
+/* Community portraits scroll away; only the trust logo, name and emblem stay fixed. */
+.brand-strip-row { display: none; }
+@media (min-width: 721px) {
+  .brand-community-strip { transition: opacity 200ms ease, width 220ms ease, flex-basis 220ms ease, border-width 220ms ease; }
+  .brand-left-group { transition: gap 220ms ease, padding 220ms ease; }
+  .site-header.is-scrolled .brand-community-strip { flex-basis: 0; width: 0; border-width: 0; opacity: 0; }
+  .site-header.is-scrolled .brand-left-group { gap: 0; padding-right: 0.3rem; }
+}
+@media (max-width: 720px) {
+  .site-header { min-height: 0; padding-bottom: 0.3rem; border-bottom-color: transparent; }
+  .site-header.is-scrolled { border-bottom-color: #edf0e8; }
+  .site-header .brand { height: 47px; }
+  .site-header .brand-community-strip { display: none; }
+  .brand-strip-row { display: flex; justify-content: center; padding: 0.15rem var(--header-edge, 12px) 0.5rem; background: #fff; }
+  .brand-strip-row img { display: block; width: min(150px, 48vw); height: auto; max-height: 49px; border: 1px solid rgba(213,157,0,0.28); border-radius: 999px; object-fit: cover; }
 }

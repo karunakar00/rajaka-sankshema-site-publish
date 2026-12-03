@@ -3013,12 +3013,18 @@ function updateActiveNavLink() {
   });
 }
 
+// Once the page is scrolled, the header folds the community portraits away (wider screens) and shows its bottom border (phones).
+function updateHeaderScrolled() {
+  siteHeader.classList.toggle("is-scrolled", window.scrollY > 8);
+}
+
 let activeNavFrame = 0;
 window.addEventListener("scroll", () => {
   if (activeNavFrame) return;
   activeNavFrame = requestAnimationFrame(() => {
     activeNavFrame = 0;
     updateActiveNavLink();
+    updateHeaderScrolled();
   });
 }, { passive: true });
 if ("ResizeObserver" in window) new ResizeObserver(syncHeaderHeight).observe(siteHeader);
@@ -3055,3 +3061,4 @@ translate("en");
 renderHeaderAuth();
 syncHeaderHeight();
 updateActiveNavLink();
+updateHeaderScrolled();

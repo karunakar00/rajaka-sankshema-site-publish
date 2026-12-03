@@ -22,33 +22,39 @@
         </span>
         <img class="brand-logo brand-logo-right" src="assets/header-education-mark.jpg" width="512" height="512" alt="Sant Gadge Baba Vidyapeeth official emblem">
       </a>
-
-      <div class="nav-bar">
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-          <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
-          <span class="menu-label" data-i18n="menu">Menu</span>
-        </button>
-        <div class="language-switch" role="group" aria-label="Choose language">
-          <button type="button" data-language="en" aria-pressed="true">English</button>
-          <button type="button" data-language="te" aria-pressed="false">తెలుగు</button>
-        </div>
-        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-          <a href="#top" data-i18n="navHome">Home</a>
-          <a href="#services" data-i18n="navServices">Our services</a>
-          <a href="#about" data-i18n="navAbout">About us</a>
-          <a href="#transparency" data-i18n="navTransparency">Trust &amp; Transparency</a>
-          <a href="#gallery" data-i18n="navGallery">Gallery</a>
-          <a class="nav-cta nav-donate" href="#donate"><span aria-hidden="true">♥</span> <span data-i18n="navDonate">Donate</span></a>
-        </nav>
-        <div class="header-actions">
-          <span class="authenticated-user" id="authenticated-user" hidden></span>
-          <button class="button button-outline header-logout" id="header-logout" type="button" data-i18n="logout" hidden>Log out</button>
-          <button class="button button-green login-open" type="button" data-open="login">
-            <span aria-hidden="true">♙</span> <span data-i18n="login">Login</span>
-          </button>
-        </div>
-      </div>
     </header>
+
+    <!-- Phones only: the three portraits sit in their own row so they scroll away; on wider screens they stay in the header pill and fold away once the page is scrolled. -->
+    <div class="brand-strip-row">
+      <img src="assets/header-community-portraits.jpg" width="866" height="282" alt="Three community portraits supplied for the Trust header">
+    </div>
+
+    <!-- Menu, language and login row: scrolls away with the page; only the header above stays fixed. -->
+    <div class="nav-bar">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="menu-label" data-i18n="menu">Menu</span>
+      </button>
+      <div class="language-switch" role="group" aria-label="Choose language">
+        <button type="button" data-language="en" aria-pressed="true">English</button>
+        <button type="button" data-language="te" aria-pressed="false">తెలుగు</button>
+      </div>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#top" data-i18n="navHome">Home</a>
+        <a href="#services" data-i18n="navServices">Our services</a>
+        <a href="#about" data-i18n="navAbout">About us</a>
+        <a href="#transparency" data-i18n="navTransparency">Trust &amp; Transparency</a>
+        <a href="#gallery" data-i18n="navGallery">Gallery</a>
+        <a class="nav-cta nav-donate" href="#donate"><span aria-hidden="true">♥</span> <span data-i18n="navDonate">Donate</span></a>
+      </nav>
+      <div class="header-actions">
+        <span class="authenticated-user" id="authenticated-user" hidden></span>
+        <button class="button button-outline header-logout" id="header-logout" type="button" data-i18n="logout" hidden>Log out</button>
+        <button class="button button-green login-open" type="button" data-open="login">
+          <span aria-hidden="true">♙</span> <span data-i18n="login">Login</span>
+        </button>
+      </div>
+    </div>
 
     <main>
       <section class="services section-wrap" id="services" aria-labelledby="services-title">
