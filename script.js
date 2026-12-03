@@ -956,7 +956,6 @@ function closeDashboard() {
 function renderHeaderAuth() {
   const authenticated = Boolean(currentSession);
   const member = currentSession?.role === "member" ? state.members.find((entry) => entry.id === currentSession.memberId) : null;
-  document.querySelector(".membership-open").hidden = authenticated;
   document.querySelector(".login-open").hidden = authenticated;
   const userName = document.querySelector("#authenticated-user");
   userName.hidden = !authenticated;

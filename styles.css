@@ -41,8 +41,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .primary-nav a[aria-current] { border-color: var(--green); background: var(--green); color: #fff; box-shadow: 0 5px 14px rgba(19,83,47,0.22); }
 .primary-nav .nav-donate { border-color: #e2ad00; background: var(--gold); color: #18371f; }
 .primary-nav .nav-donate:hover, .primary-nav .nav-donate[aria-current] { border-color: #c99a00; background: #e3ad00; color: #18371f; }
-.primary-nav .nav-membership { border-color: #ddbd36; background: #fffdf3; color: var(--green-dark); }
-.primary-nav .nav-membership:hover { background: #fff6d6; }
 .header-actions { grid-area: actions; display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; }
 .button { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; gap: 0.45rem; padding: 0.6rem 1.1rem; border: 1px solid transparent; border-radius: 999px; font-size: 0.86rem; font-weight: 700; text-decoration: none; cursor: pointer; transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease, border-color 180ms ease; }
 .button:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(19,83,47,0.16); }
