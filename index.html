@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101c4b">
+    <meta name="theme-color" content="#1e1b6e">
     <meta name="description" content="Rajaka Sankshema Trust supports community wellbeing through food, education and medical assistance.">
     <title>Rajaka Sankshema Trust | Serving People, Building Better Lives</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -85,7 +85,7 @@
           <div class="hero-art">
             <span class="hero-halo" aria-hidden="true"></span>
             <div class="art-card" id="hero-slideshow" role="img" aria-label="Photographs of the Trust's community services">
-              <img class="hero-slide is-active" data-slide-layer="0" src="assets/photos/hero-lotus-collage-girl-food-doctor-family.jpg" alt="">
+              <img class="hero-slide is-active" data-slide-layer="0" src="assets/photos/schoolgirl-smiling-in-sunlight.jpg" alt="">
               <img class="hero-slide" data-slide-layer="1" alt="" aria-hidden="true">
             </div>
             <div class="hero-ribbon"><span aria-hidden="true">✦</span><span data-i18n="heroRibbon">Care that brings us together</span></div>
@@ -96,7 +96,7 @@
       <section class="about" id="about">
         <div class="about-inner section-wrap">
           <div class="about-photo">
-            <img src="assets/photos/community-family-walking-at-sunset.jpg" alt="A family walking together towards the sunset">
+            <img data-i18n-alt="aboutImageAlt" src="assets/photos/parents-walking-children-to-school-at-sunrise.jpg" alt="Parents walking their children to school at sunrise">
           </div>
           <div class="about-copy">
             <span class="eyebrow" data-i18n="aboutEyebrow">A trust with a purpose</span>
@@ -146,7 +146,7 @@
           </article>
           <article class="service-card education-card" aria-labelledby="education-title">
             <div class="service-image-wrap">
-              <img class="service-image" data-i18n-alt="educationImageAlt" src="assets/photos/schoolgirl-smiling-with-classmates.jpg" alt="A smiling schoolgirl with her classmates">
+              <img class="service-image" data-i18n-alt="educationImageAlt" src="assets/photos/education-schoolboy-smiling-in-classroom.jpg" alt="A smiling schoolboy writing in his classroom">
             </div>
             <div class="service-body">
               <div class="service-title">
@@ -279,6 +279,16 @@
         </form>
         <div id="custom-section-list" class="admin-list"></div>
         <form id="contact-form" class="admin-form compact-form"></form>
+        <h3 data-i18n="socialMediaTitle">Social media icons</h3>
+        <p class="admin-help" data-i18n="socialMediaHelp">Add the link for each page the Trust uses and tick Show to display its icon in the footer and contact section. Untick Show to hide an icon without deleting its link.</p>
+        <form id="social-form" class="admin-form social-form">
+          <label class="checkbox-label social-master"><input type="checkbox" name="showSocialIcons" checked><span data-i18n="showSocialIcons">Show social media icons on the website</span></label>
+          <div id="social-fields" class="social-fields"></div>
+          <div class="social-form-actions">
+            <button class="button button-green button-compact" type="submit" data-i18n="saveSocial">Save social media</button>
+            <span class="form-feedback" id="social-status" role="status" aria-live="polite"></span>
+          </div>
+        </form>
         <h3 data-i18n="heroSlideshowTitle">Homepage photo slideshow</h3>
         <p class="admin-help" data-i18n="heroSlideshowHelp">Images are saved in this browser in this demo. Add original, licensed community photographs and keep each file under 1920 pixels on its longest side.</p>
         <form id="hero-slideshow-settings" class="admin-form compact-form">

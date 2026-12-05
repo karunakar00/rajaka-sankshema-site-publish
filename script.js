@@ -14,7 +14,8 @@ const translations = {
     educationTitle: "Education support", educationDescription: "Education support from KG to PG, including hostel facilities.",
     medicalTitle: "Medical assistance", medicalDescription: "Support for treatment, medicines and health emergencies.",
     foodImageAlt: "A volunteer serving a meal to a smiling elderly woman",
-    educationImageAlt: "A smiling schoolgirl with her classmates",
+    educationImageAlt: "A smiling schoolboy writing in his classroom",
+    aboutImageAlt: "Parents walking their children to school at sunrise",
     medicalImageAlt: "A doctor holding the hands of a smiling elderly man",
     serviceScheme: "Service scheme", donationScheme: "Donation scheme",
     foodServiceScheme: "Annadana Scheme", foodDonationScheme: "Rajaka Sankshema Akshaya Nitya Annadana Nidhi",
@@ -49,6 +50,9 @@ const translations = {
     editHomepage: "Edit homepage content", saveChanges: "Save content", membershipFee: "Membership fee (₹)",
     sectionVisibility: "Homepage sections", newSectionTitle: "New section title",
     newSectionDescription: "New section description", addSection: "Add section", saveContact: "Save contact details",
+    socialMediaTitle: "Social media icons", showSocialIcons: "Show social media icons on the website", showIcon: "Show",
+    socialMediaHelp: "Add the link for each page the Trust uses and tick Show to display its icon in the footer and contact section. Untick Show to hide an icon without deleting its link.",
+    saveSocial: "Save social media",
     donationRecords: "Donation records", homepageImages: "Homepage images", heroImage: "Hero image URL",
     missionImage: "Mission image URL", foodImage: "Food service image URL", educationImage: "Education service image URL",
     medicalImage: "Medical service image URL", saveImages: "Save images",
@@ -127,7 +131,8 @@ const translations = {
     educationTitle: "విద్యా సహాయం", educationDescription: "కేజీ నుంచి పీజీ వరకు విద్యా సహాయం, హాస్టల్ వసతితో సహా.",
     medicalTitle: "వైద్య సహాయం", medicalDescription: "చికిత్స, మందులు మరియు ఆరోగ్య అత్యవసర పరిస్థితుల కోసం సహాయం.",
     foodImageAlt: "నవ్వుతున్న వృద్ధ మహిళకు భోజనం వడ్డిస్తున్న స్వచ్ఛంద సేవకుడు",
-    educationImageAlt: "తోటి విద్యార్థులతో నవ్వుతున్న విద్యార్థిని",
+    educationImageAlt: "తరగతి గదిలో రాస్తూ నవ్వుతున్న విద్యార్థి",
+    aboutImageAlt: "సూర్యోదయ వేళ పిల్లలను బడికి తీసుకెళ్తున్న తల్లిదండ్రులు",
     medicalImageAlt: "నవ్వుతున్న వృద్ధుడి చేతులు పట్టుకున్న వైద్యురాలు",
     serviceScheme: "సేవా పథకం", donationScheme: "విరాళ పథకం",
     foodServiceScheme: "అన్న దాన పథకం", foodDonationScheme: "రజక సంక్షేమ అక్షయ నిత్య అన్నదాన నిధి",
@@ -162,6 +167,9 @@ const translations = {
     editHomepage: "హోమ్‌పేజీ కంటెంట్ సవరించండి", saveChanges: "కంటెంట్ భద్రపరచండి", membershipFee: "సభ్యత్వ రుసుము (₹)",
     sectionVisibility: "హోమ్‌పేజీ విభాగాలు", newSectionTitle: "కొత్త విభాగం శీర్షిక",
     newSectionDescription: "కొత్త విభాగం వివరణ", addSection: "విభాగాన్ని జోడించండి", saveContact: "సంప్రదింపు వివరాలను భద్రపరచండి",
+    socialMediaTitle: "సోషల్ మీడియా చిహ్నాలు", showSocialIcons: "వెబ్‌సైట్‌లో సోషల్ మీడియా చిహ్నాలను చూపించు", showIcon: "చూపించు",
+    socialMediaHelp: "ట్రస్ట్ ఉపయోగించే ప్రతి పేజీ లింక్‌ను జోడించి, దాని చిహ్నం ఫుటర్ మరియు సంప్రదింపు విభాగంలో కనిపించేందుకు 'చూపించు' ఎంచుకోండి. లింక్‌ను తొలగించకుండా చిహ్నాన్ని దాచడానికి ఎంపికను తీసివేయండి.",
+    saveSocial: "సోషల్ మీడియా వివరాలను భద్రపరచండి",
     donationRecords: "విరాళాల రికార్డులు", homepageImages: "హోమ్‌పేజీ చిత్రాలు", heroImage: "హీరో చిత్రం URL",
     missionImage: "మిషన్ చిత్రం URL", foodImage: "ఆహార సేవ చిత్రం URL", educationImage: "విద్యా సేవ చిత్రం URL",
     medicalImage: "వైద్య సేవ చిత్రం URL", saveImages: "చిత్రాలను భద్రపరచండి",
@@ -373,13 +381,21 @@ const previousEducationImage = "https://images.pexels.com/photos/5212345/pexels-
 const previousMedicalImage = "https://images.pexels.com/photos/7088480/pexels-photo-7088480.jpeg?auto=compress&cs=tinysrgb&w=1920";
 // Homepage photographs, each named after its scene so a higher-resolution original can replace it under the same name.
 const trustPhotos = {
+  schoolGirl: "assets/photos/schoolgirl-smiling-in-sunlight.jpg",
   collage: "assets/photos/hero-lotus-collage-girl-food-doctor-family.jpg",
-  schoolGirl: "assets/photos/schoolgirl-smiling-with-classmates.jpg",
-  familySunset: "assets/photos/community-family-walking-at-sunset.jpg",
+  communityFamily: "assets/photos/community-family-smiling-together.jpg",
+  parentsWithChildren: "assets/photos/parents-walking-children-to-school-at-sunrise.jpg",
   food: "assets/photos/food-support-volunteer-serving-elderly-woman.jpg",
-  education: "assets/photos/schoolgirl-smiling-with-classmates.jpg",
+  education: "assets/photos/education-schoolboy-smiling-in-classroom.jpg",
   medical: "assets/photos/healthcare-support-doctor-with-elderly-man.jpg"
 };
+// Default photographs of earlier versions of this design; browsers that saved them get the current photographs.
+const earlierTrustPhotos = [
+  "assets/photos/hero-lotus-collage-girl-food-doctor-family.jpg",
+  "assets/photos/schoolgirl-smiling-with-classmates.jpg",
+  "assets/photos/community-family-walking-at-sunset.jpg",
+  "assets/photos/children-smiling-at-sunrise.jpg"
+];
 // Earlier default homepage photographs; browsers that saved them get the new photographs instead.
 const previousRegionalImages = {
   hero: regionalPhotos.education.image,
@@ -393,13 +409,21 @@ const previousHeroSlideDefaults = {
   "hero-slide-healthcare": { fragment: "5888168", replacementId: "hero-slide-collage" },
   "hero-slide-schoolchildren": { fragment: "39122596", replacementId: "hero-slide-school-girl" },
   "hero-slide-meal-support": { fragment: "The_Children_being_served", replacementId: "hero-slide-school-girl" },
-  "hero-slide-community": { fragment: "30124240", replacementId: "hero-slide-school-girl" },
-  "hero-slide-family": { fragment: "14124346", replacementId: "hero-slide-school-girl" },
+  "hero-slide-community": { fragment: "30124240", replacementId: "hero-slide-community-family" },
+  "hero-slide-family": { fragment: "14124346", replacementId: "hero-slide-community-family" },
+  "hero-slide-school-girl": { fragment: "schoolgirl-smiling-with-classmates", replacementId: "hero-slide-school-girl" },
   "hero-slide-medical-camp": { fragment: "Doctor_examining_a_patient_at_an_ayurvedic", replacementId: "hero-slide-collage" },
   "hero-slide-education": { fragment: "A_children_village_school_in_Kovalam", replacementId: "hero-slide-school-girl" },
   "hero-slide-food-assistance": { fragment: "Students_receiving_mid_day_meals_at_Vaithi_Kuppam", replacementId: "hero-slide-school-girl" }
 };
 const defaultHeroSlides = [
+  {
+    id: "hero-slide-school-girl",
+    title: "Smiling schoolgirl",
+    description: "A smiling schoolgirl with her school bag, looking up into the morning sun.",
+    image: trustPhotos.schoolGirl,
+    enabled: true
+  },
   {
     id: "hero-slide-collage",
     title: "Our services together",
@@ -408,10 +432,10 @@ const defaultHeroSlides = [
     enabled: true
   },
   {
-    id: "hero-slide-school-girl",
-    title: "Smiling schoolgirl",
-    description: "A smiling schoolgirl with her classmates.",
-    image: trustPhotos.schoolGirl,
+    id: "hero-slide-community-family",
+    title: "Smiling community family",
+    description: "Grandparents, parents and children of a family smiling together.",
+    image: trustPhotos.communityFamily,
     enabled: true
   }
 ];
@@ -436,8 +460,8 @@ const defaultState = {
     locations: "Hyderabad, Telangana; Vijayawada, Andhra Pradesh; Warangal, Telangana; Guntur, Andhra Pradesh"
   },
   images: {
-    hero: trustPhotos.collage,
-    mission: trustPhotos.familySunset,
+    hero: trustPhotos.schoolGirl,
+    mission: trustPhotos.parentsWithChildren,
     food: trustPhotos.food,
     education: trustPhotos.education,
     medical: trustPhotos.medical,
@@ -454,6 +478,9 @@ const defaultState = {
     education: { credit: "", creditUrl: "" },
     medical: { credit: "", creditUrl: "" }
   },
+  // Social media icons can be switched off together, or one at a time without deleting the link.
+  socialIconsEnabled: true,
+  socialHidden: [],
   heroSlides: defaultHeroSlides,
   slideshowIntervalMs: 2500,
   slideshowEnabled: true,
@@ -528,6 +555,9 @@ function loadState() {
     if (images.medical === previousHomepageImages.oldMedical) images.medical = defaultState.images.medical;
     Object.entries(previousRegionalImages).forEach(([name, previousImage]) => {
       if (images[name] === previousImage) images[name] = defaultState.images[name];
+    });
+    Object.keys(defaultState.images).forEach((name) => {
+      if (earlierTrustPhotos.includes(images[name])) images[name] = defaultState.images[name];
     });
     // A homepage image that is the default keeps the default credit, not one saved for an earlier photograph.
     const imageCredits = Object.fromEntries(Object.entries({ ...defaultState.imageCredits, ...parsed.imageCredits })
@@ -628,6 +658,8 @@ function loadState() {
       ...structuredClone(defaultState),
       ...parsed,
       contacts: { ...defaultState.contacts, ...parsed.contacts },
+      socialIconsEnabled: parsed.socialIconsEnabled !== false,
+      socialHidden: Array.isArray(parsed.socialHidden) ? parsed.socialHidden.filter((key) => typeof key === "string") : [],
       images,
       imageCredits,
       members: Array.isArray(parsed.members) ? parsed.members : defaultState.members,
@@ -1156,12 +1188,12 @@ function renderContact() {
 
 // Social media accounts the administrator has entered, in a fixed order, each with its icon.
 const socialPlatforms = [
-  { key: "facebook", label: "Facebook", icon: '<path d="M14.2 8.2h2.6V4.6h-2.9c-3 0-4.5 1.9-4.5 4.7v2.1H7v3.6h2.4V22h3.9v-7h2.8l.5-3.6h-3.3V9.6c0-.9.3-1.4.9-1.4Z" fill="currentColor" stroke="none"/>' },
-  { key: "instagram", label: "Instagram", icon: '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/>' },
-  { key: "youtube", label: "YouTube", icon: '<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.3v5.4l4.6-2.7Z" fill="currentColor" stroke="none"/>' },
-  { key: "twitter", label: "X (Twitter)", icon: '<path d="M4.5 4h4.2l10.8 16h-4.2Z"/><path d="M19.2 4l-6 6.6M4.8 20l6.1-6.7"/>' },
-  { key: "whatsapp", label: "WhatsApp", icon: '<path d="M4.6 19.4l1.1-3.5a8 8 0 1 1 2.8 2.6Z"/><path d="M9.2 8.6c.3 2.8 2.4 4.9 5.2 5.2l1.1-1.2-1.7-.9-.7.6c-1-.4-1.8-1.2-2.2-2.2l.6-.7-.9-1.7Z" fill="currentColor" stroke="none"/>' },
-  { key: "social", label: "Social media", icon: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.4 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.4-3.4-8.5S9.6 5.9 12 3.5Z"/>' }
+  { key: "facebook", label: "Facebook", field: "Facebook page URL", icon: '<path d="M14.2 8.2h2.6V4.6h-2.9c-3 0-4.5 1.9-4.5 4.7v2.1H7v3.6h2.4V22h3.9v-7h2.8l.5-3.6h-3.3V9.6c0-.9.3-1.4.9-1.4Z" fill="currentColor" stroke="none"/>' },
+  { key: "instagram", label: "Instagram", field: "Instagram profile URL", icon: '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/>' },
+  { key: "youtube", label: "YouTube", field: "YouTube channel URL", icon: '<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.3v5.4l4.6-2.7Z" fill="currentColor" stroke="none"/>' },
+  { key: "twitter", label: "X (Twitter)", field: "X (Twitter) profile URL", icon: '<path d="M4.5 4h4.2l10.8 16h-4.2Z"/><path d="M19.2 4l-6 6.6M4.8 20l6.1-6.7"/>' },
+  { key: "whatsapp", label: "WhatsApp", field: "WhatsApp number or link", icon: '<path d="M4.6 19.4l1.1-3.5a8 8 0 1 1 2.8 2.6Z"/><path d="M9.2 8.6c.3 2.8 2.4 4.9 5.2 5.2l1.1-1.2-1.7-.9-.7.6c-1-.4-1.8-1.2-2.2-2.2l.6-.7-.9-1.7Z" fill="currentColor" stroke="none"/>' },
+  { key: "social", label: "Social media", field: "Other social media URL", icon: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.4 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.4-3.4-8.5S9.6 5.9 12 3.5Z"/>' }
 ];
 
 function socialUrl(key, value) {
@@ -1179,9 +1211,10 @@ function socialUrl(key, value) {
 function createSocialLinks() {
   const list = document.createElement("div");
   list.className = "social-links";
+  if (state.socialIconsEnabled === false) return list;
   socialPlatforms.forEach(({ key, label, icon }) => {
     const url = socialUrl(key, state.contacts[key]);
-    if (!url) return;
+    if (!url || state.socialHidden.includes(key)) return;
     const link = document.createElement("a");
     link.className = `social-link social-${key}`;
     link.href = url;
@@ -1528,7 +1561,7 @@ function buildAdminForms() {
   });
   const contactForm = document.querySelector("#contact-form");
   contactForm.replaceChildren();
-  [["address", "Trust address"], ["phone", "Contact number"], ["email", "Email address"], ["maps", "Google Maps URL"], ["facebook", "Facebook page URL"], ["instagram", "Instagram profile URL"], ["youtube", "YouTube channel URL"], ["twitter", "X (Twitter) profile URL"], ["whatsapp", "WhatsApp number or link"], ["social", "Other social media URL"], ["locations", "Community locations (city, state)"]].forEach(([name, title]) => {
+  [["address", "Trust address"], ["phone", "Contact number"], ["email", "Email address"], ["maps", "Google Maps URL"], ["locations", "Community locations (city, state)"]].forEach(([name, title]) => {
     const label = document.createElement("label");
     label.textContent = title;
     const input = document.createElement("input");
@@ -1537,6 +1570,7 @@ function buildAdminForms() {
     label.append(input);
     contactForm.append(label);
   });
+  buildAdminSocialFields();
   buildAdminHomepageImageFields();
   const slideshowSettings = document.querySelector("#hero-slideshow-settings");
   slideshowSettings.elements.interval.value = state.slideshowIntervalMs;
@@ -2687,8 +2721,63 @@ document.querySelector("#custom-section-form").addEventListener("submit", (event
 document.querySelector("#contact-form").addEventListener("submit", (event) => {
   event.preventDefault();
   const data = new FormData(event.currentTarget);
-  state.contacts = Object.fromEntries([...data.entries()].map(([key, value]) => [key, String(value).trim()]));
+  state.contacts = { ...state.contacts, ...Object.fromEntries([...data.entries()].map(([key, value]) => [key, String(value).trim()])) };
   if (saveState()) renderContact();
+});
+
+function buildAdminSocialFields() {
+  const form = document.querySelector("#social-form");
+  form.elements.showSocialIcons.checked = state.socialIconsEnabled !== false;
+  form.classList.toggle("is-off", state.socialIconsEnabled === false);
+  const fields = document.querySelector("#social-fields");
+  fields.replaceChildren();
+  socialPlatforms.forEach(({ key, field, icon }) => {
+    const row = document.createElement("div");
+    row.className = "social-field";
+    const label = document.createElement("label");
+    const name = document.createElement("span");
+    name.className = "social-field-name";
+    name.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>`;
+    name.append(field);
+    const input = document.createElement("input");
+    input.name = key;
+    input.value = state.contacts[key] || "";
+    label.append(name, input);
+    const show = document.createElement("label");
+    show.className = "checkbox-label";
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.name = `show-${key}`;
+    checkbox.checked = !state.socialHidden.includes(key);
+    checkbox.setAttribute("aria-label", `${t("showIcon")}: ${field}`);
+    const text = document.createElement("span");
+    text.dataset.i18n = "showIcon";
+    text.textContent = t("showIcon");
+    show.append(checkbox, text);
+    row.append(label, show);
+    fields.append(row);
+  });
+}
+
+document.querySelector("#social-form").addEventListener("input", () => {
+  document.querySelector("#social-status").textContent = "";
+});
+
+document.querySelector("#social-form").addEventListener("change", (event) => {
+  if (event.target.name === "showSocialIcons") event.currentTarget.classList.toggle("is-off", !event.target.checked);
+});
+
+document.querySelector("#social-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const data = new FormData(event.currentTarget);
+  const status = document.querySelector("#social-status");
+  state.contacts = { ...state.contacts, ...Object.fromEntries(socialPlatforms.map(({ key }) => [key, String(data.get(key) || "").trim()])) };
+  state.socialIconsEnabled = data.has("showSocialIcons");
+  state.socialHidden = socialPlatforms.map(({ key }) => key).filter((key) => !data.has(`show-${key}`));
+  if (saveState()) {
+    renderContact();
+    status.textContent = t("amountSaved");
+  }
 });
 
 document.querySelector("#image-form").addEventListener("submit", async (event) => {
