@@ -13,9 +13,9 @@ const translations = {
     foodTitle: "Food assistance", foodDescription: "Nutritious food support for individuals and families in need.",
     educationTitle: "Education support", educationDescription: "Education support from KG to PG, including hostel facilities.",
     medicalTitle: "Medical assistance", medicalDescription: "Support for treatment, medicines and health emergencies.",
-    foodImageAlt: "Students receiving mid-day meals in Vaithi Kuppam, Pondicherry",
-    educationImageAlt: "Students at a village school in Kovalam, Kerala",
-    medicalImageAlt: "A doctor examining a patient at a medical camp in Alappuzha district, Kerala",
+    foodImageAlt: "A volunteer serving a meal to a smiling elderly woman",
+    educationImageAlt: "A smiling schoolgirl with her classmates",
+    medicalImageAlt: "A doctor holding the hands of a smiling elderly man",
     serviceScheme: "Service scheme", donationScheme: "Donation scheme",
     foodServiceScheme: "Annadana Scheme", foodDonationScheme: "Rajaka Sankshema Akshaya Nitya Annadana Nidhi",
     educationServiceScheme: "Free Education — Sant Gadge Baba Vidyapeeth",
@@ -126,9 +126,9 @@ const translations = {
     foodTitle: "ఆహార సహాయం", foodDescription: "అవసరమైన వ్యక్తులు మరియు కుటుంబాలకు పోషకాహార సహాయం.",
     educationTitle: "విద్యా సహాయం", educationDescription: "కేజీ నుంచి పీజీ వరకు విద్యా సహాయం, హాస్టల్ వసతితో సహా.",
     medicalTitle: "వైద్య సహాయం", medicalDescription: "చికిత్స, మందులు మరియు ఆరోగ్య అత్యవసర పరిస్థితుల కోసం సహాయం.",
-    foodImageAlt: "పుదుచ్చేరిలోని వైత్తి కుప్పంలో విద్యార్థులు మధ్యాహ్న భోజనం స్వీకరిస్తున్నారు",
-    educationImageAlt: "కేరళలోని కోవళంలోని గ్రామ పాఠశాల విద్యార్థులు",
-    medicalImageAlt: "కేరళలోని అలప్పుజ జిల్లాలో వైద్య శిబిరంలో రోగిని పరీక్షిస్తున్న వైద్యుడు",
+    foodImageAlt: "నవ్వుతున్న వృద్ధ మహిళకు భోజనం వడ్డిస్తున్న స్వచ్ఛంద సేవకుడు",
+    educationImageAlt: "తోటి విద్యార్థులతో నవ్వుతున్న విద్యార్థిని",
+    medicalImageAlt: "నవ్వుతున్న వృద్ధుడి చేతులు పట్టుకున్న వైద్యురాలు",
     serviceScheme: "సేవా పథకం", donationScheme: "విరాళ పథకం",
     foodServiceScheme: "అన్న దాన పథకం", foodDonationScheme: "రజక సంక్షేమ అక్షయ నిత్య అన్నదాన నిధి",
     educationServiceScheme: "ఉచిత విద్య — సంత్ గాడ్గే బాబా విద్యాపీట్",
@@ -371,34 +371,55 @@ const previousHomepageImages = {
 const previousFoodImage = "https://images.pexels.com/photos/6646918/pexels-photo-6646918.jpeg?auto=compress&cs=tinysrgb&w=1920";
 const previousEducationImage = "https://images.pexels.com/photos/5212345/pexels-photo-5212345.jpeg?auto=compress&cs=tinysrgb&w=1920";
 const previousMedicalImage = "https://images.pexels.com/photos/7088480/pexels-photo-7088480.jpeg?auto=compress&cs=tinysrgb&w=1920";
+// Homepage photographs, each named after its scene so a higher-resolution original can replace it under the same name.
+const trustPhotos = {
+  collage: "assets/photos/hero-lotus-collage-girl-food-doctor-family.jpg",
+  schoolGirl: "assets/photos/schoolgirl-smiling-with-classmates.jpg",
+  childrenSunrise: "assets/photos/children-smiling-at-sunrise.jpg",
+  familySunset: "assets/photos/community-family-walking-at-sunset.jpg",
+  food: "assets/photos/food-support-volunteer-serving-elderly-woman.jpg",
+  education: "assets/photos/schoolgirl-smiling-with-classmates.jpg",
+  medical: "assets/photos/healthcare-support-doctor-with-elderly-man.jpg"
+};
+// Earlier default homepage photographs; browsers that saved them get the new photographs instead.
+const previousRegionalImages = {
+  hero: regionalPhotos.education.image,
+  mission: regionalPhotos.community.image,
+  food: regionalPhotos.food.image,
+  education: regionalPhotos.education.image,
+  medical: regionalPhotos.medical.image
+};
 const previousHeroSlideDefaults = {
-  "hero-slide-senior-care": { fragment: "14260022", replacementId: "hero-slide-medical-camp" },
-  "hero-slide-healthcare": { fragment: "5888168", replacementId: "hero-slide-medical-camp" },
-  "hero-slide-schoolchildren": { fragment: "39122596", replacementId: "hero-slide-education" },
-  "hero-slide-meal-support": { fragment: "The_Children_being_served", replacementId: "hero-slide-food-assistance" },
-  "hero-slide-community": { fragment: "30124240", replacementId: "hero-slide-education" },
-  "hero-slide-family": { fragment: "14124346", replacementId: "hero-slide-education" }
+  "hero-slide-senior-care": { fragment: "14260022", replacementId: "hero-slide-collage" },
+  "hero-slide-healthcare": { fragment: "5888168", replacementId: "hero-slide-collage" },
+  "hero-slide-schoolchildren": { fragment: "39122596", replacementId: "hero-slide-school-girl" },
+  "hero-slide-meal-support": { fragment: "The_Children_being_served", replacementId: "hero-slide-children-sunrise" },
+  "hero-slide-community": { fragment: "30124240", replacementId: "hero-slide-school-girl" },
+  "hero-slide-family": { fragment: "14124346", replacementId: "hero-slide-school-girl" },
+  "hero-slide-medical-camp": { fragment: "Doctor_examining_a_patient_at_an_ayurvedic", replacementId: "hero-slide-collage" },
+  "hero-slide-education": { fragment: "A_children_village_school_in_Kovalam", replacementId: "hero-slide-school-girl" },
+  "hero-slide-food-assistance": { fragment: "Students_receiving_mid_day_meals_at_Vaithi_Kuppam", replacementId: "hero-slide-children-sunrise" }
 };
 const defaultHeroSlides = [
   {
-    id: "hero-slide-medical-camp",
-    title: "Community healthcare in Kerala",
-    description: "A doctor examining a patient at a community medical camp in Alappuzha district, Kerala.",
-    image: regionalPhotos.medical.image,
+    id: "hero-slide-collage",
+    title: "Our services together",
+    description: "A smiling schoolgirl, a volunteer serving food to an elderly woman, a doctor with an elderly man and a family at sunrise.",
+    image: trustPhotos.collage,
     enabled: true
   },
   {
-    id: "hero-slide-education",
-    title: "Village school in Kerala",
-    description: "Students learning together at a village school in Kovalam, Kerala.",
-    image: regionalPhotos.education.image,
+    id: "hero-slide-school-girl",
+    title: "Smiling schoolgirl",
+    description: "A smiling schoolgirl with her classmates.",
+    image: trustPhotos.schoolGirl,
     enabled: true
   },
   {
-    id: "hero-slide-food-assistance",
-    title: "Mid-day meals in Pondicherry",
-    description: "Students receiving mid-day meals in Vaithi Kuppam, Pondicherry.",
-    image: regionalPhotos.food.image,
+    id: "hero-slide-children-sunrise",
+    title: "Children at sunrise",
+    description: "Two happy children looking up at the morning sun.",
+    image: trustPhotos.childrenSunrise,
     enabled: true
   }
 ];
@@ -418,11 +439,11 @@ const defaultState = {
     locations: "Hyderabad, Telangana; Vijayawada, Andhra Pradesh; Warangal, Telangana; Guntur, Andhra Pradesh"
   },
   images: {
-    hero: regionalPhotos.education.image,
-    mission: regionalPhotos.community.image,
-    food: regionalPhotos.food.image,
-    education: regionalPhotos.education.image,
-    medical: regionalPhotos.medical.image,
+    hero: trustPhotos.collage,
+    mission: trustPhotos.familySunset,
+    food: trustPhotos.food,
+    education: trustPhotos.education,
+    medical: trustPhotos.medical,
     heroMobile: "",
     missionMobile: "",
     foodMobile: "",
@@ -430,11 +451,11 @@ const defaultState = {
     medicalMobile: ""
   },
   imageCredits: {
-    hero: { credit: regionalPhotos.education.credit, creditUrl: regionalPhotos.education.creditUrl },
-    mission: { credit: regionalPhotos.community.credit, creditUrl: regionalPhotos.community.creditUrl },
-    food: { credit: regionalPhotos.food.credit, creditUrl: regionalPhotos.food.creditUrl },
-    education: { credit: regionalPhotos.education.credit, creditUrl: regionalPhotos.education.creditUrl },
-    medical: { credit: regionalPhotos.medical.credit, creditUrl: regionalPhotos.medical.creditUrl }
+    hero: { credit: "", creditUrl: "" },
+    mission: { credit: "", creditUrl: "" },
+    food: { credit: "", creditUrl: "" },
+    education: { credit: "", creditUrl: "" },
+    medical: { credit: "", creditUrl: "" }
   },
   heroSlides: defaultHeroSlides,
   slideshowIntervalMs: 2500,
@@ -508,6 +529,12 @@ function loadState() {
     if (images.food === previousHomepageImages.oldFood) images.food = defaultState.images.food;
     if (images.education === previousHomepageImages.oldEducation) images.education = defaultState.images.education;
     if (images.medical === previousHomepageImages.oldMedical) images.medical = defaultState.images.medical;
+    Object.entries(previousRegionalImages).forEach(([name, previousImage]) => {
+      if (images[name] === previousImage) images[name] = defaultState.images[name];
+    });
+    // A homepage image that is the default keeps the default credit, not one saved for an earlier photograph.
+    const imageCredits = Object.fromEntries(Object.entries({ ...defaultState.imageCredits, ...parsed.imageCredits })
+      .map(([name, credit]) => [name, defaultState.imageCredits[name] && images[name] === defaultState.images[name] ? defaultState.imageCredits[name] : credit]));
     const heroSlides = Array.isArray(parsed.heroSlides)
       ? parsed.heroSlides.filter((slide) => slide && typeof slide === "object").map((slide, index) => {
         const id = String(slide.id || `hero-slide-${index + 1}`);
@@ -602,7 +629,7 @@ function loadState() {
       ...parsed,
       contacts: { ...defaultState.contacts, ...parsed.contacts },
       images,
-      imageCredits: { ...defaultState.imageCredits, ...parsed.imageCredits },
+      imageCredits,
       members: Array.isArray(parsed.members) ? parsed.members : defaultState.members,
       donations: Array.isArray(parsed.donations) ? parsed.donations : [],
       membershipPayments: Array.isArray(parsed.membershipPayments) ? parsed.membershipPayments : [],
@@ -682,6 +709,12 @@ function applyTranslations(root) {
   });
   root.querySelectorAll("[data-i18n-alt]").forEach((element) => {
     element.alt = words[element.dataset.i18nAlt] || translations.en[element.dataset.i18nAlt] || "";
+  });
+  // On the Telugu site, key headings also show their English wording as a smaller companion line.
+  root.querySelectorAll("[data-i18n-pair]").forEach((element) => {
+    const key = element.dataset.i18nPair;
+    const english = state.content[key] ?? translations.en[key] ?? "";
+    element.textContent = currentLanguage === "te" ? String(english).replace(/<br\s*\/?>/gi, " ") : "";
   });
 }
 
