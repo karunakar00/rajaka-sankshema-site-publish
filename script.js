@@ -61,7 +61,7 @@ const translations = {
     saveRecord: "Save service record", usernameLabel: "Username", logout: "Log out",
     amountDue: "Amount due", paymentDemoWarning: "Demo payment only. No money will be charged.",
     confirmDemoPayment: "Confirm successful demo payment", proceedDemoPayment: "Proceed to demo payment",
-    footerLine: "Serving people with care and dignity.", backTop: "Back to top ↑",
+    footerLine: "Serving people with care and dignity.", followUs: "Follow us", backTop: "Back to top ↑",
     membership: "Membership Form", login: "Login", welcome: "Welcome",
     loginIntro: "Sign in to your trust account.", membershipIntro: "Share your details to express interest in joining the trust.",
     emailLabel: "Email address", passwordLabel: "Password", nameLabel: "Full name", phoneLabel: "Phone number",
@@ -174,7 +174,7 @@ const translations = {
     saveRecord: "సేవా రికార్డును భద్రపరచండి", usernameLabel: "వినియోగదారు పేరు", logout: "లాగ్ అవుట్",
     amountDue: "చెల్లించాల్సిన మొత్తం", paymentDemoWarning: "నమూనా చెల్లింపు మాత్రమే. డబ్బు వసూలు చేయబడదు.",
     confirmDemoPayment: "నమూనా చెల్లింపును విజయవంతంగా నిర్ధారించండి", proceedDemoPayment: "నమూనా చెల్లింపుకు వెళ్లండి",
-    footerLine: "శ్రద్ధతో, గౌరవంతో ప్రజలకు సేవ.", backTop: "పైకి వెళ్లండి ↑",
+    footerLine: "శ్రద్ధతో, గౌరవంతో ప్రజలకు సేవ.", followUs: "మమ్మల్ని అనుసరించండి", backTop: "పైకి వెళ్లండి ↑",
     membership: "సభ్యత్వ ఫారం", login: "లాగిన్", welcome: "స్వాగతం",
     loginIntro: "మీ ట్రస్ట్ ఖాతాలోకి లాగిన్ అవ్వండి.", membershipIntro: "ట్రస్ట్‌లో చేరాలనే ఆసక్తిని తెలియజేయడానికి మీ వివరాలను పంచుకోండి.",
     emailLabel: "ఈమెయిల్ చిరునామా", passwordLabel: "పాస్‌వర్డ్", nameLabel: "పూర్తి పేరు", phoneLabel: "ఫోన్ నంబర్",
@@ -375,7 +375,6 @@ const previousMedicalImage = "https://images.pexels.com/photos/7088480/pexels-ph
 const trustPhotos = {
   collage: "assets/photos/hero-lotus-collage-girl-food-doctor-family.jpg",
   schoolGirl: "assets/photos/schoolgirl-smiling-with-classmates.jpg",
-  childrenSunrise: "assets/photos/children-smiling-at-sunrise.jpg",
   familySunset: "assets/photos/community-family-walking-at-sunset.jpg",
   food: "assets/photos/food-support-volunteer-serving-elderly-woman.jpg",
   education: "assets/photos/schoolgirl-smiling-with-classmates.jpg",
@@ -393,12 +392,12 @@ const previousHeroSlideDefaults = {
   "hero-slide-senior-care": { fragment: "14260022", replacementId: "hero-slide-collage" },
   "hero-slide-healthcare": { fragment: "5888168", replacementId: "hero-slide-collage" },
   "hero-slide-schoolchildren": { fragment: "39122596", replacementId: "hero-slide-school-girl" },
-  "hero-slide-meal-support": { fragment: "The_Children_being_served", replacementId: "hero-slide-children-sunrise" },
+  "hero-slide-meal-support": { fragment: "The_Children_being_served", replacementId: "hero-slide-school-girl" },
   "hero-slide-community": { fragment: "30124240", replacementId: "hero-slide-school-girl" },
   "hero-slide-family": { fragment: "14124346", replacementId: "hero-slide-school-girl" },
   "hero-slide-medical-camp": { fragment: "Doctor_examining_a_patient_at_an_ayurvedic", replacementId: "hero-slide-collage" },
   "hero-slide-education": { fragment: "A_children_village_school_in_Kovalam", replacementId: "hero-slide-school-girl" },
-  "hero-slide-food-assistance": { fragment: "Students_receiving_mid_day_meals_at_Vaithi_Kuppam", replacementId: "hero-slide-children-sunrise" }
+  "hero-slide-food-assistance": { fragment: "Students_receiving_mid_day_meals_at_Vaithi_Kuppam", replacementId: "hero-slide-school-girl" }
 };
 const defaultHeroSlides = [
   {
@@ -413,13 +412,6 @@ const defaultHeroSlides = [
     title: "Smiling schoolgirl",
     description: "A smiling schoolgirl with her classmates.",
     image: trustPhotos.schoolGirl,
-    enabled: true
-  },
-  {
-    id: "hero-slide-children-sunrise",
-    title: "Children at sunrise",
-    description: "Two happy children looking up at the morning sun.",
-    image: trustPhotos.childrenSunrise,
     enabled: true
   }
 ];
@@ -436,6 +428,11 @@ const defaultState = {
     email: "",
     maps: "",
     social: "",
+    facebook: "",
+    instagram: "",
+    youtube: "",
+    twitter: "",
+    whatsapp: "",
     locations: "Hyderabad, Telangana; Vijayawada, Andhra Pradesh; Warangal, Telangana; Guntur, Andhra Pradesh"
   },
   images: {
@@ -551,6 +548,9 @@ function loadState() {
           enabled: slide.enabled !== false
         };
       })
+        // The children-at-sunrise photograph was too small to stay sharp, so it left the default slideshow.
+        .filter((slide) => !(slide.id === "hero-slide-children-sunrise" && slide.image.includes("children-smiling-at-sunrise")))
+        .filter((slide, index, slides) => slides.findIndex((other) => other.id === slide.id) === index)
       : [
         ...(images.hero !== defaultState.images.hero ? [{
           id: "hero-slide-previous-homepage-image",
@@ -1137,7 +1137,7 @@ function renderContact() {
     line.append(createDetail(label, value));
     container.append(line);
   });
-  [["Google Maps", state.contacts.maps], ["Social media", state.contacts.social]].forEach(([label, value]) => {
+  [["Google Maps", state.contacts.maps]].forEach(([label, value]) => {
     const url = validWebUrl(value);
     if (!url) return;
     const link = document.createElement("a");
@@ -1147,8 +1147,61 @@ function renderContact() {
     link.textContent = label;
     container.append(link);
   });
+  const social = createSocialLinks();
+  if (social.childElementCount) container.append(social);
   if (!container.childElementCount) container.textContent = "Trust contact details can be added by the demo administrator.";
   renderFooterContact();
+  renderFooterSocial();
+}
+
+// Social media accounts the administrator has entered, in a fixed order, each with its icon.
+const socialPlatforms = [
+  { key: "facebook", label: "Facebook", icon: '<path d="M14.2 8.2h2.6V4.6h-2.9c-3 0-4.5 1.9-4.5 4.7v2.1H7v3.6h2.4V22h3.9v-7h2.8l.5-3.6h-3.3V9.6c0-.9.3-1.4.9-1.4Z" fill="currentColor" stroke="none"/>' },
+  { key: "instagram", label: "Instagram", icon: '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/>' },
+  { key: "youtube", label: "YouTube", icon: '<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.3v5.4l4.6-2.7Z" fill="currentColor" stroke="none"/>' },
+  { key: "twitter", label: "X (Twitter)", icon: '<path d="M4.5 4h4.2l10.8 16h-4.2Z"/><path d="M19.2 4l-6 6.6M4.8 20l6.1-6.7"/>' },
+  { key: "whatsapp", label: "WhatsApp", icon: '<path d="M4.6 19.4l1.1-3.5a8 8 0 1 1 2.8 2.6Z"/><path d="M9.2 8.6c.3 2.8 2.4 4.9 5.2 5.2l1.1-1.2-1.7-.9-.7.6c-1-.4-1.8-1.2-2.2-2.2l.6-.7-.9-1.7Z" fill="currentColor" stroke="none"/>' },
+  { key: "social", label: "Social media", icon: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.4 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.4-3.4-8.5S9.6 5.9 12 3.5Z"/>' }
+];
+
+function socialUrl(key, value) {
+  const text = String(value || "").trim();
+  if (!text) return "";
+  // WhatsApp also accepts a plain phone number, which becomes a wa.me chat link.
+  if (key === "whatsapp" && !/^https?:/i.test(text)) {
+    const digits = text.replace(/\D/g, "");
+    return digits.length >= 10 ? `https://wa.me/${digits}` : "";
+  }
+  // An address typed without https:// (such as facebook.com/page) is still accepted.
+  return validWebUrl(/^[a-z][a-z0-9+.-]*:/i.test(text) ? text : `https://${text.replace(/^\/+/, "")}`);
+}
+
+function createSocialLinks() {
+  const list = document.createElement("div");
+  list.className = "social-links";
+  socialPlatforms.forEach(({ key, label, icon }) => {
+    const url = socialUrl(key, state.contacts[key]);
+    if (!url) return;
+    const link = document.createElement("a");
+    link.className = `social-link social-${key}`;
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.setAttribute("aria-label", label);
+    link.title = label;
+    link.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>`;
+    list.append(link);
+  });
+  return list;
+}
+
+function renderFooterSocial() {
+  const container = document.querySelector("#footer-social");
+  if (!container) return;
+  const links = createSocialLinks();
+  container.querySelector(".social-links")?.remove();
+  container.append(links);
+  container.hidden = !links.childElementCount;
 }
 
 function renderFooterContact() {
@@ -1475,7 +1528,7 @@ function buildAdminForms() {
   });
   const contactForm = document.querySelector("#contact-form");
   contactForm.replaceChildren();
-  [["address", "Trust address"], ["phone", "Contact number"], ["email", "Email address"], ["maps", "Google Maps URL"], ["social", "Social media URL"], ["locations", "Community locations (city, state)"]].forEach(([name, title]) => {
+  [["address", "Trust address"], ["phone", "Contact number"], ["email", "Email address"], ["maps", "Google Maps URL"], ["facebook", "Facebook page URL"], ["instagram", "Instagram profile URL"], ["youtube", "YouTube channel URL"], ["twitter", "X (Twitter) profile URL"], ["whatsapp", "WhatsApp number or link"], ["social", "Other social media URL"], ["locations", "Community locations (city, state)"]].forEach(([name, title]) => {
     const label = document.createElement("label");
     label.textContent = title;
     const input = document.createElement("input");
