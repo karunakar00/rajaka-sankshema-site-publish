@@ -10,53 +10,75 @@
     <script src="script.js" defer></script>
   </head>
   <body>
+    <!-- Site header.
+         Wider screens: the whole header (logos, name, Login and the menu) stays fixed at the top; once the page is
+         scrolled it shrinks into one slim bar. Phones: only the top banner (menu button, logos and name) stays fixed;
+         the portraits and the language / Login row scroll away with the page. -->
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Rajaka Sankshema Trust home">
-        <span class="brand-left-group">
-          <img class="brand-logo brand-logo-left" src="assets/header-trust-mark.jpg" width="512" height="512" alt="Official Rajaka Sankshema Trust logo">
-          <img class="brand-community-strip" src="assets/header-community-portraits.jpg" width="866" height="282" alt="Three community portraits supplied for the Trust header">
-        </span>
-        <span class="brand-copy">
-          <strong>Rajaka Sankshema Trust</strong>
-          <span data-i18n="motto">Food <i>·</i> Education <i>·</i> Medical Support</span>
-        </span>
+      <div class="header-banner">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-label" data-i18n="menu">Menu</span>
+        </button>
+        <a class="brand" href="#top" aria-label="Rajaka Sankshema Trust home">
+          <span class="brand-left-group">
+            <img class="brand-logo brand-logo-left" src="assets/header-trust-mark.jpg" width="512" height="512" alt="Official Rajaka Sankshema Trust logo">
+            <img class="brand-community-strip" src="assets/header-community-portraits.jpg" width="866" height="282" alt="Three community portraits supplied for the Trust header">
+          </span>
+          <span class="brand-copy">
+            <strong>Rajaka Sankshema Trust</strong>
+            <span data-i18n="motto">Food <i>·</i> Education <i>·</i> Medical Support</span>
+          </span>
+        </a>
         <img class="brand-logo brand-logo-right" src="assets/header-education-mark.jpg" width="512" height="512" alt="Sant Gadge Baba Vidyapeeth official emblem">
-      </a>
+      </div>
+
+      <!-- Phones only: the three portraits sit in their own row and fold away as the page scrolls. -->
+      <div class="brand-strip-row">
+        <img src="assets/header-community-portraits.jpg" width="866" height="282" alt="Three community portraits supplied for the Trust header">
+      </div>
+
+      <div class="nav-bar">
+        <div class="header-actions">
+          <span class="authenticated-user" id="authenticated-user" hidden></span>
+          <button class="button button-outline header-logout" id="header-logout" type="button" data-i18n="logout" hidden>Log out</button>
+          <button class="button button-green login-open" type="button" data-open="login">
+            <span aria-hidden="true">♙</span> <span data-i18n="login">Login</span>
+          </button>
+        </div>
+        <div class="language-switch" role="group" aria-label="Choose language">
+          <button type="button" data-language="en" aria-pressed="true">English</button>
+          <button type="button" data-language="te" aria-pressed="false">తెలుగు</button>
+        </div>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#top" data-i18n="navHome">Home</a>
+          <a href="#about" data-i18n="navAbout">About us</a>
+          <a href="#services" data-i18n="navServices">Our services</a>
+          <a href="#transparency" data-i18n="navTransparency">Trust &amp; Transparency</a>
+          <a href="#gallery" data-i18n="navGallery">Gallery</a>
+          <a class="nav-cta nav-donate" href="#donate"><span aria-hidden="true">♥</span> <span data-i18n="navDonate">Donate</span></a>
+        </nav>
+      </div>
     </header>
 
-    <!-- Phones only: the three portraits sit in their own row so they scroll away; on wider screens they stay in the header pill and fold away once the page is scrolled. -->
-    <div class="brand-strip-row">
-      <img src="assets/header-community-portraits.jpg" width="866" height="282" alt="Three community portraits supplied for the Trust header">
-    </div>
-
-    <!-- Menu, language and login row: scrolls away with the page; only the header above stays fixed. -->
-    <div class="nav-bar">
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span class="menu-label" data-i18n="menu">Menu</span>
-      </button>
-      <div class="language-switch" role="group" aria-label="Choose language">
-        <button type="button" data-language="en" aria-pressed="true">English</button>
-        <button type="button" data-language="te" aria-pressed="false">తెలుగు</button>
-      </div>
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#top" data-i18n="navHome">Home</a>
-        <a href="#services" data-i18n="navServices">Our services</a>
-        <a href="#about" data-i18n="navAbout">About us</a>
-        <a href="#transparency" data-i18n="navTransparency">Trust &amp; Transparency</a>
-        <a href="#gallery" data-i18n="navGallery">Gallery</a>
-        <a class="nav-cta nav-donate" href="#donate"><span aria-hidden="true">♥</span> <span data-i18n="navDonate">Donate</span></a>
-      </nav>
-      <div class="header-actions">
-        <span class="authenticated-user" id="authenticated-user" hidden></span>
-        <button class="button button-outline header-logout" id="header-logout" type="button" data-i18n="logout" hidden>Log out</button>
-        <button class="button button-green login-open" type="button" data-open="login">
-          <span aria-hidden="true">♙</span> <span data-i18n="login">Login</span>
-        </button>
-      </div>
-    </div>
-
     <main>
+      <section class="about section-wrap" id="about">
+        <div class="about-photo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Meena_Bhokare%2C_President_NWWA%2C_Ezhimala_and_volunteers_from_NWWA%2C_Ezhimala_spent_a_day_with_the_inmates_of_HOPE%2C_Pilathara%2C_Kerala_as_part_of_its_community_outreach_activities.jpg" alt="Indian Navy volunteers visiting residents at a care home in Pilathara, Kerala">
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow" data-i18n="aboutEyebrow">A trust with a purpose</span>
+          <h2 data-i18n="aboutTitle">Small acts. Stronger communities.</h2>
+          <p data-i18n="aboutDescription">Rajaka Sankshema Trust is a community-focused organisation working to uplift people through food assistance, education and healthcare. We believe everyone deserves the chance to learn, thrive and live with dignity.</p>
+          <a class="text-link about-link" href="#contact"><span data-i18n="contactUs">Get in touch</span><span aria-hidden="true">→</span></a>
+        </div>
+        <div class="impact">
+          <span class="impact-icon" aria-hidden="true">✳</span>
+          <strong data-i18n="impactTitle">Care for our community</strong>
+          <span data-i18n="impactDescription">Food · Education · Health</span>
+        </div>
+      </section>
+
       <section class="services section-wrap" id="services" aria-labelledby="services-title">
         <div class="section-heading">
           <div>
@@ -115,8 +137,8 @@
                 </div>
               </div>
               <div class="service-actions">
-                <button class="button button-gold" type="button" data-donate="medical" aria-describedby="medical-title"><span aria-hidden="true">♥</span> <span data-i18n="donate">Donate</span></button>
                 <button class="button button-outline" type="button" data-open="medicalMembership" aria-describedby="medical-title"><span aria-hidden="true">＋</span> <span data-i18n="membershipShort">Membership</span></button>
+                <button class="button button-gold" type="button" data-donate="medical" aria-describedby="medical-title"><span aria-hidden="true">♥</span> <span data-i18n="donate">Donate</span></button>
               </div>
             </div>
           </article>
@@ -144,23 +166,6 @@
         <div class="hero-ribbon"><span data-i18n="heroRibbon">Care that brings us together</span><span aria-hidden="true">✦</span></div>
       </section>
 
-      <section class="about section-wrap" id="about">
-        <div class="about-photo">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Meena_Bhokare%2C_President_NWWA%2C_Ezhimala_and_volunteers_from_NWWA%2C_Ezhimala_spent_a_day_with_the_inmates_of_HOPE%2C_Pilathara%2C_Kerala_as_part_of_its_community_outreach_activities.jpg" alt="Indian Navy volunteers visiting residents at a care home in Pilathara, Kerala">
-        </div>
-        <div class="about-copy">
-          <span class="eyebrow" data-i18n="aboutEyebrow">A trust with a purpose</span>
-          <h2 data-i18n="aboutTitle">Small acts. Stronger communities.</h2>
-          <p data-i18n="aboutDescription">Rajaka Sankshema Trust is a community-focused organisation working to uplift people through food assistance, education and healthcare. We believe everyone deserves the chance to learn, thrive and live with dignity.</p>
-          <a class="text-link about-link" href="#contact"><span data-i18n="contactUs">Get in touch</span><span aria-hidden="true">→</span></a>
-        </div>
-        <div class="impact">
-          <span class="impact-icon" aria-hidden="true">✳</span>
-          <strong data-i18n="impactTitle">Care for our community</strong>
-          <span data-i18n="impactDescription">Food · Education · Health</span>
-        </div>
-      </section>
-
       <section class="transparency-section section-wrap" id="transparency" aria-labelledby="transparency-title">
         <div class="section-heading">
           <div>
@@ -186,7 +191,7 @@
         </div>
         <form class="donation-form" id="donation-form">
           <div id="donation-fields">
-            <label><span data-i18n="donationAmount">Donation amount (₹)</span><input type="number" name="amount" min="1" step="1" required placeholder="500"></label>
+            <label><span data-i18n="donationAmount">Donation amount (₹)</span><input type="number" name="amount" min="1" step="1" required inputmode="numeric" data-placeholder="amountPlaceholder"></label>
             <label><span data-i18n="donorName">Your name</span><input type="text" name="name" autocomplete="name" required></label>
             <button class="button button-gold" type="submit" data-i18n="donateNow">Proceed to demo payment</button>
           </div>
@@ -230,7 +235,7 @@
       <div class="admin-tabs" role="tablist">
         <button type="button" class="admin-tab is-active" data-tab="content" data-i18n="contentManagement">Content</button>
         <button type="button" class="admin-tab" data-tab="members" data-i18n="memberManagement">Members &amp; payments</button>
-        <button type="button" class="admin-tab" data-tab="applications-admin" data-i18n="applicationsManagement">Medical applications</button>
+        <button type="button" class="admin-tab" data-tab="applications-admin" data-i18n="applicationsManagement">Membership applications</button>
         <button type="button" class="admin-tab" data-tab="gallery-admin" data-i18n="galleryManagement">Gallery</button>
         <button type="button" class="admin-tab" data-tab="documents-admin" data-i18n="documentManagement">Trust documents</button>
         <button type="button" class="admin-tab" data-tab="services-admin" data-i18n="serviceManagement">Member services</button>
@@ -289,8 +294,13 @@
         <div id="admin-donations" class="admin-list"></div>
       </div>
       <div class="admin-panel" data-panel="applications-admin">
-        <h3 data-i18n="applicationsManagement">Medical applications</h3>
-        <p class="admin-help" data-i18n="applicationsHelp">Medical membership applications and their uploaded documents. Documents are shown only in this admin view. Demo: only applications submitted from this browser appear here.</p>
+        <h3 data-i18n="applicationsManagement">Membership applications</h3>
+        <p class="admin-help" data-i18n="applicationsHelp">Membership applications and their uploaded documents. Documents are shown only in this admin view. Demo: only applications submitted from this browser appear here.</p>
+        <div class="admin-inline-setting">
+          <label class="fee-control"><span data-i18n="applicationAmountSetting">Default application donation (₹)</span><input id="application-amount" type="number" min="1" step="1" inputmode="numeric"></label>
+          <button class="button button-green" id="save-application-amount" type="button" data-i18n="saveAmount">Save amount</button>
+          <span class="admin-save-status" id="application-amount-status" role="status" aria-live="polite"></span>
+        </div>
         <div id="admin-applications" class="admin-list application-list" aria-live="polite"></div>
       </div>
       <div class="admin-panel" data-panel="gallery-admin">
@@ -407,13 +417,7 @@
         <label><span><span data-i18n="donorNameLabel">Donor name</span> <span class="required-mark" aria-hidden="true">*</span></span><input type="text" name="name" autocomplete="name" maxlength="100" required></label>
         <label><span><span data-i18n="mobileLabel">Mobile number</span> <span class="required-mark" aria-hidden="true">*</span></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="16" required data-validate="mobile" placeholder="98765 43210"></label>
         <label><span data-i18n="emailOptional">Email address (optional)</span><input type="email" name="email" autocomplete="email" maxlength="120" data-placeholder="emailPlaceholder"></label>
-        <label><span><span data-i18n="donationAmount">Donation amount (₹)</span> <span class="required-mark" aria-hidden="true">*</span></span><input type="number" name="amount" min="1" step="1" inputmode="numeric" required placeholder="500"></label>
-        <div class="amount-chips" role="group" aria-label="Suggested amounts">
-          <button type="button" class="chip-button" data-amount="500">₹500</button>
-          <button type="button" class="chip-button" data-amount="1000">₹1,000</button>
-          <button type="button" class="chip-button" data-amount="2500">₹2,500</button>
-          <button type="button" class="chip-button" data-amount="5000">₹5,000</button>
-        </div>
+        <label><span><span data-i18n="donationAmount">Donation amount (₹)</span> <span class="required-mark" aria-hidden="true">*</span></span><input type="number" name="amount" min="1" step="1" inputmode="numeric" required data-placeholder="amountPlaceholder"></label>
         <label><span><span data-role="note-label" data-i18n="purposeLabel">Purpose of donation</span> <span class="required-mark note-required-mark" aria-hidden="true">*</span></span><textarea name="note" rows="3" maxlength="300" data-placeholder="purposePlaceholder"></textarea></label>
         <button class="button button-gold form-submit" type="submit" data-i18n="proceedDemoPayment">Proceed to demo payment</button>
       </form>
@@ -459,9 +463,18 @@
             <small class="upload-status" aria-live="polite"></small>
           </label>
         </fieldset>
+        <label class="application-amount"><span><span data-i18n="applicationAmountLabel">Donation amount (₹)</span> <span class="required-mark" aria-hidden="true">*</span></span><input type="number" name="amount" min="1" step="1" inputmode="numeric" required data-placeholder="amountPlaceholder"><small class="field-hint" data-i18n="applicationAmountHint">The suggested amount is set by the Trust. You may change it.</small></label>
         <label class="consent-label"><input type="checkbox" name="consent" required><span data-i18n="consentLabel">I confirm these details are correct and allow the Trust to verify my documents.</span></label>
-        <button class="button button-green form-submit" type="submit"><span data-role="submit-label" data-i18n="submitApplication">Submit application</span></button>
+        <button class="button button-green form-submit" type="submit"><span data-role="submit-label" data-i18n="submitApplication">Submit application &amp; proceed to payment</span></button>
       </form>
+      <div id="application-payment-step" class="payment-step" hidden>
+        <p data-i18n="paymentDemoWarning">Demo payment only. No money will be charged.</p>
+        <dl class="donation-summary" id="application-summary"></dl>
+        <div class="payment-actions">
+          <button class="button button-outline" id="edit-application" type="button" data-i18n="editDetails">Edit details</button>
+          <button class="button button-green" id="confirm-application-payment" type="button" data-i18n="confirmDemoPayment">Confirm successful demo payment</button>
+        </div>
+      </div>
 
       <div class="form-success" id="dialog-success" tabindex="-1" hidden>
         <span class="success-icon" aria-hidden="true">✓</span>

@@ -83,7 +83,7 @@ const translations = {
     donationRecordedTitle: "Thank you for your donation",
     donationRecorded: "Your demo donation of {amount} to {program} was recorded. Reference: {ref}.",
     downloadReceipt: "Download receipt", close: "Close",
-    medicalMembership: "Medical membership application",
+    medicalMembership: "Membership Application",
     medicalMembershipIntro: "Apply for medical assistance membership under Sanjeevani Nitya Arogya Seva. Fields marked * are required.",
     uploadDemoWarning: "Demo form: documents stay in this browser and are not sent to the Trust. Please do not upload real identity documents yet.",
     applicantName: "Applicant name", addressLabel: "Address",
@@ -92,7 +92,12 @@ const translations = {
     rationUpload: "Ration card", casteUpload: "Caste certificate",
     photoUpload: "Photograph", photoHint: "JPG or PNG · maximum 5 MB",
     consentLabel: "I confirm these details are correct and allow the Trust to verify my documents.",
-    submitApplication: "Submit application", submitting: "Submitting…",
+    submitApplication: "Submit application & proceed to payment", submitting: "Submitting…", checking: "Checking…",
+    amountPlaceholder: "Enter any amount",
+    applicationAmountLabel: "Donation amount (₹)",
+    applicationAmountHint: "The suggested amount is set by the Trust. You may change it.",
+    applicantLabel: "Applicant",
+    applicationPaid: "Thank you, {name}. Your application reference number is {ref}. Your demo donation of {amount} was recorded (payment reference {payment}). Please keep these numbers for future communication.",
     applicationReceivedTitle: "Application received",
     applicationReceived: "Thank you, {name}. Your application reference number is {ref}. Please keep it for future communication.",
     applicationDemoNote: "Demo: this application and its documents are stored only in this browser. They have not been sent to the Trust.",
@@ -103,8 +108,9 @@ const translations = {
     errorFileRead: "This file could not be read. Please choose another file.",
     errorConsent: "Please confirm to continue.", errorFormSummary: "Please correct the highlighted fields.",
     errorSaveFailed: "Your details could not be saved in this browser. Nothing was submitted. Please try again.",
-    applicationsManagement: "Medical applications",
-    applicationsHelp: "Medical membership applications and their uploaded documents. Documents are shown only in this admin view. Demo: only applications submitted from this browser appear here."
+    applicationsManagement: "Membership applications",
+    applicationAmountSetting: "Default application donation (₹)", saveAmount: "Save amount", amountSaved: "Saved.",
+    applicationsHelp: "Membership applications and their uploaded documents. Documents are shown only in this admin view. Demo: only applications submitted from this browser appear here."
   },
   te: {
     motto: "ఆహారం · విద్య · వైద్య సహాయం", navHome: "హోమ్", navAbout: "మా గురించి",
@@ -190,7 +196,7 @@ const translations = {
     donationRecordedTitle: "మీ విరాళానికి ధన్యవాదాలు",
     donationRecorded: "{program} కోసం మీ {amount} నమూనా విరాళం నమోదైంది. రిఫరెన్స్: {ref}.",
     downloadReceipt: "రసీదు డౌన్‌లోడ్ చేయండి", close: "మూసివేయండి",
-    medicalMembership: "వైద్య సభ్యత్వ దరఖాస్తు",
+    medicalMembership: "సభ్యత్వ దరఖాస్తు",
     medicalMembershipIntro: "సంజీవని నిత్య ఆరోగ్యసేవ కింద వైద్య సహాయ సభ్యత్వానికి దరఖాస్తు చేయండి. * గుర్తు ఉన్న వివరాలు తప్పనిసరి.",
     uploadDemoWarning: "నమూనా ఫారం: పత్రాలు ఈ బ్రౌజర్‌లోనే ఉంటాయి, ట్రస్ట్‌కు పంపబడవు. దయచేసి ఇప్పుడే నిజమైన గుర్తింపు పత్రాలను అప్‌లోడ్ చేయవద్దు.",
     applicantName: "దరఖాస్తుదారుని పేరు", addressLabel: "చిరునామా",
@@ -199,7 +205,12 @@ const translations = {
     rationUpload: "రేషన్ కార్డు", casteUpload: "కుల ధృవీకరణ పత్రం",
     photoUpload: "ఫోటో", photoHint: "JPG లేదా PNG · గరిష్టంగా 5 MB",
     consentLabel: "ఈ వివరాలు సరైనవని నిర్ధారిస్తున్నాను. నా పత్రాలను పరిశీలించడానికి ట్రస్ట్‌కు అనుమతి ఇస్తున్నాను.",
-    submitApplication: "దరఖాస్తు సమర్పించండి", submitting: "సమర్పిస్తోంది…",
+    submitApplication: "దరఖాస్తు సమర్పించి చెల్లింపుకు వెళ్లండి", submitting: "సమర్పిస్తోంది…", checking: "పరిశీలిస్తోంది…",
+    amountPlaceholder: "ఎంత మొత్తమైనా నమోదు చేయండి",
+    applicationAmountLabel: "విరాళం మొత్తం (₹)",
+    applicationAmountHint: "సూచించిన మొత్తాన్ని ట్రస్ట్ నిర్ణయించింది. మీరు దీన్ని మార్చవచ్చు.",
+    applicantLabel: "దరఖాస్తుదారు",
+    applicationPaid: "ధన్యవాదాలు, {name}. మీ దరఖాస్తు రిఫరెన్స్ నంబర్ {ref}. మీ {amount} నమూనా విరాళం నమోదైంది (చెల్లింపు రిఫరెన్స్ {payment}). భవిష్యత్ సంప్రదింపుల కోసం ఈ నంబర్లను భద్రపరచుకోండి.",
     applicationReceivedTitle: "దరఖాస్తు నమోదైంది",
     applicationReceived: "ధన్యవాదాలు, {name}. మీ దరఖాస్తు రిఫరెన్స్ నంబర్ {ref}. భవిష్యత్ సంప్రదింపుల కోసం దీన్ని భద్రపరచుకోండి.",
     applicationDemoNote: "నమూనా: ఈ దరఖాస్తు మరియు పత్రాలు ఈ బ్రౌజర్‌లో మాత్రమే భద్రపరచబడ్డాయి. అవి ట్రస్ట్‌కు పంపబడలేదు.",
@@ -210,7 +221,8 @@ const translations = {
     errorFileRead: "ఈ ఫైల్‌ను చదవలేకపోయాం. దయచేసి మరో ఫైల్ ఎంచుకోండి.",
     errorConsent: "కొనసాగడానికి దయచేసి నిర్ధారించండి.", errorFormSummary: "గుర్తించిన వివరాలను సరిచేయండి.",
     errorSaveFailed: "మీ వివరాలను ఈ బ్రౌజర్‌లో భద్రపరచలేకపోయాం. ఏదీ సమర్పించబడలేదు. దయచేసి మళ్లీ ప్రయత్నించండి.",
-    applicationsManagement: "వైద్య దరఖాస్తులు"
+    applicationsManagement: "సభ్యత్వ దరఖాస్తులు",
+    applicationAmountSetting: "దరఖాస్తు విరాళం సూచిత మొత్తం (₹)", saveAmount: "మొత్తం భద్రపరచండి", amountSaved: "భద్రపరచబడింది."
   }
 };
 const englishDefaults = { ...translations.en };
@@ -392,6 +404,7 @@ const defaultHeroSlides = [
 ];
 const defaultState = {
   membershipFee: 500,
+  membershipApplicationAmount: 1000,
   content: {},
   sections: {},
   deletedSections: [],
@@ -455,6 +468,7 @@ let currentSession = null;
 let pendingMembership = null;
 let pendingDonation = null;
 let pendingServiceDonation = null;
+let pendingApplication = null;
 let applicationRenderVersion = 0;
 let applicationObjectUrls = [];
 let heroSlideshowTimer = null;
@@ -647,6 +661,7 @@ function translate(language) {
   });
   renderTransparency();
   if (dialog.open) updateDialogTitle();
+  requestHeaderMeasure();
 }
 
 function applyTranslations(root) {
@@ -683,9 +698,11 @@ function openDialog(mode, { titleKey = "" } = {}) {
   dialog.dataset.titleKey = titleKey;
   document.querySelector("#dialog-eyebrow").dataset.i18n = dialogEyebrowKeys[mode] || "welcome";
   pendingMembership = null;
+  pendingApplication = null;
   pendingServiceDonation = null;
   document.querySelector("#membership-payment-step").hidden = true;
   document.querySelector("#service-donation-payment-step").hidden = true;
+  document.querySelector("#application-payment-step").hidden = true;
   document.querySelector("#dialog-success").hidden = true;
   Object.entries(forms).forEach(([name, form]) => {
     form.hidden = name !== mode;
@@ -694,6 +711,7 @@ function openDialog(mode, { titleKey = "" } = {}) {
   });
   resetApplicationSubmitButton();
   document.querySelectorAll(".form-feedback").forEach((element) => { element.textContent = ""; });
+  forms.medicalMembership.elements.amount.value = String(applicationDefaultAmount());
   document.querySelector("#membership-amount").textContent = formatMoney(state.membershipFee);
   applyTranslations(dialog);
   updateDialogTitle();
@@ -713,7 +731,6 @@ function openServiceDonation(program) {
   form.elements.note.dataset.placeholder = config.notePlaceholderKey;
   form.querySelector(".note-required-mark").hidden = !config.noteRequired;
   openDialog("donate", { titleKey: config.titleKey });
-  updateAmountChips(form);
   const member = getCurrentMember();
   if (member) {
     form.elements.name.value = member.name || "";
@@ -726,6 +743,7 @@ function showDialogSuccess({ title, message, note = "", actions = [] }) {
   Object.values(forms).forEach((form) => { form.hidden = true; });
   document.querySelector("#membership-payment-step").hidden = true;
   document.querySelector("#service-donation-payment-step").hidden = true;
+  document.querySelector("#application-payment-step").hidden = true;
   dialog.querySelector(".form-feedback").textContent = "";
   const panel = document.querySelector("#dialog-success");
   document.querySelector("#dialog-success-title").textContent = title;
@@ -839,11 +857,10 @@ async function checkUpload(input) {
   return { file, type };
 }
 
-function updateAmountChips(form) {
-  const amount = form.elements.amount.value;
-  form.querySelectorAll("[data-amount]").forEach((chip) => {
-    chip.setAttribute("aria-pressed", String(chip.dataset.amount === amount));
-  });
+// Suggested donation for membership applications, set by the admin (default ₹1,000).
+function applicationDefaultAmount() {
+  const amount = Number(state.membershipApplicationAmount);
+  return Number.isInteger(amount) && amount >= 1 ? amount : defaultState.membershipApplicationAmount;
 }
 
 function resetApplicationSubmitButton() {
@@ -961,6 +978,7 @@ function renderHeaderAuth() {
   userName.hidden = !authenticated;
   userName.textContent = currentSession?.role === "admin" ? "Admin" : (member?.name || "Member");
   document.querySelector("#header-logout").hidden = !authenticated;
+  requestHeaderMeasure();
 }
 
 function getCurrentMember() {
@@ -1542,6 +1560,8 @@ function updateHomepageImagePreviews(event) {
 function renderAdminDashboard() {
   buildAdminForms();
   document.querySelector("#membership-fee").value = state.membershipFee;
+  document.querySelector("#application-amount").value = applicationDefaultAmount();
+  document.querySelector("#application-amount-status").textContent = "";
   renderAdminMembers();
   renderAdminDonations();
   renderAdminHeroSlides();
@@ -1588,13 +1608,13 @@ async function renderAdminApplications() {
     applications = await readMedicalApplications();
   } catch (error) {
     console.error("Could not read medical applications from browser storage.", error);
-    if (version === applicationRenderVersion) list.textContent = "Medical applications could not be loaded from this browser's storage.";
+    if (version === applicationRenderVersion) list.textContent = "Membership applications could not be loaded from this browser's storage.";
     return;
   }
   if (version !== applicationRenderVersion) return;
   list.replaceChildren();
   if (!applications.length) {
-    list.textContent = "No medical membership applications yet.";
+    list.textContent = "No membership applications yet.";
     return;
   }
   applications.sort((first, second) => String(second.submittedAt).localeCompare(String(first.submittedAt)));
@@ -1619,6 +1639,9 @@ async function renderAdminApplications() {
     card.append(header,
       createDetail("Submitted", new Date(application.submittedAt).toLocaleString()),
       createDetail("Status", application.status),
+      createDetail("Donation", application.payment
+        ? `${formatMoney(application.payment.amount)} · ${application.payment.status} · ${application.payment.reference}`
+        : "Not paid (submitted before online payment)"),
       createDetail("Mobile", application.phone),
       createDetail("Email", application.email || "—"),
       createDetail("Address", application.address));
@@ -2195,16 +2218,6 @@ Object.values(forms).forEach((form) => {
   form.addEventListener("change", revalidate);
 });
 
-forms.donate.addEventListener("click", (event) => {
-  const chip = event.target.closest("[data-amount]");
-  if (!chip) return;
-  const amountInput = forms.donate.elements.amount;
-  amountInput.value = chip.dataset.amount;
-  setFieldError(amountInput, "");
-  updateAmountChips(forms.donate);
-});
-forms.donate.elements.amount.addEventListener("input", () => updateAmountChips(forms.donate));
-
 forms.donate.addEventListener("submit", (event) => {
   event.preventDefault();
   const form = forms.donate;
@@ -2302,15 +2315,22 @@ forms.medicalMembership.addEventListener("change", async (event) => {
   }
 });
 
+// Membership application: check the details and documents, then show the demo payment for the chosen donation.
+// The application is saved only after the (demo) payment is confirmed.
 forms.medicalMembership.addEventListener("submit", async (event) => {
   event.preventDefault();
   const form = forms.medicalMembership;
   const submitButton = form.querySelector("[type='submit']");
   if (submitButton.disabled) return;
   const feedback = dialog.querySelector(".form-feedback");
+  const submitLabel = submitButton.querySelector("[data-role='submit-label']");
+  submitButton.disabled = true;
+  submitLabel.dataset.i18n = "checking";
+  submitLabel.textContent = t("checking");
   findInvalidField(form);
   const fileInputs = [...form.querySelectorAll("input[type='file']")];
   const uploads = await Promise.all(fileInputs.map(checkUpload));
+  resetApplicationSubmitButton();
   uploads.forEach((result, index) => {
     if (result.error) setFieldError(fileInputs[index], result.error);
     else if (result.file) setUploadStatus(fileInputs[index], result.file);
@@ -2326,36 +2346,102 @@ forms.medicalMembership.addEventListener("submit", async (event) => {
   uploads.forEach((result, index) => {
     documents[fileInputs[index].name] = { name: result.file.name, type: result.type, size: result.file.size, blob: result.file };
   });
-  const application = {
+  pendingApplication = {
     id: createId("medical-application"),
     reference: makePaymentReference("RST-MED"),
-    submittedAt: new Date().toISOString(),
     status: "Pending review",
+    memberId: getCurrentMember()?.id || null,
     name: String(data.get("name")).trim(),
     phone: normalizeMobile(data.get("phone")),
     email: String(data.get("email") || "").trim(),
     address: String(data.get("address")).trim(),
+    amount: Number(data.get("amount")),
     documents
   };
-  const submitLabel = submitButton.querySelector("[data-role='submit-label']");
-  submitButton.disabled = true;
-  submitLabel.dataset.i18n = "submitting";
-  submitLabel.textContent = t("submitting");
+  const summary = document.querySelector("#application-summary");
+  summary.replaceChildren();
+  [
+    [t("programLabel"), t("medicalMembership")],
+    [t("applicantLabel"), pendingApplication.name],
+    [t("mobileLabel"), pendingApplication.phone],
+    [t("amountDue"), formatMoney(pendingApplication.amount)]
+  ].forEach(([label, value]) => {
+    const term = document.createElement("dt");
+    term.textContent = label;
+    const description = document.createElement("dd");
+    description.textContent = value;
+    summary.append(term, description);
+  });
+  feedback.textContent = "";
+  form.hidden = true;
+  document.querySelector("#application-payment-step").hidden = false;
+  document.querySelector("#confirm-application-payment").focus();
+});
+
+document.querySelector("#edit-application").addEventListener("click", () => {
+  pendingApplication = null;
+  document.querySelector("#application-payment-step").hidden = true;
+  forms.medicalMembership.hidden = false;
+  forms.medicalMembership.elements.amount.focus();
+});
+
+document.querySelector("#confirm-application-payment").addEventListener("click", async (event) => {
+  const confirmButton = event.currentTarget;
+  if (!pendingApplication || confirmButton.disabled) return;
+  const feedback = dialog.querySelector(".form-feedback");
+  const now = new Date();
+  const { amount, memberId, ...details } = pendingApplication;
+  const application = {
+    ...details,
+    submittedAt: now.toISOString(),
+    payment: {
+      amount,
+      reference: makePaymentReference("DEMO-APP"),
+      status: "Succeeded (demo)",
+      date: now.toISOString().slice(0, 10)
+    }
+  };
+  confirmButton.disabled = true;
   feedback.textContent = "";
   try {
     await saveMedicalApplication(application);
   } catch (error) {
-    console.error("Could not save the medical membership application.", error);
+    console.error("Could not save the membership application.", error);
     feedback.textContent = t("errorSaveFailed");
-    resetApplicationSubmitButton();
+    confirmButton.disabled = false;
     return;
   }
-  resetApplicationSubmitButton();
-  if (currentSession?.role === "admin") renderAdminApplications();
+  confirmButton.disabled = false;
+  pendingApplication = null;
+  // The donation also appears with the Trust's other donation records (and in the member's own history).
+  const donation = {
+    id: createId("donation"),
+    memberId,
+    program: "membership-application",
+    programName: "Membership application",
+    name: application.name,
+    phone: application.phone,
+    email: application.email,
+    amount,
+    purpose: `Application ${application.reference}`,
+    date: application.payment.date,
+    reference: application.payment.reference,
+    status: application.payment.status
+  };
+  state.donations.push(donation);
+  if (!saveState()) state.donations.pop();
+  if (currentSession?.role === "member") renderMemberDashboard();
+  if (currentSession?.role === "admin") {
+    renderAdminDonations();
+    renderAdminApplications();
+  }
   showDialogSuccess({
     title: t("applicationReceivedTitle"),
-    message: formatMessage(t("applicationReceived"), { name: application.name, ref: application.reference }),
-    note: t("applicationDemoNote")
+    message: formatMessage(t("applicationPaid"), {
+      name: application.name, ref: application.reference, amount: formatMoney(amount), payment: application.payment.reference
+    }),
+    note: t("applicationDemoNote"),
+    actions: [makeReceiptButton("Donation receipt", donationReceiptRows(donation), donation.reference, t("downloadReceipt"))]
   });
 });
 
@@ -2660,6 +2746,30 @@ document.querySelector("#save-fee").addEventListener("click", () => {
   document.querySelector("#membership-amount").textContent = formatMoney(value);
 });
 
+const applicationAmountInput = document.querySelector("#application-amount");
+const applicationAmountStatus = document.querySelector("#application-amount-status");
+document.querySelector("#save-application-amount").addEventListener("click", () => {
+  const value = Number(applicationAmountInput.value);
+  if (!Number.isInteger(value) || value < 1) {
+    applicationAmountInput.setCustomValidity("Enter a whole-rupee amount of at least ₹1.");
+    applicationAmountInput.reportValidity();
+    return;
+  }
+  applicationAmountInput.setCustomValidity("");
+  const previous = state.membershipApplicationAmount;
+  state.membershipApplicationAmount = value;
+  if (!saveState()) {
+    state.membershipApplicationAmount = previous;
+    applicationAmountStatus.textContent = t("errorSaveFailed");
+    return;
+  }
+  applicationAmountStatus.textContent = t("amountSaved");
+});
+applicationAmountInput.addEventListener("input", () => {
+  applicationAmountInput.setCustomValidity("");
+  applicationAmountStatus.textContent = "";
+});
+
 document.querySelector("#gallery-form").addEventListener("submit", async (event) => {
   event.preventDefault();
   const form = event.currentTarget;
@@ -2945,19 +3055,54 @@ document.querySelectorAll(".logout-button").forEach((button) => button.addEventL
 document.querySelector("#header-logout").addEventListener("click", logout);
 
 const siteHeader = document.querySelector(".site-header");
+const headerBanner = document.querySelector(".header-banner");
 const menuToggle = document.querySelector(".menu-toggle");
 const primaryNav = document.querySelector("#primary-nav");
 const navLinks = [...primaryNav.querySelectorAll("a[href^='#']")];
+const phoneLayout = window.matchMedia("(max-width: 720px)");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-// Anchored sections use this height as their scroll offset so the sticky header never covers a heading.
-function syncHeaderHeight() {
-  document.documentElement.style.setProperty("--header-height", `${siteHeader.offsetHeight}px`);
+// Wider screens: the header is fixed, so the page is pushed down by the full header height, and anchored sections
+// stop below the slim (scrolled) header. Phones: only the banner stays at the top, and the menu opens just below it.
+// Heights of the full and slim header on wider screens, kept by measureHeader() for the header animation.
+let headerHeights = null;
+
+function measureHeader() {
+  const root = document.documentElement.style;
+  stopHeaderMorph();
+  if (phoneLayout.matches) {
+    const bannerHeight = headerBanner.offsetHeight;
+    root.setProperty("--banner-height", `${bannerHeight}px`);
+    root.setProperty("--header-scroll-offset", `${bannerHeight}px`);
+    return;
+  }
+  // Measure both header states without animating: switch transitions off, read each height, then restore.
+  const scrolled = siteHeader.classList.contains("is-scrolled");
+  siteHeader.classList.add("is-measuring");
+  siteHeader.classList.remove("is-scrolled");
+  const fullHeight = siteHeader.offsetHeight;
+  siteHeader.classList.add("is-scrolled");
+  const slimHeight = siteHeader.offsetHeight;
+  siteHeader.classList.toggle("is-scrolled", scrolled);
+  void siteHeader.offsetHeight;
+  siteHeader.classList.remove("is-measuring");
+  headerHeights = { full: fullHeight, slim: slimHeight };
+  root.setProperty("--header-full-height", `${fullHeight}px`);
+  root.setProperty("--header-scroll-offset", `${slimHeight}px`);
+}
+
+// Called after anything that can change the header's size (language, login state). Runs once the current change has rendered.
+function requestHeaderMeasure() {
+  window.requestAnimationFrame(() => measureHeader());
+}
+
+function headerOffset() {
+  return phoneLayout.matches ? headerBanner.offsetHeight : siteHeader.offsetHeight;
 }
 
 function setMenuOpen(open) {
   menuToggle.setAttribute("aria-expanded", String(open));
   primaryNav.classList.toggle("is-open", open);
-  syncHeaderHeight();
 }
 
 menuToggle.addEventListener("click", () => setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true"));
@@ -2967,6 +3112,14 @@ document.addEventListener("keydown", (event) => {
     menuToggle.focus();
   }
 });
+// Phones: a tap outside the open menu only closes the menu; it does not also press whatever is underneath.
+document.addEventListener("click", (event) => {
+  if (!primaryNav.classList.contains("is-open")) return;
+  if (primaryNav.contains(event.target) || menuToggle.contains(event.target)) return;
+  event.preventDefault();
+  event.stopPropagation();
+  setMenuOpen(false);
+}, true);
 primaryNav.addEventListener("click", (event) => {
   const link = event.target.closest("a[href^='#']");
   const target = link?.getAttribute("href");
@@ -2994,7 +3147,7 @@ function updateActiveNavLink() {
   let activeTarget = "#top";
   if (window.scrollY > 10) {
     const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
-    const threshold = atBottom ? window.innerHeight : siteHeader.offsetHeight + 32;
+    const threshold = atBottom ? window.innerHeight : headerOffset() + 32;
     let closestTop = -Infinity;
     navLinks.forEach((link) => {
       const target = link.getAttribute("href");
@@ -3013,9 +3166,66 @@ function updateActiveNavLink() {
   });
 }
 
-// Once the page is scrolled, the header folds the community portraits away (wider screens) and shows its bottom border (phones).
-function updateHeaderScrolled() {
-  siteHeader.classList.toggle("is-scrolled", window.scrollY > 8);
+// Once the page is scrolled, the header switches to its slim state (wider screens) or folds the portraits away (phones).
+// The two thresholds keep it from flickering when the page rests right at the boundary.
+// On wider screens the switch is animated: each part of the header (logo pill, trust name, motto, menu, Login, emblem)
+// glides and resizes from where it was to where it ends up, and the header's height follows.
+const headerMorphParts = [
+  ".brand-left-group", ".brand-copy strong", ".brand-copy > span", ".brand-logo-right",
+  ".header-actions", ".language-switch", ".primary-nav"
+].map((selector) => document.querySelector(selector));
+const headerMorphTiming = { duration: 420, easing: "cubic-bezier(0.22, 1, 0.36, 1)" };
+let headerMorphAnimations = [];
+
+function stopHeaderMorph() {
+  headerMorphAnimations.forEach((animation) => animation.cancel());
+  headerMorphAnimations = [];
+  siteHeader.classList.remove("is-morphing");
+}
+
+function setHeaderScrolled(scrolled, animate) {
+  const canAnimate = animate && !phoneLayout.matches && !reducedMotion.matches && typeof siteHeader.animate === "function";
+  if (!canAnimate) {
+    stopHeaderMorph();
+    siteHeader.classList.toggle("is-scrolled", scrolled);
+    return;
+  }
+  // Where everything is now (mid-animation positions included), then the final layout of the new state.
+  const before = headerMorphParts.map((part) => part.getBoundingClientRect());
+  const beforeHeight = siteHeader.getBoundingClientRect().height;
+  stopHeaderMorph();
+  siteHeader.classList.toggle("is-scrolled", scrolled);
+  // The final height comes from the measured states: the logo is still shrinking at this point.
+  const afterHeight = headerHeights ? headerHeights[scrolled ? "slim" : "full"] : siteHeader.getBoundingClientRect().height;
+  headerMorphParts.forEach((part, index) => {
+    const from = before[index];
+    const to = part.getBoundingClientRect();
+    if (!to.width) return;
+    if (!from.width) {
+      headerMorphAnimations.push(part.animate([{ opacity: 0 }, { opacity: 1 }], { ...headerMorphTiming, delay: 140, fill: "backwards" }));
+      return;
+    }
+    const scale = from.width / to.width;
+    const dx = from.left - to.left;
+    const dy = from.top + from.height / 2 - (to.top + (scale * to.height) / 2);
+    if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5 && Math.abs(scale - 1) < 0.01) return;
+    headerMorphAnimations.push(part.animate([
+      { transformOrigin: "0 0", transform: `translate(${dx}px, ${dy}px) scale(${scale})` },
+      { transformOrigin: "0 0", transform: "none" }
+    ], headerMorphTiming));
+  });
+  siteHeader.classList.add("is-morphing");
+  const heightAnimation = siteHeader.animate([{ height: `${beforeHeight}px` }, { height: `${afterHeight}px` }], headerMorphTiming);
+  headerMorphAnimations.push(heightAnimation);
+  heightAnimation.finished.then(() => {
+    if (headerMorphAnimations.includes(heightAnimation)) stopHeaderMorph();
+  }, () => {});
+}
+
+function updateHeaderScrolled({ animate = true } = {}) {
+  const wasScrolled = siteHeader.classList.contains("is-scrolled");
+  const scrolled = window.scrollY > (wasScrolled ? 4 : 16);
+  if (scrolled !== wasScrolled) setHeaderScrolled(scrolled, animate);
 }
 
 let activeNavFrame = 0;
@@ -3027,8 +3237,22 @@ window.addEventListener("scroll", () => {
     updateHeaderScrolled();
   });
 }, { passive: true });
-if ("ResizeObserver" in window) new ResizeObserver(syncHeaderHeight).observe(siteHeader);
-window.addEventListener("resize", syncHeaderHeight);
+
+let headerResizeFrame = 0;
+window.addEventListener("resize", () => {
+  if (headerResizeFrame) return;
+  headerResizeFrame = requestAnimationFrame(() => {
+    headerResizeFrame = 0;
+    measureHeader();
+  });
+});
+const onLayoutChange = () => {
+  setMenuOpen(false);
+  measureHeader();
+};
+if (typeof phoneLayout.addEventListener === "function") phoneLayout.addEventListener("change", onLayoutChange);
+else if (typeof phoneLayout.addListener === "function") phoneLayout.addListener(onLayoutChange);
+if (document.fonts?.ready) document.fonts.ready.then(() => measureHeader());
 
 const reducedMotionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
 const refreshHeroSlideshow = () => { renderHeroSlideshow(); };
@@ -3059,6 +3283,6 @@ document.querySelector("#copyright-year").textContent = String(new Date().getFul
 applySectionVisibility();
 translate("en");
 renderHeaderAuth();
-syncHeaderHeight();
+updateHeaderScrolled({ animate: false });
+measureHeader();
 updateActiveNavLink();
-updateHeaderScrolled();
