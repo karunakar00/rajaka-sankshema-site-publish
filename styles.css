@@ -644,13 +644,15 @@ html[lang="te"] .scheme-label { font-size: 0.8rem; letter-spacing: 0; text-trans
   .social-fields { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
-  .hero { padding-block: 1.8rem 4rem; }
-  .hero-inner { gap: 2rem; }
+  /* Phones: the photographs come first, then the heading, text and program badges; the two hero buttons are hidden. */
+  .hero { padding-block: 1.4rem 4rem; }
+  .hero-inner { gap: 1.8rem; }
   .hero h1 { font-size: clamp(2.2rem, 9vw, 2.9rem); }
   html[lang="te"] .hero h1 { font-size: clamp(1.9rem, 7.6vw, 2.5rem); }
-  .hero-programs { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; }
+  .hero-actions { display: none; }
+  .hero-programs { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; margin-top: 1.3rem; }
   .hero-programs a { padding: 0.75rem 0.35rem; font-size: 0.84rem; }
-  .hero-art { width: 100%; }
+  .hero-art { order: -1; width: 100%; }
   .hero-ribbon { left: 4%; font-size: 0.92rem; }
   .section-heading { margin-bottom: 1.4rem; }
   .site-footer { padding: 0.8rem 16px 0.5rem; }
