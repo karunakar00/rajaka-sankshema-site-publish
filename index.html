@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#13532f">
+    <meta name="theme-color" content="#0e3b26">
     <meta name="description" content="Rajaka Sankshema Trust supports community wellbeing through food, education and medical assistance.">
     <title>Rajaka Sankshema Trust | Serving People, Building Better Lives</title>
     <link rel="stylesheet" href="styles.css">
@@ -42,7 +42,7 @@
         <div class="header-actions">
           <span class="authenticated-user" id="authenticated-user" hidden></span>
           <button class="button button-outline header-logout" id="header-logout" type="button" data-i18n="logout" hidden>Log out</button>
-          <button class="button button-green login-open" type="button" data-open="login">
+          <button class="button button-gold login-open" type="button" data-open="login">
             <span aria-hidden="true">♙</span> <span data-i18n="login">Login</span>
           </button>
         </div>
@@ -62,20 +62,49 @@
     </header>
 
     <main>
-      <section class="about section-wrap" id="about">
-        <div class="about-photo">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Meena_Bhokare%2C_President_NWWA%2C_Ezhimala_and_volunteers_from_NWWA%2C_Ezhimala_spent_a_day_with_the_inmates_of_HOPE%2C_Pilathara%2C_Kerala_as_part_of_its_community_outreach_activities.jpg" alt="Indian Navy volunteers visiting residents at a care home in Pilathara, Kerala">
+      <section class="hero" id="home">
+        <div class="hero-inner section-wrap">
+          <div class="hero-content">
+            <span class="eyebrow" data-i18n="heroEyebrow">Together for a stronger community</span>
+            <h1 data-i18n="heroTitle">Serving people.<br>Building better lives.</h1>
+            <p data-i18n="heroDescription">A community trust committed to helping people access food, education and medical support.</p>
+            <div class="hero-actions">
+              <a class="button button-gold hero-button" href="#donate"><span data-i18n="heroCta">Support our work</span><span aria-hidden="true">→</span></a>
+              <button class="button button-outline hero-secondary" type="button" data-open="medicalMembership"><span data-i18n="heroMembershipCta">Apply for membership</span></button>
+            </div>
+            <ul class="hero-programs">
+              <li><a href="#services"><span class="program-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0Z"/><path d="M8.5 7.5c0-1.2 1.2-1.6 1.2-3M12.5 7.5c0-1.2 1.2-1.6 1.2-3"/></svg></span><span data-i18n="foodTitle">Food assistance</span></a></li>
+              <li><a href="#services"><span class="program-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.6c2.6-1.5 5.6-1.5 9 .6 3.4-2.1 6.4-2.1 9-.6V19c-2.6-1.5-5.6-1.5-9 .6-3.4-2.1-6.4-2.1-9-.6Z"/><path d="M12 6.2v13.4"/></svg></span><span data-i18n="educationTitle">Education support</span></a></li>
+              <li><a href="#services"><span class="program-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3.5h5v6h6v5h-6v6h-5v-6h-6v-5h6Z"/></svg></span><span data-i18n="medicalTitle">Medical assistance</span></a></li>
+            </ul>
+          </div>
+          <div class="hero-art">
+            <span class="hero-halo" aria-hidden="true"></span>
+            <div class="art-card" id="hero-slideshow" role="img" aria-label="Photographs of the Trust's community services">
+              <img class="hero-slide is-active" data-slide-layer="0" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Students_receiving_mid_day_meals_at_Vaithi_Kuppam_Tsunami_hit_village_in_Pondicherry.jpg" alt="">
+              <img class="hero-slide" data-slide-layer="1" alt="" aria-hidden="true">
+            </div>
+            <div class="hero-ribbon"><span aria-hidden="true">✦</span><span data-i18n="heroRibbon">Care that brings us together</span></div>
+          </div>
         </div>
-        <div class="about-copy">
-          <span class="eyebrow" data-i18n="aboutEyebrow">A trust with a purpose</span>
-          <h2 data-i18n="aboutTitle">Small acts. Stronger communities.</h2>
-          <p data-i18n="aboutDescription">Rajaka Sankshema Trust is a community-focused organisation working to uplift people through food assistance, education and healthcare. We believe everyone deserves the chance to learn, thrive and live with dignity.</p>
-          <a class="text-link about-link" href="#contact"><span data-i18n="contactUs">Get in touch</span><span aria-hidden="true">→</span></a>
-        </div>
-        <div class="impact">
-          <span class="impact-icon" aria-hidden="true">✳</span>
-          <strong data-i18n="impactTitle">Care for our community</strong>
-          <span data-i18n="impactDescription">Food · Education · Health</span>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-inner section-wrap">
+          <div class="about-photo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Meena_Bhokare%2C_President_NWWA%2C_Ezhimala_and_volunteers_from_NWWA%2C_Ezhimala_spent_a_day_with_the_inmates_of_HOPE%2C_Pilathara%2C_Kerala_as_part_of_its_community_outreach_activities.jpg" alt="Indian Navy volunteers visiting residents at a care home in Pilathara, Kerala">
+          </div>
+          <div class="about-copy">
+            <span class="eyebrow" data-i18n="aboutEyebrow">A trust with a purpose</span>
+            <h2 data-i18n="aboutTitle">Small acts. Stronger communities.</h2>
+            <p data-i18n="aboutDescription">Rajaka Sankshema Trust is a community-focused organisation working to uplift people through food assistance, education and healthcare. We believe everyone deserves the chance to learn, thrive and live with dignity.</p>
+            <a class="text-link about-link" href="#contact"><span data-i18n="contactUs">Get in touch</span><span aria-hidden="true">→</span></a>
+          </div>
+          <div class="impact">
+            <span class="impact-icon" aria-hidden="true">✳</span>
+            <strong data-i18n="impactTitle">Care for our community</strong>
+            <span data-i18n="impactDescription">Food · Education · Health</span>
+          </div>
         </div>
       </section>
 
@@ -143,27 +172,6 @@
             </div>
           </article>
         </div>
-      </section>
-
-      <section class="hero" id="home">
-        <div class="hero-content">
-          <span class="eyebrow" data-i18n="heroEyebrow">Together for a stronger community</span>
-          <h1 data-i18n="heroTitle">Serving people.<br>Building better lives.</h1>
-          <p data-i18n="heroDescription">A community trust committed to helping people access food, education and medical support.</p>
-          <a class="button button-green hero-button" href="#donate"><span data-i18n="heroCta">Support our work</span><span aria-hidden="true">→</span></a>
-        </div>
-        <div class="hero-art">
-          <div class="sun"></div>
-          <div class="art-circle art-circle-one"></div>
-          <div class="art-circle art-circle-two"></div>
-          <div class="art-card" id="hero-slideshow" role="img" aria-label="Photographs of the Trust's community services">
-            <img class="hero-slide is-active" data-slide-layer="0" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Students_receiving_mid_day_meals_at_Vaithi_Kuppam_Tsunami_hit_village_in_Pondicherry.jpg" alt="">
-            <img class="hero-slide" data-slide-layer="1" alt="" aria-hidden="true">
-          </div>
-          <span class="art-leaf leaf-one">✦</span>
-          <span class="art-leaf leaf-two">✦</span>
-        </div>
-        <div class="hero-ribbon"><span data-i18n="heroRibbon">Care that brings us together</span><span aria-hidden="true">✦</span></div>
       </section>
 
       <section class="transparency-section section-wrap" id="transparency" aria-labelledby="transparency-title">
